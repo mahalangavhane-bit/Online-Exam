@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Questions</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#">Questions</a>
+        <div class="d-flex gap-2">
+            <a th:href="@{/admin/question/add}" class="btn btn-outline-light btn-sm">Add Question</a>
+            <a th:href="@{/admin/dashboard}" class="btn btn-secondary btn-sm">Dashboard</a>
+        </div>
+    </div>
+</nav>
+
+<div class="container mt-4">
+    <!-- Question Summary Card -->
+    <div class="card shadow-sm mb-4" th:if="${questionSummary != null and !questionSummary.isEmpty()}">
+        <div class="card-header bg-info text-white">
+            <h5 class="mb-0">📊 Question Summary - Subjects with Questions</h5>
+        </div>
+        <div class="card-body">
+            <div class="row">
+                <div th:each="examEntry : ${questionSummary}" class="col-md-6 mb-3">
+                    <div class="card border-primary">
+                        <div class="card-header bg-light">
+                            <strong th:text="${examEntry.key}">Exam Name</strong>
+                        </div>
+                        <div class="card-body">
+                            <div th:each="subjectEntry : ${examEntry.value}" class="d-flex justify-content-between align-items-center mb-2 p-2 bg-light rounded">
+                                <span>
+                                    <strong th:text="${subjectEntry.key}">Subject</strong>
+                                    <span class="badge bg-primary ms-2" th:text="${subjectEntry.value + ' questions'}">0 questions</span>
+                                </span>
+                                <div>
+                                    <a th:href="@{'/admin/question/list?examId=' + ${examIdMap.get(examEntry.key + '|' + subjectEntry.key)} + '&subject=' + ${#strings.replace(subjectEntry.key, ' ', '%20')}}"
+                                       class="btn btn-sm btn-primary">View</a>
+                                    <form th:action="@{/admin/question/delete-by-exam-subject}" 
+                                          method="post" 
+                                          style="display: inline;"
+                                          onsubmit="return confirm('Are you sure you want to delete ALL ' + [[${subjectEntry.value}]] + ' questions for ' + [[${subjectEntry.key}]] + '? This cannot be undone!');">
+                                        <input type="hidden" name="examId" th:value="${examIdMap.get(examEntry.key + '|' + subjectEntry.key)}">
+                                        <input type="hidden" name="subject" th:value="${subjectEntry.key}">
+                                        <button type="submit" class="btn btn-sm btn-danger">Delete All</button>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="card shadow-sm">
+        <div class="card-body">
+            <div class="d-flex flex-wrap align-items-center justify-content-between mb-3">
+                <h4 class="mb-0">Added Questions</h4>
+                <div class="d-flex gap-2">
+                    <a th:href="@{/admin/question/summary}" class="btn btn-info btn-sm">📊 View Summary</a>
+                    <form class="d-flex align-items-center gap-2" method="get" th:action="@{/admin/question/list}">
+                        <select class="form-select" name="examId" style="min-width: 220px;">
+                            <option th:selected="${selectedExamId == null}" value="">All Exams</option>
+                            <option th:each="exam : ${exams}"
+                                    th:value="${exam.id}"
+                                    th:selected="${selectedExamId == exam.id}"
+                                    th:text="${exam.examName}">
+                            </option>
+                        </select>
+                        <button class="btn btn-primary">Filter</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div th:if="${selectedExamId != null}" class="alert alert-info mb-3">
+                <strong>Filtered by Exam ID:</strong> <span th:text="${selectedExamId}"></span>
+                <span th:if="${selectedSubject != null}"> | <strong>Subject:</strong> <span th:text="${selectedSubject}"></span></span>
+                <a th:href="@{/admin/question/list}" class="btn btn-sm btn-outline-primary ms-2">Clear Filter</a>
+            </div>
+
+            <div class="table-responsive">
+                <table class="table table-striped align-middle mb-0">
+                    <thead class="table-dark">
+                    <tr>
+                        <th style="width: 60px;">ID</th>
+                        <th>Question</th>
+                        <th style="width: 140px;">Subject</th>
+                        <th style="width: 180px;">Exam</th>
+                        <th style="width: 160px;">Correct Answer</th>
+                        <th style="width: 110px;">Actions</th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                    <tr th:if="${#lists.isEmpty(questions)}">
+                        <td colspan="6" class="text-center text-muted py-4">No questions found.</td>
+                    </tr>
+                    <tr th:each="q : ${questions}">
+                        <td th:text="${q.id}"></td>
+                        <td>
+                            <div class="fw-semibold" th:text="${q.questionText}"></div>
+                            <div class="small text-muted">
+                                A) <span th:text="${q.optionA}"></span> |
+                                B) <span th:text="${q.optionB}"></span> |
+                                C) <span th:text="${q.optionC}"></span> |
+                                D) <span th:text="${q.optionD}"></span>
+                            </div>
+                        </td>
+                        <td th:text="${q.subject}"></td>
+                        <td th:text="${q.exam != null ? q.exam.examName : 'Not linked'}"></td>
+                        <td th:text="${q.correctAnswer}"></td>
+                        <td>
+                            <form th:action="@{'/admin/question/delete/' + ${q.id}}"
+                                  method="post"
+                                  th:object="${q}"
+                                  th:if="${q != null}">
+                                <input type="hidden" name="examId" th:value="${selectedExamId}">
+                                <input type="hidden" name="subject" th:value="${q.subject}">
+                                <button class="btn btn-sm btn-outline-danger"
+                                        onclick="return confirm('Delete this question?');">
+                                    Delete
+                                </button>
+                            </form>
+                        </td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
+

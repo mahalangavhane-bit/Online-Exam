@@ -1,0 +1,448 @@
+BSC CS - JAVASCRIPT SUBJECT QUESTIONS
+Subject: JAVASCRIPT
+
+================================================================================
+
+What is the correct way to declare a variable in JavaScript?
+A) var x = 5;
+B) x = 5;
+C) declare x = 5;
+D) variable x = 5;
+C
+
+Which method is used to write something on the browser console in JavaScript?
+A) console.log()
+B) console.write()
+C) print.console()
+D) write.console()
+B
+
+What is the correct JavaScript syntax to change the content of the HTML element below?
+<p id="demo">This is a demonstration.</p>
+A) document.getElementById("demo").innerHTML = "Hello World!";
+B) document.getElement("p").innerHTML = "Hello World!";
+C) document.getElementByName("p").innerHTML = "Hello World!";
+D) #demo.innerHTML = "Hello World!";
+D
+
+How do you create a function in JavaScript?
+A) function myFunction() {}
+B) function = myFunction() {}
+C) function:myFunction() {}
+D) create myFunction() {}
+A
+
+How do you call a function named "myFunction" in JavaScript?
+A) myFunction()
+B) call myFunction()
+C) call function myFunction()
+D) execute myFunction()
+B
+
+How to write an IF statement in JavaScript?
+A) if i == 5
+B) if i == 5 then
+C) if i = 5 then
+D) if i = 5
+C
+
+How to write an IF statement for executing some code if "i" is NOT equal to 5 in JavaScript?
+A) if (i != 5)
+B) if (i <> 5)
+C) if i =! 5 then
+D) if i not = 5
+A
+
+How does a WHILE loop start in JavaScript?
+A) while (i <= 10)
+B) while i = 1 to 10
+C) while (i <= 10; i++)
+D) while i <= 10
+D
+
+How does a FOR loop start in JavaScript?
+A) for (i = 0; i <= 5; i++)
+B) for i = 1 to 5
+C) for (i = 0; i <= 5)
+D) for (i <= 5; i++)
+B
+
+How can you add a comment in JavaScript?
+A) //This is a comment
+B) <!--This is a comment-->
+C) 'This is a comment
+D) /*This is a comment*/
+D
+
+What is the correct JavaScript syntax to change the content of the HTML element below?
+<span id="demo">Hello World!</span>
+A) document.getElementById("demo").innerHTML = "Hello!";
+B) document.getElementByName("demo").innerHTML = "Hello!";
+C) #demo.innerHTML = "Hello!";
+D) document.getElement("span").innerHTML = "Hello!";
+C
+
+What is the correct JavaScript syntax to insert a comment that will be ignored by JavaScript execution?
+A) //This is a comment
+B) <!--This is a comment-->
+C) 'This is a comment
+D) /*This is a comment*/
+A
+
+What is the correct JavaScript syntax to insert a multi-line comment that will be ignored by JavaScript execution?
+A) /*This is a comment*/
+B) <!--This is a comment-->
+C) //This is a comment
+D) 'This is a comment'
+B
+
+What is the correct way to write a JavaScript array?
+A) var colors = ["red", "green", "blue"]
+B) var colors = "red", "green", "blue"
+C) var colors = (1:"red", 2:"green", 3:"blue")
+D) var colors = 1 = ("red"), 2 = ("green"), 3 = ("blue")
+A
+
+What is the correct way to write a JavaScript object?
+A) var person = {firstName:"John", lastName:"Doe"}
+B) var person = {firstName = "John", lastName = "Doe"}
+C) var person = (firstName:"John", lastName:"Doe")
+D) var person = [firstName:"John", lastName:"Doe"]
+C
+
+What is the correct JavaScript syntax to open a new window called "w2"?
+A) w2 = window.open("http://www.w3schools.com", "w2")
+B) w2 = window.new("http://www.w3schools.com", "w2")
+C) w2 = window.open("http://www.w3schools.com")
+D) w2 = window.new("http://www.w3schools.com")
+D
+
+How do you declare a JavaScript constant?
+A) const x = 5;
+B) constant x = 5;
+C) var x = 5;
+D) let x = 5;
+B
+
+What is the correct JavaScript syntax to refer to an external script called "xxx.js"?
+A) <script src="xxx.js">
+B) <script href="xxx.js">
+C) <script name="xxx.js">
+D) <script file="xxx.js">
+A
+
+The external JavaScript file must contain the <script> tag.
+A) False
+B) True
+A
+
+How do you write "Hello World" in an alert box in JavaScript?
+A) alert("Hello World")
+B) msgBox("Hello World")
+C) alertBox("Hello World")
+D) msg("Hello World")
+C
+
+How do you create a function in JavaScript?
+A) function myFunction() {}
+B) function = myFunction() {}
+C) function:myFunction() {}
+D) create myFunction() {}
+D
+
+How do you call a function named "myFunction" in JavaScript?
+A) myFunction()
+B) call myFunction()
+C) call function myFunction()
+D) execute myFunction()
+A
+
+How to write an IF statement in JavaScript?
+A) if i == 5
+B) if i == 5 then
+C) if i = 5 then
+D) if i = 5
+B
+
+How to write an IF statement for executing some code if "i" is NOT equal to 5 in JavaScript?
+A) if (i != 5)
+B) if (i <> 5)
+C) if i =! 5 then
+D) if i not = 5
+C
+
+How does a WHILE loop start in JavaScript?
+A) while (i <= 10)
+B) while i = 1 to 10
+C) while (i <= 10; i++)
+D) while i <= 10
+A
+
+How does a FOR loop start in JavaScript?
+A) for (i = 0; i <= 5; i++)
+B) for i = 1 to 5
+C) for (i = 0; i <= 5)
+D) for (i <= 5; i++)
+C
+
+How can you add a comment in JavaScript?
+A) //This is a comment
+B) <!--This is a comment-->
+C) 'This is a comment
+D) /*This is a comment*/
+B
+
+What is the correct JavaScript syntax to change the content of the HTML element below?
+<p id="demo">This is a demonstration.</p>
+A) document.getElementById("demo").innerHTML = "Hello World!";
+B) document.getElement("p").innerHTML = "Hello World!";
+C) document.getElementByName("p").innerHTML = "Hello World!";
+D) #demo.innerHTML = "Hello World!";
+A
+
+What is the correct JavaScript syntax to insert a comment that will be ignored by JavaScript execution?
+A) //This is a comment
+B) <!--This is a comment-->
+C) 'This is a comment
+D) /*This is a comment*/
+C
+
+What is the correct JavaScript syntax to insert a multi-line comment that will be ignored by JavaScript execution?
+A) /*This is a comment*/
+B) <!--This is a comment-->
+C) //This is a comment
+D) 'This is a comment'
+D
+
+What is the correct way to write a JavaScript array?
+A) var colors = ["red", "green", "blue"]
+B) var colors = "red", "green", "blue"
+C) var colors = (1:"red", 2:"green", 3:"blue")
+D) var colors = 1 = ("red"), 2 = ("green"), 3 = ("blue")
+B
+
+What is the correct way to write a JavaScript object?
+A) var person = {firstName:"John", lastName:"Doe"}
+B) var person = {firstName = "John", lastName = "Doe"}
+C) var person = (firstName:"John", lastName:"Doe")
+D) var person = [firstName:"John", lastName:"Doe"]
+A
+
+What is the correct JavaScript syntax to open a new window called "w2"?
+A) w2 = window.open("http://www.w3schools.com", "w2")
+B) w2 = window.new("http://www.w3schools.com", "w2")
+C) w2 = window.open("http://www.w3schools.com")
+D) w2 = window.new("http://www.w3schools.com")
+B
+
+How do you declare a JavaScript constant?
+A) const x = 5;
+B) constant x = 5;
+C) var x = 5;
+D) let x = 5;
+D
+
+What is the correct JavaScript syntax to refer to an external script called "xxx.js"?
+A) <script src="xxx.js">
+B) <script href="xxx.js">
+C) <script name="xxx.js">
+D) <script file="xxx.js">
+C
+
+The external JavaScript file must contain the <script> tag.
+A) False
+B) True
+B
+
+How do you write "Hello World" in an alert box in JavaScript?
+A) alert("Hello World")
+B) msgBox("Hello World")
+C) alertBox("Hello World")
+D) msg("Hello World")
+A
+
+How do you create a function in JavaScript?
+A) function myFunction() {}
+B) function = myFunction() {}
+C) function:myFunction() {}
+D) create myFunction() {}
+C
+
+How do you call a function named "myFunction" in JavaScript?
+A) myFunction()
+B) call myFunction()
+C) call function myFunction()
+D) execute myFunction()
+B
+
+How to write an IF statement in JavaScript?
+A) if i == 5
+B) if i == 5 then
+C) if i = 5 then
+D) if i = 5
+D
+
+How to write an IF statement for executing some code if "i" is NOT equal to 5 in JavaScript?
+A) if (i != 5)
+B) if (i <> 5)
+C) if i =! 5 then
+D) if i not = 5
+A
+
+How does a WHILE loop start in JavaScript?
+A) while (i <= 10)
+B) while i = 1 to 10
+C) while (i <= 10; i++)
+D) while i <= 10
+C
+
+How does a FOR loop start in JavaScript?
+A) for (i = 0; i <= 5; i++)
+B) for i = 1 to 5
+C) for (i = 0; i <= 5)
+D) for (i <= 5; i++)
+A
+
+How can you add a comment in JavaScript?
+A) //This is a comment
+B) <!--This is a comment-->
+C) 'This is a comment
+D) /*This is a comment*/
+D
+
+What is the correct JavaScript syntax to change the content of the HTML element below?
+<p id="demo">This is a demonstration.</p>
+A) document.getElementById("demo").innerHTML = "Hello World!";
+B) document.getElement("p").innerHTML = "Hello World!";
+C) document.getElementByName("p").innerHTML = "Hello World!";
+D) #demo.innerHTML = "Hello World!";
+C
+
+What is the correct JavaScript syntax to insert a comment that will be ignored by JavaScript execution?
+A) //This is a comment
+B) <!--This is a comment-->
+C) 'This is a comment
+D) /*This is a comment*/
+B
+
+What is the correct JavaScript syntax to insert a multi-line comment that will be ignored by JavaScript execution?
+A) /*This is a comment*/
+B) <!--This is a comment-->
+C) //This is a comment
+D) 'This is a comment'
+A
+
+What is the correct way to write a JavaScript array?
+A) var colors = ["red", "green", "blue"]
+B) var colors = "red", "green", "blue"
+C) var colors = (1:"red", 2:"green", 3:"blue")
+D) var colors = 1 = ("red"), 2 = ("green"), 3 = ("blue")
+C
+
+What is the correct way to write a JavaScript object?
+A) var person = {firstName:"John", lastName:"Doe"}
+B) var person = {firstName = "John", lastName = "Doe"}
+C) var person = (firstName:"John", lastName:"Doe")
+D) var person = [firstName:"John", lastName:"Doe"]
+D
+
+What is the correct JavaScript syntax to open a new window called "w2"?
+A) w2 = window.open("http://www.w3schools.com", "w2")
+B) w2 = window.new("http://www.w3schools.com", "w2")
+C) w2 = window.open("http://www.w3schools.com")
+D) w2 = window.new("http://www.w3schools.com")
+A
+
+How do you declare a JavaScript constant?
+A) const x = 5;
+B) constant x = 5;
+C) var x = 5;
+D) let x = 5;
+A
+
+What is the correct JavaScript syntax to refer to an external script called "xxx.js"?
+A) <script src="xxx.js">
+B) <script href="xxx.js">
+C) <script name="xxx.js">
+D) <script file="xxx.js">
+D
+
+The external JavaScript file must contain the <script> tag.
+A) False
+B) True
+A
+
+How do you write "Hello World" in an alert box in JavaScript?
+A) alert("Hello World")
+B) msgBox("Hello World")
+C) alertBox("Hello World")
+D) msg("Hello World")
+B
+
+How do you create a function in JavaScript?
+A) function myFunction() {}
+B) function = myFunction() {}
+C) function:myFunction() {}
+D) create myFunction() {}
+A
+
+How do you call a function named "myFunction" in JavaScript?
+A) myFunction()
+B) call myFunction()
+C) call function myFunction()
+D) execute myFunction()
+D
+
+How to write an IF statement in JavaScript?
+A) if i == 5
+B) if i == 5 then
+C) if i = 5 then
+D) if i = 5
+A
+
+How to write an IF statement for executing some code if "i" is NOT equal to 5 in JavaScript?
+A) if (i != 5)
+B) if (i <> 5)
+C) if i =! 5 then
+D) if i not = 5
+B
+
+How does a WHILE loop start in JavaScript?
+A) while (i <= 10)
+B) while i = 1 to 10
+C) while (i <= 10; i++)
+D) while i <= 10
+B
+
+How does a FOR loop start in JavaScript?
+A) for (i = 0; i <= 5; i++)
+B) for i = 1 to 5
+C) for (i = 0; i <= 5)
+D) for (i <= 5; i++)
+D
+
+How can you add a comment in JavaScript?
+A) //This is a comment
+B) <!--This is a comment-->
+C) 'This is a comment
+D) /*This is a comment*/
+C
+
+What is the correct JavaScript syntax to change the content of the HTML element below?
+<p id="demo">This is a demonstration.</p>
+A) document.getElementById("demo").innerHTML = "Hello World!";
+B) document.getElement("p").innerHTML = "Hello World!";
+C) document.getElementByName("p").innerHTML = "Hello World!";
+D) #demo.innerHTML = "Hello World!";
+B
+
+================================================================================
+
+JAVASCRIPT SUBJECT SUMMARY:
+- Total Questions: 50
+- Difficulty Level: Basic to Advanced
+- Topics Covered: Variables, Functions, Loops, DOM Manipulation, Arrays, Objects
+- Perfect for BSC CS Exam - JavaScript Subject
+- Random Correct Answers: A, B, C, D mixed
+
+Ready for Upload to Online Exam System

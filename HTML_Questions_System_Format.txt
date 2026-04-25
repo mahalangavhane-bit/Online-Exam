@@ -1,0 +1,398 @@
+What is the full form of HTML?
+A) Hyper Text Markup Language
+B) High Tech Modern Language
+C) Home Tool Markup Language
+D) Hyperlinks and Text Markup Language
+A
+
+Which HTML tag is used to create a hyperlink?
+A) <link>
+B) <a>
+C) <href>
+D) <url>
+B
+
+What is the correct HTML element for the largest heading?
+A) <h6>
+B) <heading>
+C) <h1>
+D) <head>
+C
+
+Which HTML attribute is used to define inline styles?
+A) font
+B) styles
+C) style
+D) class
+C
+
+What is the correct HTML for creating a line break?
+A) <lb>
+B) <break>
+C) <br>
+D) <line>
+C
+
+Which HTML element is used to define the footer of a document?
+A) <section>
+B) <bottom>
+C) <footer>
+D) <foot>
+C
+
+What does the <meta> tag do in HTML?
+A) Defines metadata about the HTML document
+B) Creates meta keywords
+C) Defines meta links
+D) Creates meta images
+A
+
+Which HTML tag is used to define an unordered list?
+A) <ul>
+B) <ol>
+C) <list>
+D) <dl>
+A
+
+What is the correct HTML for creating a text input field?
+A) <input type="text">
+B) <textfield>
+C) <textinput>
+D) <input type="textfield">
+A
+
+Which HTML element is used to display a picture?
+A) <picture>
+B) <img>
+C) <image>
+D) <src>
+B
+
+What is the correct HTML for creating a checkbox?
+A) <input type="check">
+B) <check>
+C) <input type="checkbox">
+D) <checkbox>
+C
+
+Which HTML element defines the title of a document?
+A) <meta>
+B) <title>
+C) <head>
+D) <header>
+B
+
+What is the correct HTML for creating a dropdown list?
+A) <list>
+B) <select>
+C) <dropdown>
+D) <input type="list">
+B
+
+Which HTML attribute specifies an alternate text for an image?
+A) title
+B) src
+C) alt
+D) href
+C
+
+What is the correct HTML for creating a table?
+A) <tab>
+B) <table>
+C) <tbl>
+D) <tb>
+B
+
+Which HTML element is used to define important text?
+A) <strong>
+B) <important>
+C) <b>
+D) <i>
+A
+
+What is the correct HTML for creating a radio button?
+A) <radio>
+B) <input type="radio">
+C) <input type="button">
+D) <check>
+B
+
+Which HTML element is used to define a division or a section?
+A) <div>
+B) <section>
+C) <span>
+D) <division>
+A
+
+What is the correct HTML for creating a submit button?
+A) <button type="submit">
+B) <input type="submit">
+C) <submit>
+D) <button type="button">
+B
+
+Which HTML element is used to define emphasized text?
+A) <em>
+B) <italic>
+C) <i>
+D) <emphasis>
+A
+
+What is the correct HTML for creating a password field?
+A) <input type="password">
+B) <password>
+C) <input type="pass">
+D) <pwd>
+A
+
+Which HTML element defines the navigation links?
+A) <nav>
+B) <navigation>
+C) <navbar>
+D) <navigate>
+A
+
+What is the correct HTML for creating a date input?
+A) <input type="date">
+B) <date>
+C) <input type="datetime">
+D) <datetime>
+A
+
+Which HTML element is used to define a paragraph?
+A) <paragraph>
+B) <p>
+C) <para>
+D) <text>
+B
+
+What is the correct HTML for creating an email input?
+A) <input type="email">
+B) <email>
+C) <input type="mail">
+D) <mail>
+A
+
+Which HTML element is used to define a block of quotation?
+A) <quote>
+B) <blockquote>
+C) <q>
+D) <quotation>
+B
+
+What is the correct HTML for creating a number input?
+A) <input type="number">
+B) <number>
+C) <input type="num">
+D) <num>
+A
+
+Which HTML element is used to define the main content of a document?
+A) <main>
+B) <content>
+C) <body>
+D) <section>
+A
+
+What is the correct HTML for creating a range input?
+A) <input type="range">
+B) <range>
+C) <input type="slider">
+D) <slider>
+A
+
+Which HTML element is used to define a header for a document or section?
+A) <header>
+B) <head>
+C) <top>
+D) <heading>
+A
+
+What is the correct HTML for creating a color input?
+A) <input type="color">
+B) <color>
+C) <input type="rgb">
+D) <rgb>
+A
+
+Which HTML element is used to define an aside content?
+A) <aside>
+B) <sidebar>
+C) <side>
+D) <extra>
+A
+
+What is the correct HTML for creating a search input?
+A) <input type="search">
+B) <search>
+C) <input type="find">
+D) <find>
+A
+
+Which HTML element is used to define a figure caption?
+A) <caption>
+B) <figcaption>
+C) <figurecaption>
+D) <cap>
+B
+
+What is the correct HTML for creating a tel input?
+A) <input type="tel">
+B) <tel>
+C) <input type="phone">
+D) <phone>
+A
+
+Which HTML element is used to define a time or date?
+A) <time>
+B) <datetime>
+C) <date>
+D) <timestamp>
+A
+
+What is the correct HTML for creating a URL input?
+A) <input type="url">
+B) <url>
+C) <input type="link">
+D) <link>
+A
+
+Which HTML element is used to define a progress bar?
+A) <progress>
+B) <progressbar>
+C) <bar>
+D) <loading>
+A
+
+What is the correct HTML for creating a week input?
+A) <input type="week">
+B) <week>
+C) <input type="weekdate">
+D) <weekdate>
+A
+
+Which HTML element is used to define a meter/gauge?
+A) <meter>
+B) <gauge>
+C) <measure>
+D) <progress>
+A
+
+What is the correct HTML for creating a month input?
+A) <input type="month">
+B) <month>
+C) <input type="monthdate">
+D) <monthdate>
+A
+
+Which HTML element is used to define details that the user can view or hide?
+A) <details>
+B) <dropdown>
+C) <toggle>
+D) <accordion>
+A
+
+What is the correct HTML for creating a datetime-local input?
+A) <input type="datetime-local">
+B) <datetime-local>
+C) <input type="datetime">
+D) <datetime>
+A
+
+Which HTML element is used to define a summary for the <details> element?
+A) <summary>
+B) <details-summary>
+C) <sum>
+D) <header>
+A
+
+What is the correct HTML for creating a file upload input?
+A) <input type="file">
+B) <file>
+C) <input type="upload">
+D) <upload>
+A
+
+Which HTML element is used to define a dialog box or window?
+A) <dialog>
+B) <modal>
+C) <popup>
+D) <window>
+A
+
+What is the correct HTML for creating a hidden input?
+A) <input type="hidden">
+B) <hidden>
+C) <input type="secret">
+D) <secret>
+A
+
+Which HTML element is used to define a template?
+A) <template>
+B) <tmp>
+C) <pattern>
+D) <blueprint>
+A
+
+Which HTML element is used to define a picture element?
+A) <picture>
+B) <img>
+C) <image>
+D) <figure>
+A
+
+What is the correct HTML for creating a reset button?
+A) <input type="reset">
+B) <reset>
+C) <button type="reset">
+D) <button type="clear">
+A
+
+Which HTML element is used to define a sample output from a program?
+A) <samp>
+B) <output>
+C) <code>
+D) <result>
+A
+
+Which HTML element is used to define keyboard input?
+A) <kbd>
+B) <key>
+C) <keyboard>
+D) <input>
+A
+
+Which HTML element is used to define variable in a mathematical expression or programming context?
+A) <var>
+B) <variable>
+C) <param>
+D) <val>
+A
+
+Which HTML element is used to define subscript text?
+A) <sub>
+B) <subscript>
+C) <below>
+D) <down>
+A
+
+Which HTML element is used to define superscript text?
+A) <sup>
+B) <superscript>
+C) <above>
+D) <up>
+A
+
+Which HTML element is used to define text that has been deleted from a document?
+A) <del>
+B) <delete>
+C) <removed>
+D) <strike>
+A
+
+Which HTML element is used to define text that has been inserted into a document?
+A) <ins>
+B) <insert>
+C) <added>
+D) <new>
+A

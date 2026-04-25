@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generate PDF Questions</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container mt-5">
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <div class="card shadow">
+                    <div class="card-header bg-danger text-white">
+                        <h4 class="mb-0">
+                            <i class="fas fa-file-pdf me-2"></i>
+                            Generate PDF Questions for Import
+                        </h4>
+                    </div>
+                    <div class="card-body">
+                        <!-- Success/Error Messages -->
+                        <div th:if="${message}" class="alert alert-success alert-dismissible fade show" role="alert">
+                            <i class="fas fa-check-circle me-2"></i>
+                            <span th:text="${message}"></span>
+                            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                        </div>
+                        
+                        <div th:if="${errorMessage}" class="alert alert-danger alert-dismissible fade show" role="alert">
+                            <i class="fas fa-exclamation-triangle me-2"></i>
+                            <span th:text="${errorMessage}"></span>
+                            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                        </div>
+
+                        <!-- PDF Generation Options -->
+                        <div class="mb-4">
+                            <h5 class="mb-3">
+                                <i class="fas fa-cogs me-2"></i>
+                                Choose PDF Generation Type
+                            </h5>
+                            
+                            <form th:action="@{/admin/generate-pdf}" method="post">
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <div class="card h-100 border-danger">
+                                            <div class="card-body text-center">
+                                                <i class="fas fa-book fa-3x text-danger mb-3"></i>
+                                                <h6 class="card-title">PDF by Subject</h6>
+                                                <p class="card-text small text-muted">
+                                                    Create one PDF per subject containing all questions from all exams of that subject
+                                                </p>
+                                                <button type="submit" name="pdfType" value="subject" class="btn btn-danger">
+                                                    <i class="fas fa-file-pdf me-2"></i>
+                                                    Generate PDF by Subject
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="col-md-6 mb-3">
+                                        <div class="card h-100 border-warning">
+                                            <div class="card-body text-center">
+                                                <i class="fas fa-file-alt fa-3x text-warning mb-3"></i>
+                                                <h6 class="card-title">PDF by Exam</h6>
+                                                <p class="card-text small text-muted">
+                                                    Create separate PDFs for each exam containing all questions of that exam
+                                                </p>
+                                                <button type="submit" name="pdfType" value="exam" class="btn btn-warning">
+                                                    <i class="fas fa-file-pdf me-2"></i>
+                                                    Generate PDF by Exam
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+
+                        <!-- PDF Information -->
+                        <div class="alert alert-info">
+                            <h6 class="alert-heading">
+                                <i class="fas fa-info-circle me-2"></i>
+                                PDF Generation Information
+                            </h6>
+                            <hr>
+                            <ul class="mb-0 small">
+                                <li><strong>PDF by Subject:</strong> Creates PDFs in <code>question_pdfs</code> folder</li>
+                                <li><strong>PDF by Exam:</strong> Creates PDFs in <code>question_pdfs_by_exam</code> folder</li>
+                                <li><strong>File Format:</strong> PDF files (.pdf) with questions and answers</li>
+                                <li><strong>Content:</strong> Question text, options, correct answer, exam details</li>
+                                <li><strong>Purpose:</strong> These PDFs can be used for importing questions into the system</li>
+                                <li><strong>Location:</strong> Files are created in your project root directory</li>
+                            </ul>
+                        </div>
+
+                        <!-- File Structure Preview -->
+                        <div class="card">
+                            <div class="card-header">
+                                <h6 class="mb-0">
+                                    <i class="fas fa-folder-tree me-2"></i>
+                                    Expected File Structure
+                                </h6>
+                            </div>
+                            <div class="card-body">
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <h6 class="text-danger">PDF by Subject</h6>
+                                        <pre class="small bg-light p-2 rounded"><code>question_pdfs/
+├── Mathematics_Questions.pdf
+├── Physics_Questions.pdf
+├── Chemistry_Questions.pdf
+└── Computer_Science_Questions.pdf</code></pre>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <h6 class="text-warning">PDF by Exam</h6>
+                                        <pre class="small bg-light p-2 rounded"><code>question_pdfs_by_exam/
+├── Mid_Term_Mathematics_Questions.pdf
+├── Final_Exam_Physics_Questions.pdf
+├── Quiz_Chemistry_Questions.pdf
+└── Test_Computer_Science_Questions.pdf</code></pre>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- PDF Sample Preview -->
+                        <div class="card mt-3">
+                            <div class="card-header">
+                                <h6 class="mb-0">
+                                    <i class="fas fa-eye me-2"></i>
+                                    PDF Content Preview
+                                </h6>
+                            </div>
+                            <div class="card-body">
+                                <div class="row">
+                                    <div class="col-12">
+                                        <div class="border p-3 bg-light rounded">
+                                            <h6 class="text-center text-danger">MATHEMATICS - IMPORT QUESTIONS</h6>
+                                            <hr>
+                                            <p><strong>EXAM 1: Mid Term Mathematics</strong></p>
+                                            <p class="small text-muted">Exam ID: 1 | Questions: 10 | Duration: 60 minutes</p>
+                                            
+                                            <p><strong>Q1: What is 2 + 2?</strong></p>
+                                            <p class="small">   A) 3<br>   B) 4<br>   C) 5<br>   D) 6</p>
+                                            <p class="small"><strong>   Correct Answer: B</strong></p>
+                                            
+                                            <hr>
+                                            <h6 class="text-center">SUBJECT SUMMARY</h6>
+                                            <table class="table table-sm">
+                                                <tr><td>Total Exams</td><td>3</td></tr>
+                                                <tr><td>Total Questions</td><td>25</td></tr>
+                                            </table>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <div class="d-flex justify-content-between">
+                            <a th:href="@{/admin/dashboard}" class="btn btn-secondary">
+                                <i class="fas fa-arrow-left me-2"></i>
+                                Back to Dashboard
+                            </a>
+                            <a th:href="@{/admin/exams}" class="btn btn-info">
+                                <i class="fas fa-list me-2"></i>
+                                View Exams
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

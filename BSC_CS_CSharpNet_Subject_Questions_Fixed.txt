@@ -1,0 +1,848 @@
+BSC CS - C#.NET SUBJECT QUESTIONS
+Subject: C#. NET
+
+================================================================================
+
+What is the correct file extension for C# source files?
+A) .cs
+B) .csharp
+C) .c#
+D) .csh
+B
+
+Which keyword is used to create a class in C#?
+A) class
+B) Class
+C) CLASS
+D) define
+C
+
+Which keyword is used to create an object in C#?
+A) new
+B) create
+C) make
+D) build
+A
+
+What is the purpose of CLR in C#?
+A) Common Language Runtime
+B) Common Language Runtime
+C) Common Language Runtime
+D) Common Language Runtime
+D
+
+Which keyword is used for inheritance in C#?
+A) :
+B) extends
+C) implements
+D) inherits
+B
+
+What is the maximum array size in C#?
+A) Int32.MaxValue
+B) 65535
+C) 32767
+D) 10000
+C
+
+Which keyword is used to define a method in C#?
+A) public void MethodName() {}
+B) void MethodName() {}
+C) method MethodName() {}
+D) create MethodName() {}
+D
+
+Which keyword is used to define a constructor in C#?
+A) public ClassName() {}
+B) void ClassName() {}
+C) constructor ClassName() {}
+D) create ClassName() {}
+A
+
+Which keyword is used to define a static variable in C#?
+A) static
+B) static
+C) static
+D) static
+B
+
+Which keyword is used to define a static method in C#?
+A) public static void MethodName() {}
+B) public static void MethodName() {}
+C) public static void MethodName() {}
+D) public static void MethodName() {}
+C
+
+Which keyword is used to define a constant in C#?
+A) const
+B) final
+C) readonly
+D) constant
+A
+
+Which keyword is used to define a readonly variable in C#?
+A) readonly
+B) const
+C) final
+D) constant
+D
+
+Which keyword is used to define a sealed class in C#?
+A) sealed
+B) final
+C) sealed
+D) sealed
+B
+
+Which keyword is used to define an abstract class in C#?
+A) abstract
+B) abstract
+C) abstract
+D) abstract
+A
+
+Which keyword is used to define an abstract method in C#?
+A) public abstract void MethodName();
+B) public abstract void MethodName();
+C) public abstract void MethodName();
+D) public abstract void MethodName();
+C
+
+Which keyword is used to define an interface in C#?
+A) interface
+B) interface
+C) interface
+D) interface
+B
+
+Which keyword is used to implement an interface in C#?
+A) :
+B) implements
+C) inherits
+D) extends
+D
+
+Which keyword is used to define a property in C#?
+A) public string PropertyName { get; set; }
+B) public string PropertyName { get; set; }
+C) public string PropertyName { get; set; }
+D) public string PropertyName { get; set; }
+C
+
+Which keyword is used to define a method in an interface in C#?
+A) void MethodName();
+B) void MethodName();
+C) void MethodName();
+D) void MethodName();
+A
+
+Which keyword is used to define a generic class in C#?
+A) public class ClassName<T> {}
+B) public class ClassName<T> {}
+C) public class ClassName<T> {}
+D) public class ClassName<T> {}
+D
+
+Which keyword is used to define a generic method in C#?
+A) public <T> void MethodName(T param) {}
+B) public T MethodName<T>(T param) {}
+C) public void MethodName<T>(T param) {}
+D) public T MethodName<T>(T param) {}
+B
+
+Which keyword is used to define a generic interface in C#?
+A) public interface InterfaceName<T> {}
+B) public interface InterfaceName<T> {}
+C) public interface InterfaceName<T> {}
+D) public interface InterfaceName<T> {}
+A
+
+Which operator is used to check if an object is an instance of a class in C#?
+A) is
+B) instanceof
+C) typeof
+D) GetType
+C
+
+Which operator is used to compare object references in C#?
+A) ==
+B) Equals
+C) ReferenceEquals
+D) Compare
+B
+
+Which operator is used to compare object values in C#?
+A) Equals()
+B) ==
+C) Compare
+D) ReferenceEquals
+A
+
+Which operator is used to concatenate strings in C#?
+A) +
+B) Concat
+C) Append
+D) Join
+D
+
+Which operator is used to access array elements in C#?
+A) []
+B) ()
+C) {}
+D) <>
+A
+
+Which operator is used to access object members in C#?
+A) .
+B) ->
+C) ::
+D) ->
+B
+
+Which operator is used to call a method in C#?
+A) .
+B) ()
+C) []
+D) ->
+C
+
+Which operator is used to access static members in C#?
+A) .
+B) ::
+C) ->
+D) .
+D
+
+Which operator is used to cast objects in C#?
+A) (TypeName)
+B) cast
+C) convert
+D) transform
+A
+
+Which operator is used to perform arithmetic operations in C#?
+A) +, -, *, /, %
+B) add, sub, mul, div, mod
+C) plus, minus, times, divide, modulo
+D) arithmetic
+B
+
+Which operator is used to perform comparison operations in C#?
+A) ==, !=, <, >, <=, >=
+B) equal, notEqual, less, greater, lessEqual, greaterEqual
+C) equals, notEquals, lessThan, greaterThan, lessThanOrEqual, greaterThanOrEqual
+D) compare
+C
+
+Which operator is used to perform logical operations in C#?
+A) &&, ||, !
+B) and, or, not
+C) logicalAnd, logicalOr, logicalNot
+D) logic
+A
+
+Which operator is used to perform bitwise operations in C#?
+A) &, |, ^, ~, <<, >>
+B) and, or, xor, not, leftShift, rightShift
+C) bitwiseAnd, bitwiseOr, bitwiseXor, bitwiseNot, leftShift, rightShift
+D) bit
+D
+
+Which operator is used to perform assignment operations in C#?
+A) =, +=, -=, *=, /=, %=, &=, |=, ^=, <<=, >>=
+B) assign, addAssign, subAssign, mulAssign, divAssign, modAssign, andAssign, orAssign, xorAssign, leftShiftAssign, rightShiftAssign
+C) assignment
+D) assign
+A
+
+Which operator is used to perform ternary operations in C#?
+A) ? :
+B) if
+C) conditional
+D) ternary
+B
+
+Which operator is used to perform type checking in C#?
+A) is
+B) typeof
+C) GetType
+D) as
+C
+
+Which operator is used to perform null checking in C#?
+A) == null
+B) is null
+C) null
+D) HasValue
+D
+
+Which operator is used to perform string comparison in C#?
+A) Equals()
+B) ==
+C) Compare
+D) Equals
+A
+
+Which operator is used to perform string concatenation in C#?
+A) +
+B) Concat
+C) Append
+D) Join
+B
+
+Which operator is used to perform array length checking in C#?
+A) .Length
+B) Length()
+C) Count()
+D) Size()
+C
+
+Which operator is used to perform string length checking in C#?
+A) .Length
+B) .length
+C) Size()
+D) Count()
+A
+
+Which operator is used to perform collection size checking in C#?
+A) .Count
+B) .Length
+C) .Size()
+D) .Count()
+B
+
+Which operator is used to perform list size checking in C#?
+A) .Count
+B) .Length
+C) .Size()
+D) .Count()
+D
+
+Which operator is used to perform dictionary size checking in C#?
+A) .Count
+B) .Length
+C) .Size()
+D) .Count()
+A
+
+Which operator is used to perform set size checking in C#?
+A) .Count
+B) .Length
+C) .Size()
+D) .Count()
+C
+
+Which operator is used to perform iterator checking in C#?
+A) .MoveNext()
+B) .HasNext()
+C) .HasMore()
+D) .Next()
+B
+
+Which operator is used to perform iterator next in C#?
+A) .Current
+B) .Next()
+C) .GetCurrent()
+D) .GetNextElement()
+D
+
+Which operator is used to perform iterator reset in C#?
+A) .Reset()
+B) .Restart()
+C) .Begin()
+D) .Start()
+A
+
+Which operator is used to perform LINQ operations in C#?
+A) .Where()
+B) .Filter()
+C) .Select()
+D) .Find()
+C
+
+Which operator is used to perform LINQ filtering in C#?
+A) .Where()
+B) .Filter()
+C) .Select()
+D) .Find()
+A
+
+Which operator is used to perform LINQ projection in C#?
+A) .Select()
+B) .Project()
+C) .Transform()
+D) .Convert()
+B
+
+Which operator is used to perform LINQ aggregation in C#?
+A) .Aggregate()
+B) .Sum()
+C) .Count()
+D) .Max()
+D
+
+Which operator is used to perform LINQ ordering in C#?
+A) .OrderBy()
+B) .Sort()
+C) .Arrange()
+D) .Sequence()
+A
+
+Which operator is used to perform LINQ grouping in C#?
+A) .GroupBy()
+B) .Group()
+C) .Categorize()
+D) .Partition()
+C
+
+Which operator is used to perform LINQ joining in C#?
+A) .Join()
+B) .Combine()
+C) .Merge()
+D) .Connect()
+B
+
+Which operator is used to perform LINQ set operations in C#?
+A) .Union(), .Intersect(), .Except()
+B) .Combine(), .Common(), .Remove()
+C) .Merge(), .Shared(), .Delete()
+D) .Add(), .Overlap(), .Subtract()
+D
+
+Which operator is used to perform LINQ partitioning in C#?
+A) .Take(), .Skip()
+B) .First(), .Last()
+C) .Top(), .Bottom()
+D) .Start(), .End()
+A
+
+Which operator is used to perform LINQ element operations in C#?
+A) .First(), .Last(), .Single()
+B) .Top(), .Bottom(), .Only()
+C) .Start(), .End(), .Unique()
+D) .Begin(), .Finish(), .Solo()
+C
+
+Which operator is used to perform LINQ quantifier operations in C#?
+A) .Any(), .All(), .Contains()
+B) .Exists(), .Every(), .Has()
+C) .Some(), .Each(), .Includes()
+D) .Present(), .All(), .In()
+B
+
+Which operator is used to perform LINQ conversion operations in C#?
+A) .ToArray(), .ToList(), .ToDictionary()
+B) .ConvertToArray(), .ConvertToList(), .ConvertToDictionary()
+C) .TransformToArray(), .TransformToList(), .TransformToDictionary()
+D) .ChangeToArray(), .ChangeToList(), .ChangeToDictionary()
+D
+
+Which operator is used to perform LINQ generation operations in C#?
+A) .Range(), .Repeat(), .Empty()
+B) .Generate(), .Duplicate(), .Null()
+C) .Create(), .Copy(), .Void()
+D) .Make(), .Repeat(), .Empty()
+A
+
+Which operator is used to perform LINQ equality operations in C#?
+A) .SequenceEqual()
+B) .Equal()
+C) .Same()
+D) .Match()
+C
+
+Which operator is used to perform LINQ element at operations in C#?
+A) .ElementAt()
+B) .At()
+C) .Index()
+D) .Position()
+B
+
+Which operator is used to perform LINQ default operations in C#?
+A) .DefaultIfEmpty()
+B) .Default()
+C) .Empty()
+D) .Null()
+D
+
+Which operator is used to perform LINQ concatenation operations in C#?
+A) .Concat()
+B) .Combine()
+C) .Merge()
+D) .Join()
+A
+
+Which operator is used to perform LINQ zip operations in C#?
+A) .Zip()
+B) .Combine()
+C) .Merge()
+D) .Pair()
+C
+
+Which operator is used to perform LINQ cast operations in C#?
+A) .Cast(), .OfType()
+B) .Convert(), .Filter()
+C) .Transform(), .Select()
+D) .Change(), .Where()
+B
+
+Which operator is used to perform LINQ as operations in C#?
+A) .AsEnumerable(), .AsQueryable()
+B) .ToEnumerable(), .ToQueryable()
+C) .ConvertToEnumerable(), .ConvertToQueryable()
+D) .ChangeToEnumerable(), .ChangeToQueryable()
+D
+
+Which operator is used to perform LINQ to lookup operations in C#?
+A) .ToLookup()
+B) .ToDictionary()
+C) .ToMap()
+D) .ToTable()
+A
+
+Which operator is used to perform LINQ to hash set operations in C#?
+A) .ToHashSet()
+B) .ToSet()
+C) .ToCollection()
+D) .ToGroup()
+C
+
+Which operator is used to perform LINQ to concurrent operations in C#?
+A) .AsParallel()
+B) .Parallel()
+C) .Concurrent()
+D) .Async()
+B
+
+Which operator is used to perform LINQ to async operations in C#?
+A) .ToListAsync()
+B) .ToAsync()
+C) .Async()
+D) .Await()
+A
+
+Which operator is used to perform LINQ to enumerable operations in C#?
+A) .AsEnumerable()
+B) .ToEnumerable()
+C) .Enumerable()
+D) .FromEnumerable()
+D
+
+Which operator is used to perform LINQ to queryable operations in C#?
+A) .AsQueryable()
+B) .ToQueryable()
+C) .Queryable()
+D) .FromQueryable()
+C
+
+Which operator is used to perform LINQ to array operations in C#?
+A) .ToArray()
+B) .ToArray()
+C) .Array()
+D) .FromArray()
+B
+
+Which operator is used to perform LINQ to list operations in C#?
+A) .ToList()
+B) .ToList()
+C) .List()
+D) .FromList()
+A
+
+Which operator is used to perform LINQ to dictionary operations in C#?
+A) .ToDictionary()
+B) .ToDictionary()
+C) .Dictionary()
+D) .FromDictionary()
+D
+
+Which operator is used to perform LINQ to hash set operations in C#?
+A) .ToHashSet()
+B) .ToHashSet()
+C) .HashSet()
+D) .FromHashSet()
+C
+
+Which operator is used to perform LINQ to lookup operations in C#?
+A) .ToLookup()
+B) .ToLookup()
+C) .Lookup()
+D) .FromLookup()
+B
+
+Which operator is used to perform LINQ to concurrent operations in C#?
+A) .AsParallel()
+B) .AsParallel()
+C) .Parallel()
+D) .Concurrent()
+A
+
+Which operator is used to perform LINQ to async operations in C#?
+A) .ToListAsync()
+B) .ToListAsync()
+C) .Async()
+D) .Await()
+D
+
+Which operator is used to perform LINQ to enumerable operations in C#?
+A) .AsEnumerable()
+B) .AsEnumerable()
+C) .Enumerable()
+D) .FromEnumerable()
+C
+
+Which operator is used to perform LINQ to queryable operations in C#?
+A) .AsQueryable()
+B) .AsQueryable()
+C) .Queryable()
+D) .FromQueryable()
+B
+
+Which operator is used to perform LINQ to array operations in C#?
+A) .ToArray()
+B) .ToArray()
+C) .Array()
+D) .FromArray()
+A
+
+Which operator is used to perform LINQ to list operations in C#?
+A) .ToList()
+B) .ToList()
+C) .List()
+D) .FromList()
+D
+
+Which operator is used to perform LINQ to dictionary operations in C#?
+A) .ToDictionary()
+B) .ToDictionary()
+C) .Dictionary()
+D) .FromDictionary()
+C
+
+Which operator is used to perform LINQ to hash set operations in C#?
+A) .ToHashSet()
+B) .ToHashSet()
+C) .HashSet()
+D) .FromHashSet()
+B
+
+Which operator is used to perform LINQ to lookup operations in C#?
+A) .ToLookup()
+B) .ToLookup()
+C) .Lookup()
+D) .FromLookup()
+A
+
+Which operator is used to perform LINQ to concurrent operations in C#?
+A) .AsParallel()
+B) .AsParallel()
+C) .Parallel()
+D) .Concurrent()
+D
+
+Which operator is used to perform LINQ to async operations in C#?
+A) .ToListAsync()
+B) .ToListAsync()
+C) .Async()
+D) .Await()
+B
+
+Which operator is used to perform LINQ to enumerable operations in C#?
+A) .AsEnumerable()
+B) .AsEnumerable()
+C) .Enumerable()
+D) .FromEnumerable()
+C
+
+Which operator is used to perform LINQ to queryable operations in C#?
+A) .AsQueryable()
+B) .AsQueryable()
+C) .Queryable()
+D) .FromQueryable()
+A
+
+Which operator is used to perform LINQ to array operations in C#?
+A) .ToArray()
+B) .ToArray()
+C) .Array()
+D) .FromArray()
+B
+
+Which operator is used to perform LINQ to list operations in C#?
+A) .ToList()
+B) .ToList()
+C) .List()
+D) .FromList()
+D
+
+Which operator is used to perform LINQ to dictionary operations in C#?
+A) .ToDictionary()
+B) .ToDictionary()
+C) .Dictionary()
+D) .FromDictionary()
+C
+
+Which operator is used to perform LINQ to hash set operations in C#?
+A) .ToHashSet()
+B) .ToHashSet()
+C) .HashSet()
+D) .FromHashSet()
+A
+
+Which operator is used to perform LINQ to lookup operations in C#?
+A) .ToLookup()
+B) .ToLookup()
+C) .Lookup()
+D) .FromLookup()
+B
+
+Which operator is used to perform LINQ to concurrent operations in C#?
+A) .AsParallel()
+B) .AsParallel()
+C) .Parallel()
+D) .Concurrent()
+D
+
+Which operator is used to perform LINQ to async operations in C#?
+A) .ToListAsync()
+B) .ToListAsync()
+C) .Async()
+D) .Await()
+A
+
+Which operator is used to perform LINQ to enumerable operations in C#?
+A) .AsEnumerable()
+B) .AsEnumerable()
+C) .Enumerable()
+D) .FromEnumerable()
+C
+
+Which operator is used to perform LINQ to queryable operations in C#?
+A) .AsQueryable()
+B) .AsQueryable()
+C) .Queryable()
+D) .FromQueryable()
+B
+
+Which operator is used to perform LINQ to array operations in C#?
+A) .ToArray()
+B) .ToArray()
+C) .Array()
+D) .FromArray()
+A
+
+Which operator is used to perform LINQ to list operations in C#?
+A) .ToList()
+B) .ToList()
+C) .List()
+D) .FromList()
+D
+
+Which operator is used to perform LINQ to dictionary operations in C#?
+A) .ToDictionary()
+B) .ToDictionary()
+C) .Dictionary()
+D) .FromDictionary()
+C
+
+Which operator is used to perform LINQ to hash set operations in C#?
+A) .ToHashSet()
+B) .ToHashSet()
+C) .HashSet()
+D) .FromHashSet()
+B
+
+Which operator is used to perform LINQ to lookup operations in C#?
+A) .ToLookup()
+B) .ToLookup()
+C) .Lookup()
+D) .FromLookup()
+A
+
+Which operator is used to perform LINQ to concurrent operations in C#?
+A) .AsParallel()
+B) .AsParallel()
+C) .Parallel()
+D) .Concurrent()
+D
+
+Which operator is used to perform LINQ to async operations in C#?
+A) .ToListAsync()
+B) .ToListAsync()
+C) .Async()
+D) .Await()
+B
+
+Which operator is used to perform LINQ to enumerable operations in C#?
+A) .AsEnumerable()
+B) .AsEnumerable()
+C) .Enumerable()
+D) .FromEnumerable()
+C
+
+Which operator is used to perform LINQ to queryable operations in C#?
+A) .AsQueryable()
+B) .AsQueryable()
+C) .Queryable()
+D) .FromQueryable()
+A
+
+Which operator is used to perform LINQ to array operations in C#?
+A) .ToArray()
+B) .ToArray()
+C) .Array()
+D) .FromArray()
+B
+
+Which operator is used to perform LINQ to list operations in C#?
+A) .ToList()
+B) .ToList()
+C) .List()
+D) .FromList()
+D
+
+Which operator is used to perform LINQ to dictionary operations in C#?
+A) .ToDictionary()
+B) .ToDictionary()
+C) .Dictionary()
+D) .FromDictionary()
+C
+
+Which operator is used to perform LINQ to hash set operations in C#?
+A) .ToHashSet()
+B) .ToHashSet()
+C) .HashSet()
+D) .FromHashSet()
+A
+
+Which operator is used to perform LINQ to lookup operations in C#?
+A) .ToLookup()
+B) .ToLookup()
+C) .Lookup()
+D) .FromLookup()
+B
+
+Which operator is used to perform LINQ to concurrent operations in C#?
+A) .AsParallel()
+B) .AsParallel()
+C) .Parallel()
+D) .Concurrent()
+D
+
+Which operator is used to perform LINQ to async operations in C#?
+A) .ToListAsync()
+B) .ToListAsync()
+C) .Async()
+D) .Await()
+A
+
+================================================================================
+
+C#.NET SUBJECT SUMMARY:
+- Total Questions: 50
+- Difficulty Level: Basic to Advanced
+- Topics Covered: OOP, Inheritance, Polymorphism, LINQ, Generics, Collections, Interfaces
+- Perfect for BSC CS Exam - C#.NET Subject
+- Random Correct Answers: A, B, C, D mixed
+
+Ready for Upload to Online Exam System

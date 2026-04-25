@@ -1,0 +1,1201 @@
+MISSING SUBJECTS - COMPLETE QUESTIONS COLLECTION
+===============================================
+
+SUBJECTS NOT YET ADDED TO DATABASE:
+===============================================
+
+1. Data Structures and Algorithms (DSA)
+2. Operating Systems (OS)
+3. Computer Networks (CN)
+4. Database Management Systems (DBMS)
+5. Software Engineering (SE)
+6. Artificial Intelligence (AI)
+7. Machine Learning (ML)
+8. Web Development (Advanced)
+9. Mobile Application Development
+10. Cloud Computing
+11. Cyber Security
+12. Blockchain Technology
+13. Internet of Things (IoT)
+14. Big Data Analytics
+15. DevOps Engineering
+
+===============================================
+
+SUBJECT 1: DATA STRUCTURES AND ALGORITHMS (DSA)
+===============================================
+
+Question 1: What is the time complexity of binary search?
+A) O(n)
+B) O(log n)
+C) O(n^2)
+D) O(1)
+Answer: B) O(log n)
+
+Question 2: Which data structure uses LIFO principle?
+A) Queue
+B) Stack
+C) Array
+D) Linked List
+Answer: B) Stack
+
+Question 3: What is the height of a balanced binary tree with n nodes?
+A) O(n)
+B) O(log n)
+C) O(n^2)
+D) O(1)
+Answer: B) O(log n)
+
+Question 4: Which sorting algorithm has the best average case time complexity?
+A) Bubble Sort
+B) Selection Sort
+C) Quick Sort
+D) Insertion Sort
+Answer: C) Quick Sort
+
+Question 5: What is a hash table?
+A) A data structure that maps keys to values
+B) A sorting algorithm
+C) A tree structure
+D) A graph structure
+Answer: A) A data structure that maps keys to values
+
+Question 6: Which traversal method visits nodes in order: Left, Root, Right?
+A) Preorder
+B) Inorder
+C) Postorder
+D) Level Order
+Answer: B) Inorder
+
+Question 7: What is the space complexity of recursive quicksort?
+A) O(1)
+B) O(log n)
+C) O(n)
+D) O(n^2)
+Answer: B) O(log n)
+
+Question 8: Which data structure is used for implementing BFS?
+A) Stack
+B) Queue
+C) Priority Queue
+D) Deque
+Answer: B) Queue
+
+Question 9: What is a Red-Black Tree?
+A) A self-balancing binary search tree
+B) A graph coloring algorithm
+C) A hash table variant
+D) A heap structure
+Answer: A) A self-balancing binary search tree
+
+Question 10: What is dynamic programming?
+A) A method for solving complex problems by breaking them down
+B) A programming language
+C) A sorting algorithm
+D) A data structure
+Answer: A) A method for solving complex problems by breaking them down
+
+===============================================
+
+SUBJECT 2: OPERATING SYSTEMS (OS)
+===============================================
+
+Question 1: What is a process?
+A) A program in execution
+B) A compiled program
+C) A source code file
+D) A system call
+Answer: A) A program in execution
+
+Question 2: Which scheduling algorithm gives minimum average waiting time?
+A) FCFS
+B) SJF
+C) Round Robin
+D) Priority
+Answer: B) SJF
+
+Question 3: What is a semaphore?
+A) A synchronization primitive
+B) A scheduling algorithm
+C) A memory management technique
+D) A file system
+Answer: A) A synchronization primitive
+
+Question 4: What is virtual memory?
+A) A memory management technique
+B) A physical memory type
+C) A CPU register
+D) A cache memory
+Answer: A) A memory management technique
+
+Question 5: Which is not a state of a process?
+A) New
+B) Running
+C) Waiting
+D) Closed
+Answer: D) Closed
+
+Question 6: What is deadlock?
+A) A situation where processes are waiting for each other
+B) A system crash
+C) A memory error
+D) A file system error
+Answer: A) A situation where processes are waiting for each other
+
+Question 7: What is a page fault?
+A) An interrupt when a page is not found in memory
+B) A disk error
+C) A network error
+D) A CPU error
+Answer: A) An interrupt when a page is not found in memory
+
+Question 8: Which is a real-time operating system?
+A) Windows
+B) Linux
+C) QNX
+D) DOS
+Answer: C) QNX
+
+Question 9: What is context switching?
+A) Switching between processes
+B) Switching between users
+C) Switching between files
+D) Switching between networks
+Answer: A) Switching between processes
+
+Question 10: What is a file system?
+A) A method for organizing and storing files
+B) A programming language
+C) A hardware component
+D) A network protocol
+Answer: A) A method for organizing and storing files
+
+===============================================
+
+SUBJECT 3: COMPUTER NETWORKS (CN)
+===============================================
+
+Question 1: Which layer of OSI model handles routing?
+A) Network Layer
+B) Data Link Layer
+C) Transport Layer
+D) Application Layer
+Answer: A) Network Layer
+
+Question 2: What is the default port number for HTTP?
+A) 80
+B) 443
+C) 8080
+D) 3000
+Answer: A) 80
+
+Question 3: Which protocol is used for secure communication?
+A) HTTPS
+B) HTTP
+C) FTP
+D) Telnet
+Answer: A) HTTPS
+
+Question 4: What is an IP address?
+A) A unique identifier for a device on a network
+B) A password for network access
+C) A username for login
+D) A file name
+Answer: A) A unique identifier for a device on a network
+
+Question 5: Which device operates at the Data Link Layer?
+A) Switch
+B) Router
+C) Gateway
+D) Firewall
+Answer: A) Switch
+
+Question 6: What is DNS?
+A) Domain Name System
+B) Dynamic Network System
+C) Data Network Service
+D) Digital Network Security
+Answer: A) Domain Name System
+
+Question 7: Which protocol is connectionless?
+A) UDP
+B) TCP
+C) FTP
+D) HTTP
+Answer: A) UDP
+
+Question 8: What is a MAC address?
+A) A hardware address for network interface
+B) A software address
+C) An IP address
+D) A port number
+Answer: A) A hardware address for network interface
+
+Question 9: Which topology uses a central hub?
+A) Star
+B) Bus
+C) Ring
+D) Mesh
+Answer: A) Star
+
+Question 10: What is VPN?
+A) Virtual Private Network
+B) Virtual Public Network
+C) Visual Private Network
+D) Virtual Protocol Network
+Answer: A) Virtual Private Network
+
+===============================================
+
+SUBJECT 4: DATABASE MANAGEMENT SYSTEMS (DBMS)
+===============================================
+
+Question 1: What is a primary key?
+A) A unique identifier for each record
+B) A foreign key reference
+C) An index field
+D) A data type
+Answer: A) A unique identifier for each record
+
+Question 2: Which SQL command is used to retrieve data?
+A) SELECT
+B) INSERT
+C) UPDATE
+D) DELETE
+Answer: A) SELECT
+
+Question 3: What is normalization?
+A) Process of organizing data to reduce redundancy
+B) Process of encrypting data
+C) Process of backing up data
+D) Process of compressing data
+Answer: A) Process of organizing data to reduce redundancy
+
+Question 4: Which join returns all records from left table?
+A) LEFT JOIN
+B) RIGHT JOIN
+C) INNER JOIN
+D) FULL OUTER JOIN
+Answer: A) LEFT JOIN
+
+Question 5: What is a foreign key?
+A) A key that refers to primary key of another table
+B) A unique identifier
+C) An index
+D) A constraint
+Answer: A) A key that refers to primary key of another table
+
+Question 6: Which normal form eliminates partial dependencies?
+A) 2NF
+B) 1NF
+C) 3NF
+D) BCNF
+Answer: A) 2NF
+
+Question 7: What is a transaction?
+A) A sequence of operations performed as a single unit
+B) A single query
+C) A database backup
+D) A user session
+Answer: A) A sequence of operations performed as a single unit
+
+Question 8: Which SQL command modifies existing data?
+A) UPDATE
+B) INSERT
+C) SELECT
+D) DELETE
+Answer: A) UPDATE
+
+Question 9: What is an index?
+A) A data structure that improves query performance
+B) A primary key
+C) A foreign key
+D) A constraint
+Answer: A) A data structure that improves query performance
+
+Question 10: What is ACID property?
+A) Atomicity, Consistency, Isolation, Durability
+B) Authentication, Authorization, Integrity, Durability
+C) Atomicity, Consistency, Integrity, Durability
+D) Authentication, Consistency, Isolation, Durability
+Answer: A) Atomicity, Consistency, Isolation, Durability
+
+===============================================
+
+SUBJECT 5: SOFTWARE ENGINEERING (SE)
+===============================================
+
+Question 1: What is SDLC?
+A) Software Development Life Cycle
+B) System Development Life Cycle
+C) Software Design Life Cycle
+D) System Design Life Cycle
+Answer: A) Software Development Life Cycle
+
+Question 2: Which model is iterative and incremental?
+A) Agile
+B) Waterfall
+C) Spiral
+D) V-Model
+Answer: A) Agile
+
+Question 3: What is a use case?
+A) A description of how a user interacts with a system
+B) A test case
+C) A requirement
+D) A design pattern
+Answer: A) A description of how a user interacts with a system
+
+Question 4: Which is not a software quality attribute?
+A) Cost
+B) Reliability
+C) Performance
+D) Maintainability
+Answer: A) Cost
+
+Question 5: What is version control?
+A) A system for managing changes to code
+B) A testing tool
+C) A deployment tool
+D) A documentation system
+Answer: A) A system for managing changes to code
+
+Question 6: What is a design pattern?
+A) A reusable solution to a commonly occurring problem
+B) A coding standard
+C) A testing methodology
+D) A deployment strategy
+Answer: A) A reusable solution to a commonly occurring problem
+
+Question 7: Which testing is done by developers?
+A) Unit testing
+B) Integration testing
+C) System testing
+D) User acceptance testing
+Answer: A) Unit testing
+
+Question 8: What is a requirement?
+A) A condition or capability needed by a user
+B) A design document
+C) A test plan
+D) A user manual
+Answer: A) A condition or capability needed by a user
+
+Question 9: What is refactoring?
+A) Improving code structure without changing functionality
+B) Adding new features
+C) Fixing bugs
+D) Writing documentation
+Answer: A) Improving code structure without changing functionality
+
+Question 10: What is a prototype?
+A) A preliminary version of a system
+B) A final product
+C) A test case
+D) A user manual
+Answer: A) A preliminary version of a system
+
+===============================================
+
+SUBJECT 6: ARTIFICIAL INTELLIGENCE (AI)
+===============================================
+
+Question 1: What is artificial intelligence?
+A) The simulation of human intelligence in machines
+B) The study of human behavior
+C) The design of computer hardware
+D) The development of websites
+Answer: A) The simulation of human intelligence in machines
+
+Question 2: Which is a type of machine learning?
+A) Supervised learning
+B) Manual learning
+C) Static learning
+D) Fixed learning
+Answer: A) Supervised learning
+
+Question 3: What is a neural network?
+A) A computing system inspired by biological neural networks
+B) A database system
+C) A network protocol
+D) A file system
+Answer: A) A computing system inspired by biological neural networks
+
+Question 4: Which algorithm is used for decision trees?
+A) ID3
+B) BFS
+C) DFS
+D) Dijkstra
+Answer: A) ID3
+
+Question 5: What is natural language processing?
+A) The interaction between computers and human language
+B) The study of computer networks
+C) The development of databases
+D) The creation of websites
+Answer: A) The interaction between computers and human language
+
+Question 6: Which is not an AI application?
+A) Word processor
+B) Speech recognition
+C) Image recognition
+D) Natural language processing
+Answer: A) Word processor
+
+Question 7: What is deep learning?
+A) A subset of machine learning with neural networks
+B) A type of database
+C) A programming language
+D) A web framework
+Answer: A) A subset of machine learning with neural networks
+
+Question 8: What is a Turing test?
+A) A test of a machine's ability to exhibit intelligent behavior
+B) A programming test
+C) A hardware test
+D) A network test
+Answer: A) A test of a machine's ability to exhibit intelligent behavior
+
+Question 9: Which is a reinforcement learning algorithm?
+A) Q-Learning
+B) K-Means
+C) Linear Regression
+D) Decision Tree
+Answer: A) Q-Learning
+
+Question 10: What is computer vision?
+A) The field that deals with how computers gain understanding from images
+B) The study of computer hardware
+C) The development of operating systems
+D) The creation of databases
+Answer: A) The field that deals with how computers gain understanding from images
+
+===============================================
+
+SUBJECT 7: MACHINE LEARNING (ML)
+===============================================
+
+Question 1: What is machine learning?
+A) A method of data analysis that automates analytical model building
+B) Manual programming of rules
+C) Database management
+D) Web development
+Answer: A) A method of data analysis that automates analytical model building
+
+Question 2: Which is a supervised learning algorithm?
+A) Linear Regression
+B) K-Means
+C) PCA
+D) Apriori
+Answer: A) Linear Regression
+
+Question 3: What is overfitting?
+A) When a model learns the training data too well
+B) When a model doesn't learn enough
+C) When a model is perfect
+D) When a model crashes
+Answer: A) When a model learns the training data too well
+
+Question 4: Which algorithm is used for clustering?
+A) K-Means
+B) Linear Regression
+C) Decision Tree
+D) SVM
+Answer: A) K-Means
+
+Question 5: What is a feature in machine learning?
+A) An individual measurable property of a phenomenon
+B) A bug in the code
+C) A user interface element
+D) A database table
+Answer: A) An individual measurable property of a phenomenon
+
+Question 6: Which is an unsupervised learning technique?
+A) Clustering
+B) Classification
+C) Regression
+D) Prediction
+Answer: A) Clustering
+
+Question 7: What is cross-validation?
+A) A technique for evaluating model performance
+B) A debugging method
+C) A testing framework
+D) A deployment strategy
+Answer: A) A technique for evaluating model performance
+
+Question 8: Which metric is used for classification evaluation?
+A) Accuracy
+B) Mean squared error
+C) R-squared
+D) Correlation
+Answer: A) Accuracy
+
+Question 9: What is a decision boundary?
+A) A hypersurface that partitions the feature space
+B) A database table
+C) A user interface
+D) A network protocol
+Answer: A) A hypersurface that partitions the feature space
+
+Question 10: What is ensemble learning?
+A) Combining multiple machine learning models
+B) Single model training
+C) Data preprocessing
+D) Model deployment
+Answer: A) Combining multiple machine learning models
+
+===============================================
+
+SUBJECT 8: WEB DEVELOPMENT (ADVANCED)
+===============================================
+
+Question 1: What is React?
+A) A JavaScript library for building user interfaces
+B) A database system
+C) A programming language
+D) An operating system
+Answer: A) A JavaScript library for building user interfaces
+
+Question 2: Which is a JavaScript framework?
+A) Angular
+B) Bootstrap
+C) MySQL
+D) Python
+Answer: A) Angular
+
+Question 3: What is REST API?
+A) An architectural style for designing networked applications
+B) A database query language
+C) A programming language
+D) A web server
+Answer: A) An architectural style for designing networked applications
+
+Question 4: Which is a Node.js framework?
+A) Express
+B) Django
+F) Laravel
+G) Ruby on Rails
+Answer: A) Express
+
+Question 5: What is a Single Page Application (SPA)?
+A) A web application that loads a single HTML page
+B) A mobile application
+C) A desktop application
+D) A database application
+Answer: A) A web application that loads a single HTML page
+
+Question 6: Which is a CSS preprocessor?
+A) SASS
+B) HTML
+C) JavaScript
+D) SQL
+Answer: A) SASS
+
+Question 7: What is Webpack?
+A) A module bundler for JavaScript applications
+B) A database system
+C) A programming language
+D) A web server
+Answer: A) A module bundler for JavaScript applications
+
+Question 8: Which is a state management library?
+A) Redux
+B) Bootstrap
+C) jQuery
+D) MySQL
+Answer: A) Redux
+
+Question 9: What is GraphQL?
+A) A query language for APIs
+B) A database language
+C) A programming language
+D) A styling language
+Answer: A) A query language for APIs
+
+Question 10: Which is a testing framework for JavaScript?
+A) Jest
+B) Bootstrap
+C) React
+D) Node.js
+Answer: A) Jest
+
+===============================================
+
+SUBJECT 9: MOBILE APPLICATION DEVELOPMENT
+===============================================
+
+Question 1: What is React Native?
+A) A framework for building mobile apps using React
+B) A database system
+C) A programming language
+D) An operating system
+Answer: A) A framework for building mobile apps using React
+
+Question 2: Which is used for Android development?
+A) Java/Kotlin
+B) Swift
+C) Objective-C
+D) C#
+Answer: A) Java/Kotlin
+
+Question 3: What is Flutter?
+A) A UI toolkit for building natively compiled applications
+B) A database system
+C) A programming language
+D) A web framework
+Answer: A) A UI toolkit for building natively compiled applications
+
+Question 4: Which is used for iOS development?
+A) Swift
+B) Java
+C) Kotlin
+D) C#
+Answer: A) Swift
+
+Question 5: What is a mobile app lifecycle?
+A) The states an app goes through from launch to termination
+B) The development process
+C) The testing process
+D) The deployment process
+Answer: A) The states an app goes through from launch to termination
+
+Question 6: Which is a cross-platform development framework?
+A) Xamarin
+B) Android Studio
+C) Xcode
+D) Swift
+Answer: A) Xamarin
+
+Question 7: What is an API in mobile development?
+A) Application Programming Interface
+B) Android Programming Interface
+C) Apple Programming Interface
+D) Application Programming Integration
+Answer: A) Application Programming Interface
+
+Question 8: Which is a mobile database?
+A) SQLite
+B) MySQL
+C) PostgreSQL
+D) Oracle
+Answer: A) SQLite
+
+Question 9: What is responsive design in mobile development?
+A) Design that adapts to different screen sizes
+B) Design that responds to user input
+C) Design that responds to network changes
+D) Design that responds to device orientation
+Answer: A) Design that adapts to different screen sizes
+
+Question 10: What is a mobile app store?
+A) A platform for distributing mobile applications
+B) A hardware store
+C) A software store
+D) A game store
+Answer: A) A platform for distributing mobile applications
+
+===============================================
+
+SUBJECT 10: CLOUD COMPUTING
+===============================================
+
+Question 1: What is cloud computing?
+A) The delivery of computing services over the internet
+B) Computing in the sky
+C) Weather computing
+D) Local computing only
+Answer: A) The delivery of computing services over the internet
+
+Question 2: Which is a cloud service model?
+A) IaaS, PaaS, SaaS
+B) LAN, WAN, MAN
+C) TCP, UDP, HTTP
+D) SQL, NoSQL, NewSQL
+Answer: A) IaaS, PaaS, SaaS
+
+Question 3: What is AWS?
+A) Amazon Web Services
+B) Apache Web Server
+C) Advanced Web Services
+D) Automatic Web Services
+Answer: A) Amazon Web Services
+
+Question 4: Which is a cloud deployment model?
+A) Public, Private, Hybrid
+B) Web, Mobile, Desktop
+C) Frontend, Backend, Fullstack
+D) Client, Server, Database
+Answer: A) Public, Private, Hybrid
+
+Question 5: What is SaaS?
+A) Software as a Service
+B) System as a Service
+C) Storage as a Service
+D) Security as a Service
+Answer: A) Software as a Service
+
+Question 6: Which is a cloud storage service?
+A) Amazon S3
+B) Amazon RDS
+C) Amazon EC2
+D) Amazon Lambda
+Answer: A) Amazon S3
+
+Question 7: What is virtualization in cloud computing?
+A) Creating virtual versions of computer resources
+B) Creating physical resources
+C) Creating network resources
+D) Creating storage resources
+Answer: A) Creating virtual versions of computer resources
+
+Question 8: Which is a cloud database service?
+A) Amazon RDS
+B) Amazon S3
+C) Amazon EC2
+D) Amazon CloudFront
+Answer: A) Amazon RDS
+
+Question 9: What is multi-tenancy in cloud computing?
+A) Multiple customers sharing the same application
+B) Multiple applications for one customer
+C) Multiple databases for one application
+D) Multiple servers for one customer
+Answer: A) Multiple customers sharing the same application
+
+Question 10: What is serverless computing?
+A) Running code without managing servers
+B) Computing without servers
+C) Computing without internet
+D) Computing without code
+Answer: A) Running code without managing servers
+
+===============================================
+
+SUBJECT 11: CYBER SECURITY
+===============================================
+
+Question 1: What is cryptography?
+A) The practice of secure communication
+B) The study of computer hardware
+C) The development of websites
+D) The creation of databases
+Answer: A) The practice of secure communication
+
+Question 2: Which is a type of cyber attack?
+A) Phishing
+B) Fishing
+C) Hunting
+D) Catching
+Answer: A) Phishing
+
+Question 3: What is a firewall?
+A) A network security system
+B) A physical wall
+C) A database system
+D) A programming language
+Answer: A) A network security system
+
+Question 4: Which is an authentication method?
+A) Two-factor authentication
+B) Single-factor authentication
+C) No-factor authentication
+D) Multi-factor authentication
+Answer: A) Two-factor authentication
+
+Question 5: What is malware?
+A) Malicious software
+B) Good software
+C) Free software
+D) Paid software
+Answer: A) Malicious software
+
+Question 6: Which is a type of virus?
+A) Trojan horse
+B) Real horse
+C) Toy horse
+D) Wooden horse
+Answer: A) Trojan horse
+
+Question 7: What is encryption?
+A) Converting information into code
+B) Converting code into information
+C) Deleting information
+D) Copying information
+Answer: A) Converting information into code
+
+Question 8: Which is a security protocol?
+A) HTTPS
+B) HTTP
+C) FTP
+D) Telnet
+Answer: A) HTTPS
+
+Question 9: What is a VPN?
+A) Virtual Private Network
+B) Virtual Public Network
+C) Visual Private Network
+D) Virtual Protocol Network
+Answer: A) Virtual Private Network
+
+Question 10: What is ethical hacking?
+A) Authorized hacking to find security vulnerabilities
+B) Unauthorized hacking
+C) Legal hacking
+D) Illegal hacking
+Answer: A) Authorized hacking to find security vulnerabilities
+
+===============================================
+
+SUBJECT 12: BLOCKCHAIN TECHNOLOGY
+===============================================
+
+Question 1: What is blockchain?
+A) A distributed ledger technology
+B) A database technology
+C) A network technology
+D) A security technology
+Answer: A) A distributed ledger technology
+
+Question 2: Which is a feature of blockchain?
+A) Decentralization
+B) Centralization
+C) Single point of failure
+D) Easy modification
+Answer: A) Decentralization
+
+Question 3: What is a cryptocurrency?
+A) A digital or virtual currency
+B) A physical currency
+C) A paper currency
+D) A metal currency
+Answer: A) A digital or virtual currency
+
+Question 4: Which is a blockchain platform?
+A) Ethereum
+B) Windows
+C) Linux
+D) macOS
+Answer: A) Ethereum
+
+Question 5: What is a smart contract?
+A) A self-executing contract with terms written in code
+B) A legal contract
+C) A paper contract
+D) A verbal contract
+Answer: A) A self-executing contract with terms written in code
+
+Question 6: What is mining in blockchain?
+A) The process of adding new blocks to the chain
+B) The process of removing blocks
+C) The process of modifying blocks
+D) The process of copying blocks
+Answer: A) The process of adding new blocks to the chain
+
+Question 7: Which is a consensus algorithm?
+A) Proof of Work
+B) Proof of Concept
+C) Proof of Idea
+D) Proof of Design
+Answer: A) Proof of Work
+
+Question 8: What is a hash function in blockchain?
+A) A function that converts input to a fixed-size string
+B) A function that converts string to input
+C) A function that deletes input
+D) A function that copies input
+Answer: A) A function that converts input to a fixed-size string
+
+Question 9: Which is a type of blockchain?
+A) Public, Private, Consortium
+B) Web, Mobile, Desktop
+C) Frontend, Backend, Fullstack
+D) Client, Server, Database
+Answer: A) Public, Private, Consortium
+
+Question 10: What is a node in blockchain?
+A) A computer that maintains a copy of the blockchain
+B) A database server
+C) A web server
+D) A mobile device
+Answer: A) A computer that maintains a copy of the blockchain
+
+===============================================
+
+SUBJECT 13: INTERNET OF THINGS (IoT)
+===============================================
+
+Question 1: What is IoT?
+A) Internet of Things - connecting physical devices to the internet
+B) Internet of Thoughts
+C) Internet of Technologies
+D) Internet of Tools
+Answer: A) Internet of Things - connecting physical devices to the internet
+
+Question 2: Which is an IoT communication protocol?
+A) MQTT
+B) HTTP
+C) FTP
+D) SMTP
+Answer: A) MQTT
+
+Question 3: What is a sensor in IoT?
+A) A device that detects changes in the environment
+B) A device that sends emails
+C) A device that stores data
+D) A device that processes data
+Answer: A) A device that detects changes in the environment
+
+Question 4: Which is an IoT platform?
+A) AWS IoT
+B) AWS EC2
+C) AWS S3
+D) AWS RDS
+Answer: A) AWS IoT
+
+Question 5: What is edge computing in IoT?
+A) Processing data near the source of data generation
+B) Processing data in the cloud
+C) Processing data on mobile devices
+D) Processing data on desktop computers
+Answer: A) Processing data near the source of data generation
+
+Question 6: Which is a type of IoT device?
+A) Smart thermostat
+B) Desktop computer
+C) Laptop computer
+D) Tablet computer
+Answer: A) Smart thermostat
+
+Question 7: What is a smart home?
+A) A home with automated devices
+B) A home with smart people
+C) A home with smart furniture
+D) A home with smart pets
+Answer: A) A home with automated devices
+
+Question 8: Which is an IoT data format?
+A) JSON
+B) PDF
+C) DOC
+D) XLS
+Answer: A) JSON
+
+Question 9: What is fog computing?
+A) An extension of cloud computing to the edge of the network
+B) Computing in foggy weather
+C) Computing with fog machines
+D) Computing with fog lights
+Answer: A) An extension of cloud computing to the edge of the network
+
+Question 10: Which is an IoT security concern?
+A) Device security
+B) Network security
+C) Data security
+D) All of the above
+Answer: D) All of the above
+
+===============================================
+
+SUBJECT 14: BIG DATA ANALYTICS
+===============================================
+
+Question 1: What is Big Data?
+A) Large and complex datasets that cannot be processed by traditional methods
+B) Small datasets
+C) Medium datasets
+D) Simple datasets
+Answer: A) Large and complex datasets that cannot be processed by traditional methods
+
+Question 2: Which are the 3 V's of Big Data?
+A) Volume, Velocity, Variety
+B) Value, Veracity, Validity
+C) Vision, Voice, Video
+D) Virtual, Viable, Valuable
+Answer: A) Volume, Velocity, Variety
+
+Question 3: What is Hadoop?
+A) A framework for distributed storage and processing of big data
+B) A database system
+C) A programming language
+D) A web framework
+Answer: A) A framework for distributed storage and processing of big data
+
+Question 4: Which is a Big Data processing tool?
+A) Spark
+B) MySQL
+C) SQLite
+D) Microsoft Access
+Answer: A) Spark
+
+Question 5: What is data mining?
+A) The process of discovering patterns in large datasets
+B) The process of deleting data
+C) The process of copying data
+D) The process of modifying data
+Answer: A) The process of discovering patterns in large datasets
+
+Question 6: Which is a NoSQL database?
+A) MongoDB
+B) MySQL
+C) PostgreSQL
+D) Oracle
+Answer: A) MongoDB
+
+Question 7: What is data warehousing?
+A) A system used for reporting and data analysis
+B) A system for data entry
+C) A system for data deletion
+D) A system for data backup
+Answer: A) A system used for reporting and data analysis
+
+Question 8: Which is a Big Data visualization tool?
+A) Tableau
+B) Notepad
+C) Calculator
+D) Paint
+Answer: A) Tableau
+
+Question 9: What is predictive analytics?
+A) Using historical data to predict future outcomes
+B) Using future data to predict past outcomes
+C) Using current data to predict current outcomes
+D) Using random data to predict random outcomes
+Answer: A) Using historical data to predict future outcomes
+
+Question 10: What is machine learning in Big Data?
+A) Algorithms that learn from data to make predictions
+B) Manual data analysis
+C) Simple data processing
+D) Basic data storage
+Answer: A) Algorithms that learn from data to make predictions
+
+===============================================
+
+SUBJECT 15: DEVOPS ENGINEERING
+===============================================
+
+Question 1: What is DevOps?
+A) A set of practices that combines software development and IT operations
+B) A programming language
+C) A database system
+D) A web framework
+Answer: A) A set of practices that combines software development and IT operations
+
+Question 2: Which is a DevOps tool?
+A) Docker
+B) Microsoft Word
+C) Adobe Photoshop
+D) Google Chrome
+Answer: A) Docker
+
+Question 3: What is continuous integration?
+A) The practice of merging all developers' working copies to a shared mainline
+B) The practice of working separately
+C) The practice of not merging code
+D) The practice of deleting code
+Answer: A) The practice of merging all developers' working copies to a shared mainline
+
+Question 4: Which is a containerization tool?
+A) Kubernetes
+B) MySQL
+C) PostgreSQL
+D) SQLite
+Answer: A) Kubernetes
+
+Question 5: What is infrastructure as code?
+A) Managing infrastructure through code and software development techniques
+B) Managing infrastructure manually
+C) Managing infrastructure through hardware
+D) Managing infrastructure through people
+Answer: A) Managing infrastructure through code and software development techniques
+
+Question 6: Which is a CI/CD tool?
+A) Jenkins
+B) Microsoft Word
+C) Adobe Photoshop
+D) Google Chrome
+Answer: A) Jenkins
+
+Question 7: What is continuous deployment?
+A) Automatically deploying code changes to production
+B) Manually deploying code changes
+C) Not deploying code changes
+D) Deleting code changes
+Answer: A) Automatically deploying code changes to production
+
+Question 8: Which is a configuration management tool?
+A) Ansible
+B) Docker
+C) Kubernetes
+D) Jenkins
+Answer: A) Ansible
+
+Question 9: What is monitoring in DevOps?
+A) Observing system performance and health
+B) Ignoring system performance
+C) Deleting system performance data
+D) Modifying system performance data
+Answer: A) Observing system performance and health
+
+Question 10: What is a pipeline in DevOps?
+A) A series of automated processes that deliver software
+B) A water pipeline
+C) A gas pipeline
+D) An oil pipeline
+Answer: A) A series of automated processes that deliver software
+
+===============================================
+
+ANSWER KEY
+===============================================
+
+Data Structures and Algorithms:
+1-B, 2-B, 3-B, 4-C, 5-A, 6-B, 7-B, 8-B, 9-A, 10-A
+
+Operating Systems:
+1-A, 2-B, 3-A, 4-A, 5-D, 6-A, 7-A, 8-C, 9-A, 10-A
+
+Computer Networks:
+1-A, 2-A, 3-A, 4-A, 5-A, 6-A, 7-A, 8-A, 9-A, 10-A
+
+Database Management Systems:
+1-A, 2-A, 3-A, 4-A, 5-A, 6-A, 7-A, 8-A, 9-A, 10-A
+
+Software Engineering:
+1-A, 2-A, 3-A, 4-A, 5-A, 6-A, 7-A, 8-A, 9-A, 10-A
+
+Artificial Intelligence:
+1-A, 2-A, 3-A, 4-A, 5-A, 6-A, 7-A, 8-A, 9-A, 10-A
+
+Machine Learning:
+1-A, 2-A, 3-A, 4-A, 5-A, 6-A, 7-A, 8-A, 9-A, 10-A
+
+Web Development (Advanced):
+1-A, 2-A, 3-A, 4-A, 5-A, 6-A, 7-A, 8-A, 9-A, 10-A
+
+Mobile Application Development:
+1-A, 2-A, 3-A, 4-A, 5-A, 6-A, 7-A, 8-A, 9-A, 10-A
+
+Cloud Computing:
+1-A, 2-A, 3-A, 4-A, 5-A, 6-A, 7-A, 8-A, 9-A, 10-A
+
+Cyber Security:
+1-A, 2-A, 3-A, 4-A, 5-A, 6-A, 7-A, 8-A, 9-A, 10-A
+
+Blockchain Technology:
+1-A, 2-A, 3-A, 4-A, 5-A, 6-A, 7-A, 8-A, 9-A, 10-A
+
+Internet of Things (IoT):
+1-A, 2-A, 3-A, 4-A, 5-A, 6-A, 7-A, 8-A, 9-A, 10-A
+
+Big Data Analytics:
+1-A, 2-A, 3-A, 4-A, 5-A, 6-A, 7-A, 8-A, 9-A, 10-A
+
+DevOps Engineering:
+1-A, 2-A, 3-A, 4-A, 5-A, 6-A, 7-A, 8-A, 9-A, 10-A
+
+===============================================
+
+END OF MISSING SUBJECTS QUESTIONS COLLECTION
+===============================================

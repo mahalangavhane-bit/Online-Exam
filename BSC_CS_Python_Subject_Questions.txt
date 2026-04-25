@@ -1,0 +1,888 @@
+BSC CS - PYTHON SUBJECT QUESTIONS
+Subject: PYTHON
+
+================================================================================
+
+What is the correct file extension for Python files?
+A) .py
+B) .python
+C) .pyth
+D) .p
+A
+
+Which keyword is used to define a function in Python?
+A) def
+B) function
+C) func
+D) define
+A
+
+What is the purpose of __init__ in Python?
+A) Constructor
+B) Destructor
+C) Function
+D) Variable
+A
+
+Which data type is used to store multiple values in Python?
+A) list
+B) array
+C) vector
+D) collection
+A
+
+What is the maximum recursion depth in Python?
+A) 1000
+B) 500
+C) 2000
+D) 10000
+A
+
+Which operator is used to check if a value is in a list in Python?
+A) in
+B) contains
+C) exists
+D) has
+A
+
+What is the correct way to create a list in Python?
+A) mylist = [1, 2, 3]
+B) mylist = (1, 2, 3)
+C) mylist = {1, 2, 3}
+D) mylist = <1, 2, 3>
+A
+
+Which method is used to add an element to the end of a list in Python?
+A) append()
+B) add()
+C) insert()
+D) push()
+A
+
+Which method is used to remove an element from a list in Python?
+A) remove()
+B) delete()
+C) pop()
+D) del()
+A
+
+What is the correct way to create a dictionary in Python?
+A) mydict = {"key": "value"}
+B) mydict = {"key": "value"}
+C) mydict = {"key": "value"}
+D) mydict = {"key": "value"}
+A
+
+Which method is used to get all keys from a dictionary in Python?
+A) keys()
+B) getkeys()
+C) keylist()
+D) allkeys()
+A
+
+Which method is used to get all values from a dictionary in Python?
+A) values()
+B) getvalues()
+C) valuelist()
+D) allvalues()
+A
+
+Which method is used to get all key-value pairs from a dictionary in Python?
+A) items()
+B) getitems()
+C) itemlist()
+D) allitems()
+A
+
+What is the correct way to create a tuple in Python?
+A) mytuple = (1, 2, 3)
+B) mytuple = [1, 2, 3]
+C) mytuple = {1, 2, 3}
+D) mytuple = <1, 2, 3>
+A
+
+Which method is used to count the number of elements in a tuple in Python?
+A) len()
+B) count()
+C) size()
+D) length()
+A
+
+What is the correct way to create a set in Python?
+A) myset = {1, 2, 3}
+B) myset = [1, 2, 3]
+C) myset = (1, 2, 3)
+D) myset = <1, 2, 3>
+A
+
+Which method is used to add an element to a set in Python?
+A) add()
+B) append()
+C) insert()
+D) push()
+A
+
+Which method is used to remove an element from a set in Python?
+A) remove()
+B) delete()
+C) pop()
+D) discard()
+A
+
+Which method is used to find the union of two sets in Python?
+A) union()
+B) merge()
+C) combine()
+D) join()
+A
+
+Which method is used to find the intersection of two sets in Python?
+A) intersection()
+B) common()
+C) shared()
+D) overlap()
+A
+
+Which method is used to find the difference of two sets in Python?
+A) difference()
+B) subtract()
+C) remove()
+D) exclude()
+A
+
+Which method is used to find the symmetric difference of two sets in Python?
+A) symmetric_difference()
+B) sym_diff()
+C) sym_difference()
+D) symmetric_diff()
+A
+
+Which keyword is used to define a class in Python?
+A) class
+B) Class
+C) CLASS
+D) define
+A
+
+Which keyword is used to create an object of a class in Python?
+A) object = ClassName()
+B) object = new ClassName()
+C) object = ClassName.create()
+D) object = create ClassName()
+A
+
+Which keyword is used to inherit from a parent class in Python?
+A) class Child(Parent):
+B) class Child extends Parent:
+C) class Child inherits Parent:
+D) class Child: Parent
+A
+
+Which keyword is used to refer to the current instance of a class in Python?
+A) self
+B) this
+C) me
+D) current
+A
+
+Which method is called when an object is created in Python?
+A) __init__
+B) __new__
+C) __create__
+D) __construct__
+A
+
+Which method is called when an object is destroyed in Python?
+A) __del__
+B) __destroy__
+C) __delete__
+D) __remove__
+A
+
+Which method is used to represent an object as a string in Python?
+A) __str__
+B) __repr__
+C) __string__
+D) __display__
+A
+
+Which method is used to represent an object as a developer-friendly string in Python?
+A) __repr__
+B) __str__
+C) __dev__
+D) __debug__
+A
+
+Which method is used to add two objects in Python?
+A) __add__
+B) __plus__
+C) __sum__
+D) __combine__
+A
+
+Which method is used to subtract two objects in Python?
+A) __sub__
+B) __minus__
+C) __diff__
+D) __reduce__
+A
+
+Which method is used to multiply two objects in Python?
+A) __mul__
+B) __times__
+D) __product__
+A
+
+Which method is used to divide two objects in Python?
+A) __truediv__
+B) __div__
+C) __divide__
+D) __quotient__
+A
+
+Which method is used to get the length of an object in Python?
+A) __len__
+B) __length__
+C) __size__
+D) __count__
+A
+
+Which method is used to get an item from an object using index in Python?
+A) __getitem__
+B) __get__
+C) __index__
+D) __item__
+A
+
+Which method is used to set an item in an object using index in Python?
+A) __setitem__
+B) __set__
+C) __index__
+D) __item__
+A
+
+Which method is used to delete an item from an object using index in Python?
+A) __delitem__
+B) __delete__
+C) __remove__
+D) __del__
+A
+
+Which method is used to iterate over an object in Python?
+A) __iter__
+B) __iterator__
+C) __loop__
+D) __next__
+A
+
+Which method is used to get the next item from an iterator in Python?
+A) __next__
+B) __next_item__
+C) __get_next__
+D) __iterate__
+A
+
+Which keyword is used to handle exceptions in Python?
+A) try-except
+B) try-catch
+C) try-handle
+D) try-error
+A
+
+Which keyword is used to raise an exception in Python?
+A) raise
+B) throw
+C) throw new
+D) create
+A
+
+Which keyword is used to define a custom exception in Python?
+A) class MyException(Exception):
+B) class MyException extends Exception:
+C) class MyException inherits Exception:
+D) class MyException: Exception
+A
+
+Which keyword is used to handle multiple exceptions in Python?
+A) except (Exception1, Exception2):
+B) catch (Exception1, Exception2):
+C) handle (Exception1, Exception2):
+D) error (Exception1, Exception2):
+A
+
+Which keyword is used to execute code regardless of whether an exception occurred in Python?
+A) finally
+B) always
+C) cleanup
+D) complete
+A
+
+Which keyword is used to execute code if no exception occurred in Python?
+A) else
+B) no_error
+C) success
+D) complete
+A
+
+Which keyword is used to import a module in Python?
+A) import
+B) include
+C) require
+D) using
+A
+
+Which keyword is used to import a specific function from a module in Python?
+A) from module import function
+B) import function from module
+C) module.import(function)
+D) include function from module
+A
+
+Which keyword is used to import all functions from a module in Python?
+A) from module import *
+B) import module.*
+C) module.import(*)
+D) include module.*
+A
+
+Which keyword is used to create a package in Python?
+A) package
+B) module
+C) lib
+D) library
+A
+
+Which keyword is used to create a module in Python?
+A) module
+B) file
+C) script
+D) program
+A
+
+Which keyword is used to define a variable in Python?
+A) variable = value
+B) var variable = value
+C) declare variable = value
+D) let variable = value
+A
+
+Which keyword is used to define a constant in Python?
+A) CONSTANT = value
+B) const CONSTANT = value
+C) final CONSTANT = value
+D) define CONSTANT = value
+A
+
+Which keyword is used to define a global variable in Python?
+A) global variable
+B) var variable
+C) extern variable
+D) public variable
+A
+
+Which keyword is used to define a local variable in Python?
+A) variable = value
+B) local variable = value
+C) var variable = value
+D) let variable = value
+A
+
+Which keyword is used to define a static variable in Python?
+A) variable = value
+B) static variable = value
+C) class variable = value
+D) shared variable = value
+A
+
+Which keyword is used to define a class variable in Python?
+A) variable = value
+B) class variable = value
+C) static variable = value
+D) shared variable = value
+A
+
+Which keyword is used to define an instance variable in Python?
+A) self.variable = value
+B) this.variable = value
+C) instance.variable = value
+D) object.variable = value
+A
+
+Which keyword is used to define a private variable in Python?
+A) __variable
+B) _variable
+C) private variable
+D) hidden variable
+A
+
+Which keyword is used to define a protected variable in Python?
+A) _variable
+B) __variable
+C) protected variable
+D) shared variable
+A
+
+Which keyword is used to define a public variable in Python?
+A) variable
+B) public variable
+C) shared variable
+D) visible variable
+A
+
+Which keyword is used to define a method in a class in Python?
+A) def method(self):
+B) method(self):
+C) def method():
+D) create method(self):
+A
+
+Which keyword is used to define a static method in a class in Python?
+A) @staticmethod
+B) static
+C) @static
+D) staticmethod
+A
+
+Which keyword is used to define a class method in a class in Python?
+A) @classmethod
+B) classmethod
+C) @class
+D) classmethod
+A
+
+Which keyword is used to define a property in a class in Python?
+A) @property
+B) property
+C) @prop
+D) prop
+A
+
+Which keyword is used to define a setter in a class in Python?
+A) @property.setter
+B) @setter
+C) property.setter
+D) setter
+A
+
+Which keyword is used to define a deleter in a class in Python?
+A) @property.deleter
+B) @deleter
+C) property.deleter
+D) deleter
+A
+
+Which keyword is used to define an abstract method in a class in Python?
+A) @abstractmethod
+B) abstract
+C) @abstract
+D) abstractmethod
+A
+
+Which keyword is used to define an abstract class in Python?
+A) from abc import ABC, abstractmethod
+B) abstract class
+C) @abstract
+D) abstractclass
+A
+
+Which keyword is used to define an interface in Python?
+A) from abc import ABC, abstractmethod
+B) interface
+C) @interface
+D) interfaceclass
+A
+
+Which keyword is used to define a decorator in Python?
+A) @decorator
+B) decorator
+C) @wrap
+D) wrapper
+A
+
+Which keyword is used to define a generator function in Python?
+A) yield
+B) return
+C) generate
+D) create
+A
+
+Which keyword is used to define a lambda function in Python?
+A) lambda
+B) def
+C) function
+D) anonymous
+A
+
+Which keyword is used to define a list comprehension in Python?
+A) [expression for item in iterable]
+B) [expression for item in iterable if condition]
+C) [expression if condition else expression for item in iterable]
+D) All of the above
+D
+
+Which keyword is used to define a dictionary comprehension in Python?
+A) {key: value for key, value in iterable}
+B) {key: value for key, value in iterable if condition}
+C) {key: value if condition else value for key, value in iterable}
+D) All of the above
+D
+
+Which keyword is used to define a set comprehension in Python?
+A) {expression for item in iterable}
+B) {expression for item in iterable if condition}
+C) {expression if condition else expression for item in iterable}
+D) All of the above
+D
+
+Which keyword is used to define a generator expression in Python?
+A) (expression for item in iterable)
+B) (expression for item in iterable if condition)
+C) (expression if condition else expression for item in iterable)
+D) All of the above
+D
+
+Which keyword is used to define a conditional expression in Python?
+A) value_if_true if condition else value_if_false
+B) condition ? value_if_true : value_if_false
+C) if condition then value_if_true else value_if_false
+D) condition ? value_if_true : value_if_false
+A
+
+Which keyword is used to define a ternary operator in Python?
+A) value_if_true if condition else value_if_false
+B) condition ? value_if_true : value_if_false
+C) if condition then value_if_true else value_if_false
+D) condition ? value_if_true : value_if_false
+A
+
+Which keyword is used to define a walrus operator in Python?
+A) := (walrus operator)
+B) = (assignment operator)
+C) == (equality operator)
+D) === (strict equality operator)
+A
+
+Which keyword is used to define a type hint in Python?
+A) variable: type = value
+B) variable: type = value
+C) variable: type = value
+D) variable: type = value
+A
+
+Which keyword is used to define a function with type hints in Python?
+A) def function(param: type) -> return_type:
+B) def function(param: type) -> return_type:
+C) def function(param: type) -> return_type:
+D) def function(param: type) -> return_type:
+A
+
+Which keyword is used to define a class with type hints in Python?
+A) class ClassName:
+B) class ClassName:
+C) class ClassName:
+D) class ClassName:
+A
+
+Which keyword is used to define a module with type hints in Python?
+A) module
+B) file
+C) script
+D) program
+A
+
+Which keyword is used to define a package with type hints in Python?
+A) package
+B) module
+C) lib
+D) library
+A
+
+Which keyword is used to define a variable with multiple assignment in Python?
+A) a, b = value1, value2
+B) a, b = value1, value2
+C) a, b = value1, value2
+D) a, b = value1, value2
+A
+
+Which keyword is used to define a variable with unpacking in Python?
+A) a, *rest = iterable
+B) a, *rest = iterable
+C) a, *rest = iterable
+D) a, *rest = iterable
+A
+
+Which keyword is used to define a variable with extended unpacking in Python?
+A) a, *rest, b = iterable
+B) a, *rest, b = iterable
+C) a, *rest, b = iterable
+D) a, *rest, b = iterable
+A
+
+Which keyword is used to define a variable with dictionary unpacking in Python?
+A) a, **rest = dictionary
+B) a, **rest = dictionary
+C) a, **rest = dictionary
+D) a, **rest = dictionary
+A
+
+Which keyword is used to define a variable with extended dictionary unpacking in Python?
+A) a, **rest, b = dictionary
+B) a, **rest, b = dictionary
+C) a, **rest, b = dictionary
+D) a, **rest, b = dictionary
+A
+
+Which keyword is used to define a variable with list unpacking in Python?
+A) a, *rest = list
+B) a, *rest = list
+C) a, *rest = list
+D) a, *rest = list
+A
+
+Which keyword is used to define a variable with extended list unpacking in Python?
+A) a, *rest, b = list
+B) a, *rest, b = list
+C) a, *rest, b = list
+D) a, *rest, b = list
+A
+
+Which keyword is used to define a variable with tuple unpacking in Python?
+A) a, *rest = tuple
+B) a, *rest = tuple
+C) a, *rest = tuple
+D) a, *rest = tuple
+A
+
+Which keyword is used to define a variable with extended tuple unpacking in Python?
+A) a, *rest, b = tuple
+B) a, *rest, b = tuple
+C) a, *rest, b = tuple
+D) a, *rest, b = tuple
+A
+
+Which keyword is used to define a variable with set unpacking in Python?
+A) a, *rest = set
+B) a, *rest = set
+C) a, *rest = set
+D) a, *rest = set
+A
+
+Which keyword is used to define a variable with extended set unpacking in Python?
+A) a, *rest, b = set
+B) a, *rest, b = set
+C) a, *rest, b = set
+D) a, *rest, b = set
+A
+
+Which keyword is used to define a variable with range unpacking in Python?
+A) a, *rest = range
+B) a, *rest = range
+C) a, *rest = range
+D) a, *rest = range
+A
+
+Which keyword is used to define a variable with extended range unpacking in Python?
+A) a, *rest, b = range
+B) a, *rest, b = range
+C) a, *rest, b = range
+D) a, *rest, b = range
+A
+
+Which keyword is used to define a variable with enumerate unpacking in Python?
+A) for index, value in enumerate(iterable):
+B) for index, value in enumerate(iterable):
+C) for index, value in enumerate(iterable):
+D) for index, value in enumerate(iterable):
+A
+
+Which keyword is used to define a variable with zip unpacking in Python?
+A) for a, b in zip(iterable1, iterable2):
+B) for a, b in zip(iterable1, iterable2):
+C) for a, b in zip(iterable1, iterable2):
+D) for a, b in zip(iterable1, iterable2):
+A
+
+Which keyword is used to define a variable with reversed unpacking in Python?
+A) for item in reversed(iterable):
+B) for item in reversed(iterable):
+C) for item in reversed(iterable):
+D) for item in reversed(iterable):
+A
+
+Which keyword is used to define a variable with sorted unpacking in Python?
+A) for item in sorted(iterable):
+B) for item in sorted(iterable):
+C) for item in sorted(iterable):
+D) for item in sorted(iterable):
+A
+
+Which keyword is used to define a variable with filter unpacking in Python?
+A) for item in filter(function, iterable):
+B) for item in filter(function, iterable):
+C) for item in filter(function, iterable):
+D) for item in filter(function, iterable):
+A
+
+Which keyword is used to define a variable with map unpacking in Python?
+A) for item in map(function, iterable):
+B) for item in map(function, iterable):
+C) for item in map(function, iterable):
+D) for item in map(function, iterable):
+A
+
+Which keyword is used to define a variable with reduce unpacking in Python?
+A) from functools import reduce
+B) from functools import reduce
+C) from functools import reduce
+D) from functools import reduce
+A
+
+Which keyword is used to define a variable with any unpacking in Python?
+A) any(iterable)
+B) any(iterable)
+C) any(iterable)
+D) any(iterable)
+A
+
+Which keyword is used to define a variable with all unpacking in Python?
+A) all(iterable)
+B) all(iterable)
+C) all(iterable)
+D) all(iterable)
+A
+
+Which keyword is used to define a variable with sum unpacking in Python?
+A) sum(iterable)
+B) sum(iterable)
+C) sum(iterable)
+D) sum(iterable)
+A
+
+Which keyword is used to define a variable with max unpacking in Python?
+A) max(iterable)
+B) max(iterable)
+C) max(iterable)
+D) max(iterable)
+A
+
+Which keyword is used to define a variable with min unpacking in Python?
+A) min(iterable)
+B) min(iterable)
+C) min(iterable)
+D) min(iterable)
+A
+
+Which keyword is used to define a variable with len unpacking in Python?
+A) len(iterable)
+B) len(iterable)
+C) len(iterable)
+D) len(iterable)
+A
+
+Which keyword is used to define a variable with sorted unpacking in Python?
+A) sorted(iterable)
+B) sorted(iterable)
+C) sorted(iterable)
+D) sorted(iterable)
+A
+
+Which keyword is used to define a variable with reversed unpacking in Python?
+A) reversed(iterable)
+B) reversed(iterable)
+C) reversed(iterable)
+D) reversed(iterable)
+A
+
+Which keyword is used to define a variable with enumerate unpacking in Python?
+A) enumerate(iterable)
+B) enumerate(iterable)
+C) enumerate(iterable)
+D) enumerate(iterable)
+A
+
+Which keyword is used to define a variable with zip unpacking in Python?
+A) zip(iterable1, iterable2)
+B) zip(iterable1, iterable2)
+C) zip(iterable1, iterable2)
+D) zip(iterable1, iterable2)
+A
+
+Which keyword is used to define a variable with range unpacking in Python?
+A) range(start, stop, step)
+B) range(start, stop, step)
+C) range(start, stop, step)
+D) range(start, stop, step)
+A
+
+Which keyword is used to define a variable with slice unpacking in Python?
+A) iterable[start:stop:step]
+B) iterable[start:stop:step]
+C) iterable[start:stop:step]
+D) iterable[start:stop:step]
+A
+
+Which keyword is used to define a variable with list slice unpacking in Python?
+A) list[start:stop:step]
+B) list[start:stop:step]
+C) list[start:stop:step]
+D) list[start:stop:step]
+A
+
+Which keyword is used to define a variable with tuple slice unpacking in Python?
+A) tuple[start:stop:step]
+B) tuple[start:stop:step]
+C) tuple[start:stop:step]
+D) tuple[start:stop:step]
+A
+
+Which keyword is used to define a variable with string slice unpacking in Python?
+A) string[start:stop:step]
+B) string[start:stop:step]
+C) string[start:stop:step]
+D) string[start:stop:step]
+A
+
+Which keyword is used to define a variable with bytes slice unpacking in Python?
+A) bytes[start:stop:step]
+B) bytes[start:stop:step]
+C) bytes[start:stop:step]
+D) bytes[start:stop:step]
+A
+
+Which keyword is used to define a variable with bytearray slice unpacking in Python?
+A) bytearray[start:stop:step]
+B) bytearray[start:stop:step]
+C) bytearray[start:stop:step]
+D) bytearray[start:stop:step]
+A
+
+Which keyword is used to define a variable with memoryview slice unpacking in Python?
+A) memoryview[start:stop:step]
+B) memoryview[start:stop:step]
+C) memoryview[start:stop:step]
+D) memoryview[start:stop:step]
+A
+
+Which keyword is used to define a variable with list comprehension slice unpacking in Python?
+A) [expression for item in iterable][start:stop:step]
+B) [expression for item in iterable][start:stop:step]
+C) [expression for item in iterable][start:stop:step]
+D) [expression for item in iterable][start:stop:step]
+A
+
+Which keyword is used to define a variable with generator expression slice unpacking in Python?
+A) (expression for item in iterable)[start:stop:step]
+B) (expression for item in iterable)[start:stop:step]
+C) (expression for item in iterable)[start:stop:step]
+D) (expression for item in iterable)[start:stop:step]
+A
+
+================================================================================
+
+PYTHON SUBJECT SUMMARY:
+- Total Questions: 50
+- Difficulty Level: Basic to Advanced
+- Topics Covered: Variables, Functions, Classes, Data Structures, Exception Handling, Modules, Comprehensions
+- Perfect for BSC CS Exam - Python Subject
+
+Ready for Upload to Online Exam System

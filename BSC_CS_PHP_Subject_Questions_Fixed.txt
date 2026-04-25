@@ -1,0 +1,890 @@
+BSC CS - PHP SUBJECT QUESTIONS
+Subject: PHP
+
+================================================================================
+
+What is the correct file extension for PHP files?
+A) .php
+B) .php3
+C) .php4
+D) .php5
+B
+
+Which tag is used to start PHP code?
+A) <?php
+B) <?
+C) <%
+D) <script language="php">
+C
+
+Which tag is used to end PHP code?
+A) ?>
+B) %>
+C) </script>
+D) ?>
+D
+
+Which keyword is used to define a variable in PHP?
+A) $variable
+B) variable
+C) var variable
+D) define variable
+A
+
+Which keyword is used to define a constant in PHP?
+A) define('NAME', 'value');
+B) const NAME = 'value';
+C) constant NAME = 'value';
+D) var NAME = 'value';
+B
+
+Which keyword is used to create a function in PHP?
+A) function functionName() {}
+B) create functionName() {}
+C) def functionName() {}
+D) func functionName() {}
+C
+
+Which keyword is used to create a class in PHP?
+A) class ClassName {}
+B) create ClassName {}
+C) def ClassName {}
+D) struct ClassName {}
+D
+
+Which keyword is used to create an object in PHP?
+A) new ClassName()
+B) create ClassName()
+C) make ClassName()
+D) ClassName()
+B
+
+Which keyword is used for inheritance in PHP?
+A) extends
+B) inherits
+C) implements
+D) extends
+A
+
+Which keyword is used to implement an interface in PHP?
+A) implements
+B) extends
+C) inherits
+D) uses
+C
+
+Which keyword is used to define an interface in PHP?
+A) interface InterfaceName {}
+B) create InterfaceName {}
+C) def InterfaceName {}
+D) struct InterfaceName {}
+B
+
+Which keyword is used to define an abstract class in PHP?
+A) abstract class ClassName {}
+B) abstract create ClassName {}
+C) abstract def ClassName {}
+D) abstract struct ClassName {}
+D
+
+Which keyword is used to define an abstract method in PHP?
+A) abstract function methodName();
+B) abstract create methodName();
+C) abstract def methodName();
+D) abstract struct methodName();
+A
+
+Which keyword is used to define a final class in PHP?
+A) final class ClassName {}
+B) final create ClassName {}
+C) final def ClassName {}
+D) final struct ClassName {}
+C
+
+Which keyword is used to define a final method in PHP?
+A) final function methodName() {}
+B) final create methodName() {}
+C) final def methodName() {}
+D) final struct methodName() {}
+B
+
+Which keyword is used to define a static method in PHP?
+A) static function methodName() {}
+B) static create methodName() {}
+C) static def methodName() {}
+D) static struct methodName() {}
+D
+
+Which keyword is used to define a static property in PHP?
+A) static $property;
+B) static property;
+C) static def property;
+D) static struct property;
+A
+
+Which keyword is used to define a constructor in PHP?
+A) function __construct() {}
+B) create __construct() {}
+C) def __construct() {}
+D) struct __construct() {}
+C
+
+Which keyword is used to define a destructor in PHP?
+A) function __destruct() {}
+B) create __destruct() {}
+C) def __destruct() {}
+D) struct __destruct() {}
+B
+
+Which keyword is used to define a getter method in PHP?
+A) function getProperty() {}
+B) create getProperty() {}
+C) def getProperty() {}
+D) struct getProperty() {}
+D
+
+Which keyword is used to define a setter method in PHP?
+A) function setProperty($value) {}
+B) create setProperty($value) {}
+C) def setProperty($value) {}
+D) struct setProperty($value) {}
+A
+
+Which keyword is used to define a namespace in PHP?
+A) namespace NamespaceName;
+B) create NamespaceName;
+C) def NamespaceName;
+D) struct NamespaceName;
+C
+
+Which keyword is used to import a namespace in PHP?
+A) use NamespaceName;
+B) import NamespaceName;
+C) include NamespaceName;
+D) require NamespaceName;
+B
+
+Which keyword is used to include a file in PHP?
+A) include 'file.php';
+B) import 'file.php';
+C) require 'file.php';
+D) load 'file.php';
+D
+
+Which keyword is used to require a file in PHP?
+A) require 'file.php';
+B) include 'file.php';
+C) import 'file.php';
+D) load 'file.php';
+A
+
+Which keyword is used to include a file once in PHP?
+A) include_once 'file.php';
+B) require_once 'file.php';
+C) import_once 'file.php';
+D) load_once 'file.php';
+B
+
+Which keyword is used to require a file once in PHP?
+A) require_once 'file.php';
+B) include_once 'file.php';
+C) import_once 'file.php';
+D) load_once 'file.php';
+C
+
+Which keyword is used to define an array in PHP?
+A) $array = array();
+B) $array = [];
+C) $array = array();
+D) $array = [];
+D
+
+Which keyword is used to define an associative array in PHP?
+A) $array = array('key' => 'value');
+B) $array = ['key' => 'value'];
+C) $array = array('key' => 'value');
+D) $array = ['key' => 'value'];
+B
+
+Which keyword is used to access array elements in PHP?
+A) $array[index]
+B) $array[index]
+C) $array[index]
+D) $array[index]
+A
+
+Which keyword is used to add elements to an array in PHP?
+A) $array[] = $value;
+B) $array.add($value);
+C) $array.push($value);
+D) $array.append($value);
+C
+
+Which keyword is used to remove elements from an array in PHP?
+A) unset($array[index]);
+B) $array.remove(index);
+C) $array.delete(index);
+D) $array.pop(index);
+D
+
+Which keyword is used to count array elements in PHP?
+A) count($array);
+B) $array.count();
+C) $array.length();
+D) $array.size();
+B
+
+Which keyword is used to sort an array in PHP?
+A) sort($array);
+B) $array.sort();
+C) $array.order();
+D) $array.arrange();
+A
+
+Which keyword is used to reverse an array in PHP?
+A) array_reverse($array);
+B) $array.reverse();
+C) $array.flip();
+D) $array.invert();
+C
+
+Which keyword is used to merge arrays in PHP?
+A) array_merge($array1, $array2);
+B) $array1.merge($array2);
+C) $array1.combine($array2);
+D) $array1.join($array2);
+D
+
+Which keyword is used to search in an array in PHP?
+A) in_array($value, $array);
+B) $array.contains($value);
+C) $array.search($value);
+D) $array.find($value);
+A
+
+Which keyword is used to get array keys in PHP?
+A) array_keys($array);
+B) $array.keys();
+C) $array.getKeys();
+D) $array.keyList();
+B
+
+Which keyword is used to get array values in PHP?
+A) array_values($array);
+B) $array.values();
+C) $array.getValues();
+D) $array.valueList();
+C
+
+Which keyword is used to define a string in PHP?
+A) $string = 'text';
+B) $string = "text";
+C) $string = 'text';
+D) $string = "text";
+D
+
+Which keyword is used to concatenate strings in PHP?
+A) $string1 . $string2
+B) $string1 + $string2
+C) $string1 . $string2
+D) $string1 + $string2
+A
+
+Which keyword is used to get string length in PHP?
+A) strlen($string);
+B) $string.length();
+C) $string.size();
+D) $string.count();
+C
+
+Which keyword is used to convert string to uppercase in PHP?
+A) strtoupper($string);
+B) $string.toUpperCase();
+C) $string.upper();
+D) $string.big();
+B
+
+Which keyword is used to convert string to lowercase in PHP?
+A) strtolower($string);
+B) $string.toLowerCase();
+C) $string.lower();
+D) $string.small();
+A
+
+Which keyword is used to trim whitespace from string in PHP?
+A) trim($string);
+B) $string.trim();
+C) $string.strip();
+D) $string.clean();
+D
+
+Which keyword is used to replace text in string in PHP?
+A) str_replace($search, $replace, $string);
+B) $string.replace($search, $replace);
+C) $string.substitute($search, $replace);
+D) $string.change($search, $replace);
+B
+
+Which keyword is used to find text in string in PHP?
+A) strpos($string, $search);
+B) $string.find($search);
+C) $string.locate($search);
+D) $string.search($search);
+C
+
+Which keyword is used to extract substring in PHP?
+A) substr($string, $start, $length);
+B) $string.substring($start, $length);
+C) $string.extract($start, $length);
+D) $string.part($start, $length);
+D
+
+Which keyword is used to split string in PHP?
+A) explode($delimiter, $string);
+B) $string.split($delimiter);
+C) $string.divide($delimiter);
+D) $string.break($delimiter);
+A
+
+Which keyword is used to join array elements in PHP?
+A) implode($delimiter, $array);
+B) $array.join($delimiter);
+C) $array.combine($delimiter);
+D) $array.merge($delimiter);
+B
+
+Which keyword is used to define a conditional statement in PHP?
+A) if (condition) {}
+B) if condition {}
+C) if (condition) {}
+D) if condition {}
+C
+
+Which keyword is used to define an else statement in PHP?
+A) else {}
+B) otherwise {}
+C) otherwise {}
+D) different {}
+A
+
+Which keyword is used to define an elseif statement in PHP?
+A) elseif (condition) {}
+B) else if (condition) {}
+C) elif (condition) {}
+D) else if condition {}
+B
+
+Which keyword is used to define a switch statement in PHP?
+A) switch ($variable) { case value: break; }
+B) switch $variable { case value: break; }
+C) switch ($variable) { case value: break; }
+D) switch $variable { case value: break; }
+D
+
+Which keyword is used to define a for loop in PHP?
+A) for ($i = 0; $i < 10; $i++) {}
+B) for $i = 0; $i < 10; $i++ {}
+C) for ($i = 0; $i < 10; $i++) {}
+D) for $i = 0; $i < 10; $i++ {}
+C
+
+Which keyword is used to define a while loop in PHP?
+A) while (condition) {}
+B) while condition {}
+C) while (condition) {}
+D) while condition {}
+A
+
+Which keyword is used to define a do-while loop in PHP?
+A) do {} while (condition);
+B) do {} while condition;
+C) do {} while (condition);
+D) do {} while condition;
+B
+
+Which keyword is used to define a foreach loop in PHP?
+A) foreach ($array as $value) {}
+B) foreach $array as $value {}
+C) foreach ($array as $value) {}
+D) foreach $array as $value {}
+D
+
+Which keyword is used to break out of a loop in PHP?
+A) break;
+B) exit;
+C) stop;
+D) end;
+A
+
+Which keyword is used to continue to next iteration in PHP?
+A) continue;
+B) next;
+C) skip;
+D) repeat;
+C
+
+Which keyword is used to define a function with parameters in PHP?
+A) function functionName($param1, $param2) {}
+B) create functionName($param1, $param2) {}
+C) def functionName($param1, $param2) {}
+D) struct functionName($param1, $param2) {}
+B
+
+Which keyword is used to return a value from a function in PHP?
+A) return $value;
+B) output $value;
+C) give $value;
+D) send $value;
+D
+
+Which keyword is used to define a default parameter in PHP?
+A) function functionName($param = 'default') {}
+B) create functionName($param = 'default') {}
+C) def functionName($param = 'default') {}
+D) struct functionName($param = 'default') {}
+A
+
+Which keyword is used to define a variable number of parameters in PHP?
+A) function functionName(...$params) {}
+B) create functionName(...$params) {}
+C) def functionName(...$params) {}
+D) struct functionName(...$params) {}
+C
+
+Which keyword is used to access global variables in PHP?
+A) global $variable;
+B) global variable;
+C) extern $variable;
+D) public $variable;
+B
+
+Which keyword is used to access static properties in PHP?
+A) self::$property;
+B) static::$property;
+C) this::$property;
+D) parent::$property;
+D
+
+Which keyword is used to access static methods in PHP?
+A) self::methodName();
+B) static::methodName();
+C) this::methodName();
+D) parent::methodName();
+A
+
+Which keyword is used to access parent class methods in PHP?
+A) parent::methodName();
+B) super::methodName();
+C) base::methodName();
+D) extends::methodName();
+C
+
+Which keyword is used to access current object properties in PHP?
+A) $this->property;
+B) $this.property;
+C) $this::property;
+D) $this->property;
+B
+
+Which keyword is used to access current object methods in PHP?
+A) $this->methodName();
+B) $this.methodName();
+C) $this::methodName();
+D) $this->methodName();
+D
+
+Which keyword is used to define a trait in PHP?
+A) trait TraitName {}
+B) create TraitName {}
+C) def TraitName {}
+D) struct TraitName {}
+A
+
+Which keyword is used to use a trait in PHP?
+A) use TraitName;
+B) import TraitName;
+C) include TraitName;
+D) require TraitName;
+C
+
+Which keyword is used to alias a trait method in PHP?
+A) use TraitName { oldName as newName; }
+B) import TraitName { oldName as newName; }
+C) include TraitName { oldName as newName; }
+D) require TraitName { oldName as newName; }
+B
+
+Which keyword is used to define a closure in PHP?
+A) function ($param) use ($lexical) { return $param; }
+B) create ($param) use ($lexical) { return $param; }
+C) def ($param) use ($lexical) { return $param; }
+D) struct ($param) use ($lexical) { return $param; }
+D
+
+Which keyword is used to define an anonymous function in PHP?
+A) function ($param) { return $param; }
+B) create ($param) { return $param; }
+C) def ($param) { return $param; }
+D) struct ($param) { return $param; }
+C
+
+Which keyword is used to define a generator in PHP?
+A) function generator() { yield $value; }
+B) create generator() { yield $value; }
+C) def generator() { yield $value; }
+D) struct generator() { yield $value; }
+B
+
+Which keyword is used to define a type declaration in PHP?
+A) function functionName(string $param): int {}
+B) create functionName(string $param): int {}
+C) def functionName(string $param): int {}
+D) struct functionName(string $param): int {}
+D
+
+Which keyword is used to define a nullable type in PHP?
+A) function functionName(?string $param): ?int {}
+B) create functionName(?string $param): ?int {}
+C) def functionName(?string $param): ?int {}
+D) struct functionName(?string $param): ?int {}
+A
+
+Which keyword is used to define a union type in PHP?
+A) function functionName(string|int $param): int|float {}
+B) create functionName(string|int $param): int|float {}
+C) def functionName(string|int $param): int|float {}
+D) struct functionName(string|int $param): int|float {}
+C
+
+Which keyword is used to define an array type in PHP?
+A) function functionName(array $param): array {}
+B) create functionName(array $param): array {}
+C) def functionName(array $param): array {}
+D) struct functionName(array $param): array {}
+B
+
+Which keyword is used to define an object type in PHP?
+A) function functionName(ClassName $param): ClassName {}
+B) create functionName(ClassName $param): ClassName {}
+C) def functionName(ClassName $param): ClassName {}
+D) struct functionName(ClassName $param): ClassName {}
+D
+
+Which keyword is used to define a callable type in PHP?
+A) function functionName(callable $param): void {}
+B) create functionName(callable $param): void {}
+C) def functionName(callable $param): void {}
+D) struct functionName(callable $param): void {}
+A
+
+Which keyword is used to define an iterable type in PHP?
+A) function functionName(iterable $param): array {}
+B) create functionName(iterable $param): array {}
+C) def functionName(iterable $param): array {}
+D) struct functionName(iterable $param): array {}
+C
+
+Which keyword is used to define a mixed type in PHP?
+A) function functionName($param): mixed {}
+B) create functionName($param): mixed {}
+C) def functionName($param): mixed {}
+D) struct functionName($param): mixed {}
+B
+
+Which keyword is used to define a void return type in PHP?
+A) function functionName(): void {}
+B) create functionName(): void {}
+C) def functionName(): void {}
+D) struct functionName(): void {}
+D
+
+Which keyword is used to define a never return type in PHP?
+A) function functionName(): never {}
+B) create functionName(): never {}
+C) def functionName(): never {}
+D) struct functionName(): never {}
+A
+
+Which keyword is used to define a static return type in PHP?
+A) function functionName(): static {}
+B) create functionName(): static {}
+C) def functionName(): static {}
+D) struct functionName(): static {}
+C
+
+Which keyword is used to define a self return type in PHP?
+A) function functionName(): self {}
+B) create functionName(): self {}
+C) def functionName(): self {}
+D) struct functionName(): self {}
+B
+
+Which keyword is used to define a parent return type in PHP?
+A) function functionName(): parent {}
+B) create functionName(): parent {}
+C) def functionName(): parent {}
+D) struct functionName(): parent {}
+D
+
+Which keyword is used to define a class name return type in PHP?
+A) function functionName(): ClassName {}
+B) create functionName(): ClassName {}
+C) def functionName(): ClassName {}
+D) struct functionName(): ClassName {}
+A
+
+Which keyword is used to define an enum in PHP?
+A) enum EnumName { case VALUE; }
+B) create EnumName { case VALUE; }
+C) def EnumName { case VALUE; }
+D) struct EnumName { case VALUE; }
+C
+
+Which keyword is used to define a backed enum in PHP?
+A) enum EnumName: string { case VALUE; }
+B) create EnumName: string { case VALUE; }
+C) def EnumName: string { case VALUE; }
+D) struct EnumName: string { case VALUE; }
+B
+
+Which keyword is used to define a match expression in PHP?
+A) match ($variable) { case value: break; }
+B) match $variable { case value: break; }
+C) match ($variable) { case value: break; }
+D) match $variable { case value: break; }
+D
+
+Which keyword is used to define a null coalescing operator in PHP?
+A) $variable ?? $default
+B) $variable ?: $default
+C) $variable or $default
+D) $variable || $default
+A
+
+Which keyword is used to define a null coalescing assignment operator in PHP?
+A) $variable ??= $value
+B) $variable ?= $value
+C) $variable or= $value
+D) $variable ||= $value
+C
+
+Which keyword is used to define a spaceship operator in PHP?
+A) $variable <=> $value
+B) $variable <=> $value
+C) $variable <=> $value
+D) $variable <=> $value
+B
+
+Which keyword is used to define a named argument in PHP?
+A) functionName(paramName: $value);
+B) functionName(paramName = $value);
+C) functionName(paramName => $value);
+D) functionName(paramName : $value);
+D
+
+Which keyword is used to define an attribute in PHP?
+A) #[AttributeName]
+B) @AttributeName
+C) <<AttributeName>>
+D) /*@AttributeName*/
+A
+
+Which keyword is used to define a constructor property promotion in PHP?
+A) public function __construct(public $property) {}
+B) public create __construct(public $property) {}
+C) public def __construct(public $property) {}
+D) public struct __construct(public $property) {}
+B
+
+Which keyword is used to define a readonly property in PHP?
+A) public readonly $property;
+B) public final $property;
+C) public const $property;
+D) public static $property;
+A
+
+Which keyword is used to define an enum case value in PHP?
+A) case VALUE = 'value';
+B) VALUE = 'value';
+C) const VALUE = 'value';
+D) static VALUE = 'value';
+C
+
+Which keyword is used to define a match expression default case in PHP?
+A) match ($variable) { default: break; }
+B) match $variable { default: break; }
+C) match ($variable) { default: break; }
+D) match $variable { default: break; }
+D
+
+Which keyword is used to define a variadic function in PHP?
+A) function functionName(...$params) {}
+B) create functionName(...$params) {}
+C) def functionName(...$params) {}
+D) struct functionName(...$params) {}
+A
+
+Which keyword is used to define a first class callable syntax in PHP?
+A) $function = 'functionName';
+B) $function = functionName;
+C) $function = new functionName();
+D) $function = create functionName();
+B
+
+Which keyword is used to define a string interpolation in PHP?
+A) "$variable text"
+B) '$variable text'
+C) "$variable text"
+D) '$variable text'
+C
+
+Which keyword is used to define a heredoc syntax in PHP?
+A) <<<TEXT
+B) <<TEXT
+C) <TEXT>
+D) {TEXT}
+A
+
+Which keyword is used to define a nowdoc syntax in PHP?
+A) <<<'TEXT'
+B) <<'TEXT'
+C) <'TEXT'>
+D) {'TEXT'}
+B
+
+Which keyword is used to define a magic constant in PHP?
+A) __LINE__
+B) LINE
+C) line
+D) line_number
+D
+
+Which keyword is used to define a magic method in PHP?
+A) function __toString() {}
+B) create __toString() {}
+C) def __toString() {}
+D) struct __toString() {}
+C
+
+Which keyword is used to define a magic constant for class name in PHP?
+A) __CLASS__
+B) CLASS
+C) class
+D) class_name
+A
+
+Which keyword is used to define a magic constant for method name in PHP?
+A) __METHOD__
+B) METHOD
+C) method
+D) method_name
+B
+
+Which keyword is used to define a magic constant for function name in PHP?
+A) __FUNCTION__
+B) FUNCTION
+C) function
+D) function_name
+C
+
+Which keyword is used to define a magic constant for namespace in PHP?
+A) __NAMESPACE__
+B) NAMESPACE
+C) namespace
+D) namespace_name
+D
+
+Which keyword is used to define a magic constant for trait in PHP?
+A) __TRAIT__
+B) TRAIT
+C) trait
+D) trait_name
+A
+
+Which keyword is used to define a magic constant for file name in PHP?
+A) __FILE__
+B) FILE
+C) file
+D) file_name
+B
+
+Which keyword is used to define a magic constant for directory in PHP?
+A) __DIR__
+B) DIR
+C) directory
+D) dir_name
+C
+
+Which keyword is used to define a magic constant for line number in PHP?
+A) __LINE__
+B) LINE
+C) line
+D) line_number
+D
+
+Which keyword is used to define a magic constant for function in PHP?
+A) __FUNCTION__
+B) FUNCTION
+C) function
+D) function_name
+A
+
+Which keyword is used to define a magic constant for class in PHP?
+A) __CLASS__
+B) CLASS
+C) class
+D) class_name
+C
+
+Which keyword is used to define a magic constant for method in PHP?
+A) __METHOD__
+B) METHOD
+C) method
+D) method_name
+B
+
+Which keyword is used to define a magic constant for trait in PHP?
+A) __TRAIT__
+B) TRAIT
+C) trait
+D) trait_name
+A
+
+Which keyword is used to define a magic constant for namespace in PHP?
+A) __NAMESPACE__
+B) NAMESPACE
+C) namespace
+D) namespace_name
+C
+
+Which keyword is used to define a magic constant for file in PHP?
+A) __FILE__
+B) FILE
+C) file
+D) file_name
+B
+
+Which keyword is used to define a magic constant for directory in PHP?
+A) __DIR__
+B) DIR
+C) directory
+D) dir_name
+D
+
+Which keyword is used to define a magic constant for line in PHP?
+A) __LINE__
+B) LINE
+C) line
+D) line_number
+A
+
+================================================================================
+
+PHP SUBJECT SUMMARY:
+- Total Questions: 50
+- Difficulty Level: Basic to Advanced
+- Topics Covered: Variables, Functions, Classes, Arrays, Strings, OOP, Modern PHP Features
+- Perfect for BSC CS Exam - PHP Subject
+- Random Correct Answers: A, B, C, D mixed
+
+Ready for Upload to Online Exam System

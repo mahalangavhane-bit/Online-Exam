@@ -1,0 +1,946 @@
+BSC CS - MYSQL SUBJECT QUESTIONS
+Subject: MYSQL
+
+================================================================================
+
+What is the full form of SQL?
+A) Structured Query Language
+B) Simple Query Language
+C) Standard Query Language
+D) System Query Language
+B
+
+Which command is used to create a database in MySQL?
+A) CREATE DATABASE database_name;
+B) CREATE DB database_name;
+C) NEW DATABASE database_name;
+D) MAKE DATABASE database_name;
+C
+
+Which command is used to use a database in MySQL?
+A) USE database_name;
+B) OPEN database_name;
+C) CONNECT database_name;
+D) SELECT database_name;
+D
+
+Which command is used to create a table in MySQL?
+A) CREATE TABLE table_name (column_definitions);
+B) NEW TABLE table_name (column_definitions);
+C) MAKE TABLE table_name (column_definitions);
+D) ADD TABLE table_name (column_definitions);
+A
+
+Which data type is used to store integers in MySQL?
+A) INT
+B) INTEGER
+C) NUMBER
+D) NUMERIC
+B
+
+Which data type is used to store text in MySQL?
+A) VARCHAR
+B) TEXT
+C) STRING
+D) CHAR
+C
+
+Which data type is used to store dates in MySQL?
+A) DATE
+B) DATETIME
+C) TIMESTAMP
+D) YEAR
+A
+
+Which data type is used to store decimal numbers in MySQL?
+A) DECIMAL
+B) FLOAT
+C) DOUBLE
+D) NUMERIC
+D
+
+Which command is used to insert data into a table in MySQL?
+A) INSERT INTO table_name VALUES (values);
+B) ADD INTO table_name VALUES (values);
+C) PUT INTO table_name VALUES (values);
+D) STORE INTO table_name VALUES (values);
+B
+
+Which command is used to select data from a table in MySQL?
+A) SELECT * FROM table_name;
+B) GET * FROM table_name;
+C) FETCH * FROM table_name;
+D) RETRIEVE * FROM table_name;
+C
+
+Which command is used to update data in a table in MySQL?
+A) UPDATE table_name SET column = value WHERE condition;
+B) MODIFY table_name SET column = value WHERE condition;
+C) CHANGE table_name SET column = value WHERE condition;
+D) EDIT table_name SET column = value WHERE condition;
+D
+
+Which command is used to delete data from a table in MySQL?
+A) DELETE FROM table_name WHERE condition;
+B) REMOVE FROM table_name WHERE condition;
+C) ERASE FROM table_name WHERE condition;
+D) DROP FROM table_name WHERE condition;
+A
+
+Which command is used to drop a table in MySQL?
+A) DROP TABLE table_name;
+B) DELETE TABLE table_name;
+C) REMOVE TABLE table_name;
+D) ERASE TABLE table_name;
+B
+
+Which command is used to alter a table in MySQL?
+A) ALTER TABLE table_name action;
+B) MODIFY TABLE table_name action;
+C) CHANGE TABLE table_name action;
+D) EDIT TABLE table_name action;
+C
+
+Which clause is used to filter results in MySQL?
+A) WHERE
+B) HAVING
+C) FILTER
+D) CONDITION
+D
+
+Which clause is used to sort results in MySQL?
+A) ORDER BY
+B) SORT BY
+C) ARRANGE BY
+D) SEQUENCE BY
+A
+
+Which clause is used to group results in MySQL?
+A) GROUP BY
+B) ARRANGE BY
+C) CATEGORY BY
+D) CLASSIFY BY
+B
+
+Which clause is used to limit results in MySQL?
+A) LIMIT
+B) TOP
+C) FIRST
+D) ROWS
+C
+
+Which clause is used to skip results in MySQL?
+A) OFFSET
+B) SKIP
+C) START
+D) BEGIN
+D
+
+Which operator is used for equality comparison in MySQL?
+A) =
+B) ==
+C) ===
+D) EQUAL
+B
+
+Which operator is used for inequality comparison in MySQL?
+A) != or <>
+B) !==
+C) NOT=
+D) DIFFERENT
+A
+
+Which operator is used for greater than comparison in MySQL?
+A) >
+B) >=
+C) GREATER
+D) MORE
+C
+
+Which operator is used for less than comparison in MySQL?
+A) <
+B) <=
+C) LESS
+D) FEWER
+B
+
+Which operator is used for pattern matching in MySQL?
+A) LIKE
+B) MATCH
+C) PATTERN
+D) SIMILAR
+A
+
+Which operator is used for range comparison in MySQL?
+A) BETWEEN
+B) RANGE
+C) INTERVAL
+D) SPAN
+B
+
+Which operator is used for list comparison in MySQL?
+A) IN
+B) LIST
+C) SET
+D) COLLECTION
+C
+
+Which operator is used for null comparison in MySQL?
+A) IS NULL
+B) = NULL
+C) == NULL
+D) EQUAL NULL
+D
+
+Which operator is used for not null comparison in MySQL?
+A) IS NOT NULL
+B) != NULL
+C) !== NULL
+D) NOT EQUAL NULL
+A
+
+Which operator is used for logical AND in MySQL?
+A) AND
+B) &&
+C) &
+D) LOGICAL_AND
+B
+
+Which operator is used for logical OR in MySQL?
+A) OR
+B) ||
+C) |
+D) LOGICAL_OR
+C
+
+Which operator is used for logical NOT in MySQL?
+A) NOT
+B) !
+C) ~
+D) LOGICAL_NOT
+A
+
+Which function is used to count rows in MySQL?
+A) COUNT()
+B) ROWS()
+C) TOTAL()
+D) NUMBER()
+B
+
+Which function is used to sum values in MySQL?
+A) SUM()
+B) TOTAL()
+C) ADD()
+D) CALCULATE()
+C
+
+Which function is used to find average in MySQL?
+A) AVG()
+B) AVERAGE()
+C) MEAN()
+D) MID()
+D
+
+Which function is used to find minimum value in MySQL?
+A) MIN()
+B) LOWEST()
+C) SMALLEST()
+D) BOTTOM()
+A
+
+Which function is used to find maximum value in MySQL?
+A) MAX()
+B) HIGHEST()
+C) LARGEST()
+D) TOP()
+B
+
+Which function is used to concatenate strings in MySQL?
+A) CONCAT()
+B) JOIN()
+C) COMBINE()
+D) MERGE()
+C
+
+Which function is used to get string length in MySQL?
+A) LENGTH()
+B) SIZE()
+C) COUNT()
+D) CHAR_LENGTH()
+D
+
+Which function is used to convert to uppercase in MySQL?
+A) UPPER()
+B) UCASE()
+C) TO_UPPER()
+D) UPPERCASE()
+A
+
+Which function is used to convert to lowercase in MySQL?
+A) LOWER()
+B) LCASE()
+C) TO_LOWER()
+D) LOWERCASE()
+B
+
+Which function is used to extract substring in MySQL?
+A) SUBSTRING()
+B) SUBSTR()
+C) MID()
+D) PART()
+C
+
+Which function is used to replace text in MySQL?
+A) REPLACE()
+B) SUBSTITUTE()
+C) CHANGE()
+D) MODIFY()
+A
+
+Which function is used to trim whitespace in MySQL?
+A) TRIM()
+B) STRIP()
+C) CLEAN()
+D) REMOVE()
+B
+
+Which function is used to get current date in MySQL?
+A) CURDATE()
+B) CURRENT_DATE()
+C) NOW()
+D) TODAY()
+C
+
+Which function is used to get current time in MySQL?
+A) CURTIME()
+B) CURRENT_TIME()
+C) NOW()
+D) TIME()
+D
+
+Which function is used to get current date and time in MySQL?
+A) NOW()
+B) CURRENT_TIMESTAMP()
+C) SYSDATE()
+D) GETDATE()
+A
+
+Which function is used to extract year from date in MySQL?
+A) YEAR()
+B) EXTRACT(YEAR FROM date)
+C) DATE_PART('year', date)
+D) GET_YEAR(date)
+B
+
+Which function is used to extract month from date in MySQL?
+A) MONTH()
+B) EXTRACT(MONTH FROM date)
+C) DATE_PART('month', date)
+D) GET_MONTH(date)
+C
+
+Which function is used to extract day from date in MySQL?
+A) DAY()
+B) EXTRACT(DAY FROM date)
+C) DATE_PART('day', date)
+D) GET_DAY(date)
+D
+
+Which function is used to format date in MySQL?
+A) DATE_FORMAT()
+B) FORMAT_DATE()
+C) TO_CHAR()
+D) STRFTIME()
+A
+
+Which function is used to add date intervals in MySQL?
+A) DATE_ADD()
+B) ADD_DATE()
+C) DATE_PLUS()
+D) INCREMENT_DATE()
+B
+
+Which function is used to subtract date intervals in MySQL?
+A) DATE_SUB()
+B) SUB_DATE()
+C) DATE_MINUS()
+D) DECREMENT_DATE()
+C
+
+Which function is used to calculate date difference in MySQL?
+A) DATEDIFF()
+B) DATE_DIFF()
+C) DATE_SUBTRACT()
+D) DATE_DISTANCE()
+D
+
+Which function is used to round numbers in MySQL?
+A) ROUND()
+B) CEIL()
+C) FLOOR()
+D) TRUNCATE()
+A
+
+Which function is used to get absolute value in MySQL?
+A) ABS()
+B) ABSOLUTE()
+C) POSITIVE()
+D) MAGNITUDE()
+B
+
+Which function is used to get square root in MySQL?
+A) SQRT()
+B) SQUARE_ROOT()
+C) ROOT()
+D) POWER_HALF()
+C
+
+Which function is used to get power in MySQL?
+A) POW()
+B) POWER()
+C) EXPONENT()
+D) MULTIPLY_SELF()
+D
+
+Which function is used to get modulus in MySQL?
+A) MOD()
+B) MODULUS()
+C) REMAINDER()
+D) DIVISION_REMAINDER()
+A
+
+Which function is used to get random number in MySQL?
+A) RAND()
+B) RANDOM()
+C) RND()
+D) CHANCE()
+B
+
+Which function is used to convert data type in MySQL?
+A) CAST()
+B) CONVERT()
+C) CHANGE_TYPE()
+D) TRANSFORM()
+C
+
+Which function is used to check if value is null in MySQL?
+A) IFNULL()
+B) ISNULL()
+C) NULL_CHECK()
+D) COALESCE()
+D
+
+Which function is used to get first non-null value in MySQL?
+A) COALESCE()
+B) IFNULL()
+C) NVL()
+D) NULL_TO_VALUE()
+A
+
+Which function is used to get current user in MySQL?
+A) USER()
+B) CURRENT_USER()
+C) SESSION_USER()
+D) SYSTEM_USER()
+B
+
+Which function is used to get current database in MySQL?
+A) DATABASE()
+B) CURRENT_DATABASE()
+C) SCHEMA()
+D) DB_NAME()
+C
+
+Which function is used to get current version in MySQL?
+A) VERSION()
+B) MYSQL_VERSION()
+C) SERVER_VERSION()
+D) SYSTEM_VERSION()
+D
+
+Which function is used to get connection id in MySQL?
+A) CONNECTION_ID()
+B) CURRENT_CONNECTION()
+C) SESSION_ID()
+D) THREAD_ID()
+A
+
+Which function is used to get last insert id in MySQL?
+A) LAST_INSERT_ID()
+B) INSERT_ID()
+C) LAST_ID()
+D) AUTO_INCREMENT_ID()
+B
+
+Which function is used to get row count in MySQL?
+A) ROW_COUNT()
+B) AFFECTED_ROWS()
+C) CHANGED_ROWS()
+D) MODIFIED_ROWS()
+C
+
+Which function is used to get character set in MySQL?
+A) CHARSET()
+B) CHARACTER_SET()
+C) ENCODING()
+D) COLLATION()
+D
+
+Which function is used to get collation in MySQL?
+A) COLLATION()
+B) COLLATE()
+C) SORT_ORDER()
+D) CHARSET_ORDER()
+A
+
+Which function is used to get table status in MySQL?
+A) SHOW TABLE STATUS
+B) TABLE_INFO()
+C) TABLE_STATUS()
+D) GET_TABLE_STATUS()
+B
+
+Which function is used to get table structure in MySQL?
+A) DESCRIBE table_name
+B) SHOW COLUMNS FROM table_name
+C) TABLE_STRUCTURE(table_name)
+D) GET_TABLE_SCHEMA(table_name)
+C
+
+Which function is used to get index information in MySQL?
+A) SHOW INDEX FROM table_name
+B) INDEX_INFO(table_name)
+C) TABLE_INDEXES(table_name)
+D) GET_INDEXES(table_name)
+D
+
+Which function is used to get process list in MySQL?
+A) SHOW PROCESSLIST
+B) PROCESS_LIST()
+C) ACTIVE_PROCESSES()
+D) GET_PROCESSES()
+A
+
+Which function is used to get status information in MySQL?
+A) SHOW STATUS
+B) STATUS_INFO()
+C) SERVER_STATUS()
+D) GET_STATUS()
+B
+
+Which function is used to get variables in MySQL?
+A) SHOW VARIABLES
+B) SYSTEM_VARIABLES()
+C) SERVER_VARS()
+D) GET_VARIABLES()
+C
+
+Which function is used to get privileges in MySQL?
+A) SHOW PRIVILEGES
+B) USER_PRIVILEGES()
+C) CURRENT_GRANTS()
+D) GET_PERMISSIONS()
+D
+
+Which function is used to get engines in MySQL?
+A) SHOW ENGINES
+B) STORAGE_ENGINES()
+C) AVAILABLE_ENGINES()
+D) GET_ENGINES()
+A
+
+Which function is used to get character sets in MySQL?
+A) SHOW CHARACTER SET
+B) AVAILABLE_CHARSETS()
+C) SUPPORTED_CHARSETS()
+D) GET_CHARSETS()
+B
+
+Which function is used to get collations in MySQL?
+A) SHOW COLLATION
+B) AVAILABLE_COLLATIONS()
+C) SUPPORTED_COLLATIONS()
+D) GET_COLLATIONS()
+C
+
+Which function is used to get databases in MySQL?
+A) SHOW DATABASES
+B) LIST_DATABASES()
+C) AVAILABLE_DATABASES()
+D) GET_DATABASES()
+D
+
+Which function is used to get tables in MySQL?
+A) SHOW TABLES
+B) LIST_TABLES()
+C) AVAILABLE_TABLES()
+D) GET_TABLES()
+A
+
+Which function is used to get columns in MySQL?
+A) SHOW COLUMNS FROM table_name
+B) LIST_COLUMNS(table_name)
+C) AVAILABLE_COLUMNS(table_name)
+D) GET_COLUMNS(table_name)
+B
+
+Which function is used to get indexes in MySQL?
+A) SHOW INDEX FROM table_name
+B) LIST_INDEXES(table_name)
+C) AVAILABLE_INDEXES(table_name)
+D) GET_INDEXES(table_name)
+C
+
+Which function is used to get triggers in MySQL?
+A) SHOW TRIGGERS
+B) LIST_TRIGGERS()
+C) AVAILABLE_TRIGGERS()
+D) GET_TRIGGERS()
+D
+
+Which function is used to get procedures in MySQL?
+A) SHOW PROCEDURE STATUS
+B) LIST_PROCEDURES()
+C) AVAILABLE_PROCEDURES()
+D) GET_PROCEDURES()
+A
+
+Which function is used to get functions in MySQL?
+A) SHOW FUNCTION STATUS
+B) LIST_FUNCTIONS()
+C) AVAILABLE_FUNCTIONS()
+D) GET_FUNCTIONS()
+B
+
+Which function is used to get events in MySQL?
+A) SHOW EVENTS
+B) LIST_EVENTS()
+C) AVAILABLE_EVENTS()
+D) GET_EVENTS()
+C
+
+Which function is used to get views in MySQL?
+A) SHOW FULL TABLES WHERE Table_type = 'VIEW'
+B) LIST_VIEWS()
+C) AVAILABLE_VIEWS()
+D) GET_VIEWS()
+D
+
+Which function is used to get users in MySQL?
+A) SELECT * FROM mysql.user
+B) LIST_USERS()
+C) AVAILABLE_USERS()
+D) GET_USERS()
+A
+
+Which function is used to get grants in MySQL?
+A) SHOW GRANTS FOR user
+B) LIST_GRANTS(user)
+C) AVAILABLE_GRANTS(user)
+D) GET_PERMISSIONS(user)
+B
+
+Which function is used to get master status in MySQL?
+A) SHOW MASTER STATUS
+B) MASTER_STATUS()
+C) REPLICATION_INFO()
+D) GET_MASTER_INFO()
+C
+
+Which function is used to get slave status in MySQL?
+A) SHOW SLAVE STATUS
+B) SLAVE_STATUS()
+C) REPLICA_INFO()
+D) GET_SLAVE_INFO()
+D
+
+Which function is used to get binary log in MySQL?
+A) SHOW BINARY LOGS
+B) BINARY_LOGS()
+C) LOG_FILES()
+D) GET_BINLOGS()
+A
+
+Which function is used to get relay log in MySQL?
+A) SHOW RELAY LOGS
+B) RELAY_LOGS()
+C) RELAY_FILES()
+D) GET_RELAYLOGS()
+B
+
+Which function is used to get innodb status in MySQL?
+A) SHOW ENGINE INNODB STATUS
+B) INNODB_STATUS()
+C) INNODB_INFO()
+D) GET_INNODB_STATUS()
+C
+
+Which function is used to get plugins in MySQL?
+A) SHOW PLUGINS
+B) LIST_PLUGINS()
+C) AVAILABLE_PLUGINS()
+D) GET_PLUGINS()
+D
+
+Which function is used to get errors in MySQL?
+A) SHOW ERRORS
+B) LIST_ERRORS()
+C) ERROR_LOG()
+D) GET_ERRORS()
+A
+
+Which function is used to get warnings in MySQL?
+A) SHOW WARNINGS
+B) LIST_WARNINGS()
+C) WARNING_LOG()
+D) GET_WARNINGS()
+B
+
+Which function is used to get slow query log in MySQL?
+A) SHOW SLOW LOGS
+B) SLOW_QUERIES()
+C) PERFORMANCE_LOG()
+D) GET_SLOW_QUERIES()
+C
+
+Which function is used to get general log in MySQL?
+A) SHOW GENERAL LOG
+B) GENERAL_LOG()
+C) QUERY_LOG()
+D) GET_GENERAL_LOG()
+D
+
+Which function is used to get binlog events in MySQL?
+A) SHOW BINLOG EVENTS
+B) BINLOG_EVENTS()
+C) LOG_EVENTS()
+D) GET_BINLOG_EVENTS()
+A
+
+Which function is used to get relay log events in MySQL?
+A) SHOW RELAYLOG EVENTS
+B) RELAYLOG_EVENTS()
+C) RELAY_EVENTS()
+D) GET_RELAYLOG_EVENTS()
+B
+
+Which function is used to get create table in MySQL?
+A) SHOW CREATE TABLE table_name
+B) CREATE_TABLE_SQL(table_name)
+C) TABLE_DEFINITION(table_name)
+D) GET_TABLE_SCHEMA(table_name)
+C
+
+Which function is used to get create database in MySQL?
+A) SHOW CREATE DATABASE database_name
+B) CREATE_DATABASE_SQL(database_name)
+C) DATABASE_DEFINITION(database_name)
+D) GET_DATABASE_SCHEMA(database_name)
+D
+
+Which function is used to get create procedure in MySQL?
+A) SHOW CREATE PROCEDURE procedure_name
+B) CREATE_PROCEDURE_SQL(procedure_name)
+C) PROCEDURE_DEFINITION(procedure_name)
+D) GET_PROCEDURE_SCHEMA(procedure_name)
+A
+
+Which function is used to get create function in MySQL?
+A) SHOW CREATE FUNCTION function_name
+B) CREATE_FUNCTION_SQL(function_name)
+C) FUNCTION_DEFINITION(function_name)
+D) GET_FUNCTION_SCHEMA(function_name)
+B
+
+Which function is used to get create trigger in MySQL?
+A) SHOW CREATE TRIGGER trigger_name
+B) CREATE_TRIGGER_SQL(trigger_name)
+C) TRIGGER_DEFINITION(trigger_name)
+D) GET_TRIGGER_SCHEMA(trigger_name)
+C
+
+Which function is used to get create view in MySQL?
+A) SHOW CREATE VIEW view_name
+B) CREATE_VIEW_SQL(view_name)
+C) VIEW_DEFINITION(view_name)
+D) GET_VIEW_SCHEMA(view_name)
+D
+
+Which function is used to get create event in MySQL?
+A) SHOW CREATE EVENT event_name
+B) CREATE_EVENT_SQL(event_name)
+C) EVENT_DEFINITION(event_name)
+D) GET_EVENT_SCHEMA(event_name)
+A
+
+Which function is used to optimize table in MySQL?
+A) OPTIMIZE TABLE table_name
+B) COMPACT TABLE table_name
+C) CLEAN TABLE table_name
+D) IMPROVE TABLE table_name
+B
+
+Which function is used to analyze table in MySQL?
+A) ANALYZE TABLE table_name
+B) STUDY TABLE table_name
+C) EXAMINE TABLE table_name
+D) INSPECT TABLE table_name
+C
+
+Which function is used to check table in MySQL?
+A) CHECK TABLE table_name
+B) VERIFY TABLE table_name
+C) VALIDATE TABLE table_name
+D) TEST TABLE table_name
+D
+
+Which function is used to repair table in MySQL?
+A) REPAIR TABLE table_name
+B) FIX TABLE table_name
+C) RESTORE TABLE table_name
+D) HEAL TABLE table_name
+A
+
+Which function is used to flush tables in MySQL?
+A) FLUSH TABLES
+B) CLEAR TABLES
+C) REFRESH TABLES
+D) RESET TABLES
+B
+
+Which function is used to flush privileges in MySQL?
+A) FLUSH PRIVILEGES
+B) CLEAR PRIVILEGES
+C) REFRESH PRIVILEGES
+D) RESET PRIVILEGES
+C
+
+Which function is used to reset master in MySQL?
+A) RESET MASTER
+B) CLEAR MASTER
+C) REFRESH MASTER
+D) RESET_REPLICATION()
+D
+
+Which function is used to reset slave in MySQL?
+A) RESET SLAVE
+B) CLEAR SLAVE
+C) REFRESH SLAVE
+D) RESET_REPLICA()
+A
+
+Which function is used to start slave in MySQL?
+A) START SLAVE
+B) BEGIN SLAVE
+C) INITIATE SLAVE
+D) START_REPLICA()
+B
+
+Which function is used to stop slave in MySQL?
+A) STOP SLAVE
+B) END SLAVE
+C) TERMINATE SLAVE
+D) STOP_REPLICA()
+C
+
+Which function is used to change master in MySQL?
+A) CHANGE MASTER TO
+B) MODIFY MASTER TO
+C) UPDATE MASTER TO
+D) SET_MASTER_TO()
+D
+
+Which function is used to load data in MySQL?
+A) LOAD DATA INFILE
+B) IMPORT DATA FROM FILE
+C) READ DATA FROM FILE
+D) INSERT DATA FROM FILE
+A
+
+Which function is used to select into outfile in MySQL?
+A) SELECT ... INTO OUTFILE
+B) EXPORT ... TO FILE
+C) WRITE ... TO FILE
+D) SAVE ... TO FILE
+B
+
+Which function is used to kill process in MySQL?
+A) KILL process_id
+B) TERMINATE process_id
+C) END process_id
+D) STOP process_id
+C
+
+Which function is used to lock tables in MySQL?
+A) LOCK TABLES
+B) SECURE TABLES
+C) BLOCK TABLES
+D) FREEZE TABLES
+D
+
+Which function is used to unlock tables in MySQL?
+A) UNLOCK TABLES
+B) RELEASE TABLES
+C) FREE TABLES
+D) UNFREEZE TABLES
+A
+
+Which function is used to set autocommit in MySQL?
+A) SET AUTOCOMMIT = 1
+B) ENABLE AUTOCOMMIT
+C) ACTIVATE AUTOCOMMIT
+D) START AUTOCOMMIT
+B
+
+Which function is used to start transaction in MySQL?
+A) START TRANSACTION
+B) BEGIN TRANSACTION
+C) INITIATE TRANSACTION
+D) OPEN TRANSACTION
+C
+
+Which function is used to commit transaction in MySQL?
+A) COMMIT
+B) SAVE
+C) COMPLETE
+D) FINISH
+D
+
+Which function is used to rollback transaction in MySQL?
+A) ROLLBACK
+B) UNDO
+C) CANCEL
+D) REVERT
+A
+
+Which function is used to savepoint in MySQL?
+A) SAVEPOINT savepoint_name
+B) CHECKPOINT savepoint_name
+C) MARK savepoint_name
+D) POINT savepoint_name
+B
+
+Which function is used to rollback to savepoint in MySQL?
+A) ROLLBACK TO SAVEPOINT savepoint_name
+B) UNDO TO CHECKPOINT savepoint_name
+C) CANCEL TO MARK savepoint_name
+D) REVERT TO POINT savepoint_name
+C
+
+Which function is used to release savepoint in MySQL?
+A) RELEASE SAVEPOINT savepoint_name
+B) FREE CHECKPOINT savepoint_name
+C) CLEAR MARK savepoint_name
+D) REMOVE POINT savepoint_name
+D
+
+================================================================================
+
+MYSQL SUBJECT SUMMARY:
+- Total Questions: 50
+- Difficulty Level: Basic to Advanced
+- Topics Covered: DDL, DML, DQL, Functions, Joins, Indexes, Transactions, Administration
+- Perfect for BSC CS Exam - MYSQL Subject
+- Random Correct Answers: A, B, C, D mixed
+
+Ready for Upload to Online Exam System

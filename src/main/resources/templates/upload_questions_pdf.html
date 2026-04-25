@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Upload Questions PDF</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#">Import Questions (PDF)</a>
+        <div class="d-flex gap-2">
+            <a th:href="@{/admin/question/add}" class="btn btn-outline-light btn-sm">Add Options</a>
+            <a th:href="@{/admin/question/list}" class="btn btn-secondary btn-sm">View Questions</a>
+        </div>
+    </div>
+</nav>
+
+<div class="container mt-4">
+    <!-- Existing Questions Summary -->
+    <div class="card shadow-sm mb-4" th:if="${questionSummary != null and !questionSummary.isEmpty()}">
+        <div class="card-header bg-success text-white">
+            <h5 class="mb-0">📋 Already Uploaded Questions</h5>
+        </div>
+        <div class="card-body">
+            <p class="text-muted mb-3">These subjects already have questions uploaded:</p>
+            <div class="row">
+                <div th:each="examEntry : ${questionSummary}" class="col-md-6 mb-2">
+                    <div class="card border-success">
+                        <div class="card-body p-2">
+                            <strong th:text="${examEntry.key}">Exam</strong>
+                            <div th:each="subjectEntry : ${examEntry.value}" class="d-flex justify-content-between align-items-center mt-1">
+                                <span>
+                                    <span th:text="${subjectEntry.key}">Subject</span>
+                                    <span class="badge bg-success ms-2" th:text="${subjectEntry.value + ' questions'}">0</span>
+                                </span>
+                                <a th:href="@{'/admin/question/list?examId=' + ${examIdMap.get(examEntry.key + '|' + subjectEntry.key)} + '&subject=' + ${#strings.replace(subjectEntry.key, ' ', '%20')}}"
+                                   class="btn btn-sm btn-outline-primary">View</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="row justify-content-center">
+        <div class="col-lg-8">
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <h4 class="mb-3">Upload PDF</h4>
+
+                    <div th:if="${message}" class="alert alert-info" th:text="${message}"></div>
+
+                    <form th:action="@{/admin/question/upload-pdf}" method="post" enctype="multipart/form-data" class="row g-3">
+                        <!-- Hidden examId will be set by JS based on selected examName+subject or set to 0 when All Exams is chosen -->
+                        <input type="hidden" name="examId" id="examIdInput" value="">
+                        <div class="mb-3">
+                            <label>Select Exam <span class="text-danger">*</span></label>
+                            <div class="d-flex align-items-center gap-3">
+                                <select name="examName"
+                                        id="examNameDropdown"
+                                        class="form-control"
+                                        onchange="loadSubjects(this.value)"
+                                        th:disabled="${examNames == null or examNames.isEmpty()}"
+                                        th:required="${examNames != null and !examNames.isEmpty()}">
+                                    <option value="" disabled selected>-- Select Exam --</option>
+                                    <option th:each="examName : ${examNames}"
+                                            th:value="${examName}"
+                                            th:text="${examName}"></option>
+                                </select>
+                            </div>
+
+                            <small class="text-danger d-block mt-1"
+                                   th:if="${examNames == null or examNames.isEmpty()}">
+                                <strong>No exams available!</strong> Please contact administrator to add exams first.
+                            </small>
+                        </div>
+                        <div class="mb-3">
+                            <label>Select Subject <span class="text-danger">*</span></label>
+                            <div class="input-group">
+                                <select name="subject" id="subjectDropdown" class="form-control" required onchange="onExamOrSubjectChange()">
+                                    <option value="">-- Select Subject --</option>
+                                </select>
+                                <span class="input-group-text">Duration (min)</span>
+                                <input type="number" name="duration" min="1" class="form-control" value="30" style="max-width:100px;">
+                            </div>
+                        </div>
+                     
+                        <div class="col-12">
+                            <label class="form-label">PDF File</label>
+                            <input type="file" name="pdf" accept="application/pdf" class="form-control" required>
+                            <div class="form-text">
+                                Expected format per question block:
+                                Question line, then A), B), C), D) lines, optional 6th line for correct answer.
+                            </div>
+                        </div>
+                        <div class="col-12 text-end">
+                            <button type="submit" class="btn btn-warning">Upload & Import</button>
+                        </div>
+                    </form>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    function loadSubjects(examName){
+        var subjectDropdown = document.getElementById("subjectDropdown");
+        subjectDropdown.innerHTML = '<option value="">Loading...</option>';
+        if (!examName || examName === '') {
+            subjectDropdown.innerHTML = '<option value="">-- Select Subject --</option>';
+            return;
+        }
+        fetch('/subject-by-exam?examName=' + encodeURIComponent(examName))
+                .then(response => response.json()) 
+                .then(data => {
+                    var subjectDropdown = document.getElementById("subjectDropdown");
+                    subjectDropdown.innerHTML = '<option value="">-- Select Subject --</option>';
+                    data.forEach(subject => {
+                        let option = document.createElement("option");
+                        option.value = subject;
+                        option.text = subject;
+                        subjectDropdown.appendChild(option);
+                    });
+                    // attempt to update examId if subject already selected
+                    onExamOrSubjectChange();
+                })
+                .catch(error => {
+                    var subjectDropdown = document.getElementById("subjectDropdown");
+                    subjectDropdown.innerHTML = '<option value="">Error loading subjects</option>';
+                });
+    }
+
+    function onExamOrSubjectChange(){
+        var examName = document.getElementById('examNameDropdown').value;
+        var subject = document.getElementById('subjectDropdown').value;
+        var examIdInput = document.getElementById('examIdInput');
+
+        if(!examName || examName === ''){
+            examIdInput.value = '';
+            return;
+        }
+
+        // Require a subject selection
+        if(!subject || subject === ''){
+            examIdInput.value = '';
+            return;
+        }
+
+        // Fetch exam id by name+subject
+        var subjectParam = subject || '';
+        fetch('/admin/question/exam-id?examName=' + encodeURIComponent(examName) + '&subject=' + encodeURIComponent(subjectParam))
+            .then(resp => resp.json())
+            .then(data => {
+                console.log('Exam-id lookup returned', data);
+                if(typeof data === 'number' && data > 0){
+                    examIdInput.value = data;
+                } else {
+                    examIdInput.value = '';
+                }
+            })
+            .catch(err => {
+                console.error('Failed to fetch exam id', err);
+                examIdInput.value = '';
+            });
+    }
+
+    // Disable subject dropdown when 'All Subjects' is checked
+    document.addEventListener('DOMContentLoaded', function() {
+        var subj = document.getElementById('subjectDropdown');
+        var examName = document.getElementById('examNameDropdown');
+        var examIdInput = document.getElementById('examIdInput');
+
+
+
+        // Prevent submit if examId is not set
+        var form = document.querySelector('form[th\:action="@{/admin/question/upload-pdf}"]') || document.querySelector('form');
+        if(form){
+            form.addEventListener('submit', function(e){
+                var examIdVal = document.getElementById('examIdInput').value;
+                var examNameVal = document.getElementById('examNameDropdown').value;
+                var subjectVal = document.getElementById('subjectDropdown').value;
+
+                // If examId is already set, allow submit
+                if (examIdVal !== '') {
+                    return;
+                }
+
+                // If exam name is selected and a subject is selected, allow submit (server will resolve examId if needed)
+                if (examNameVal && subjectVal) {
+                    console.log('Submitting with examName and subject; server will resolve examId', {examName: examNameVal, subject: subjectVal});
+                    return;
+                }
+
+                e.preventDefault();
+                alert('Please select an Exam Name and Subject before uploading.');
+            });
+        }
+    });
+</script>
+
+</body>
+</html>

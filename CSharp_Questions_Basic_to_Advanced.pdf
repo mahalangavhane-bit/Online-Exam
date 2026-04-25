@@ -1,0 +1,420 @@
+# C# Programming Questions - Basic to Advanced (100 Questions)
+
+## Section 1: Basic C# Fundamentals (Questions 1-20)
+
+### Q1: What is C# and who developed it?
+**Answer:** C# is a modern, object-oriented programming language developed by Microsoft as part of the .NET initiative. It was created by Anders Hejlsberg and his team.
+
+### Q2: What are the key features of C#?
+**Answer:** 
+- Object-oriented programming
+- Type-safe
+- Component-oriented
+- Automatic memory management (Garbage Collection)
+- Strong type checking
+- Interoperability with other languages
+
+### Q3: What is the difference between value types and reference types?
+**Answer:**
+- Value types: Store data directly, stored on stack (int, float, bool, struct)
+- Reference types: Store reference to data, stored on heap (string, class, array, object)
+
+### Q4: What is a namespace in C#?
+**Answer:** A namespace is used to organize and group related classes and other types. It helps avoid naming conflicts and provides a hierarchical organization.
+
+### Q5: What are the different access modifiers in C#?
+**Answer:**
+- Public: Accessible from anywhere
+- Private: Accessible only within the containing class
+- Protected: Accessible within containing class and derived classes
+- Internal: Accessible within the same assembly
+- Protected Internal: Accessible within same assembly or derived classes
+
+### Q6: What is the difference between string and StringBuilder?
+**Answer:**
+- String: Immutable, creates new string on each modification
+- StringBuilder: Mutable, efficient for multiple string operations
+
+### Q7: What is boxing and unboxing in C#?
+**Answer:**
+- Boxing: Converting value type to reference type
+- Unboxing: Converting reference type back to value type
+
+### Q8: What is the purpose of the 'using' statement?
+**Answer:** The 'using' statement ensures that IDisposable objects are properly disposed of, even if exceptions occur.
+
+### Q9: What are the different types of comments in C#?
+**Answer:**
+- Single-line: // comment
+- Multi-line: /* comment */
+- XML documentation: /// comment
+
+### Q10: What is the difference between 'const' and 'readonly'?
+**Answer:**
+- const: Compile-time constant, must be initialized at declaration
+- readonly: Runtime constant, can be initialized in constructor
+
+### Q11: What is an enum in C#?
+**Answer:** An enum is a value type that defines a set of named constants, making code more readable and maintainable.
+
+### Q12: What is the difference between '==' and '.Equals()' method?
+**Answer:**
+- ==: Compares references for reference types, values for value types
+- .Equals(): Compares values, can be overridden for custom comparison logic
+
+### Q13: What is a delegate in C#?
+**Answer:** A delegate is a type-safe function pointer that holds references to methods with a specific signature.
+
+### Q14: What is the purpose of the 'var' keyword?
+**Answer:** The 'var' keyword enables implicit typing where the compiler infers the type from the initialization expression.
+
+### Q15: What are the different loops available in C#?
+**Answer:** for, while, do-while, foreach
+
+### Q16: What is the difference between 'break' and 'continue'?
+**Answer:**
+- break: Exits the loop entirely
+- continue: Skips the current iteration and continues with next
+
+### Q17: What is an array in C#?
+**Answer:** An array is a collection of elements of the same type stored in contiguous memory locations with a fixed size.
+
+### Q18: What is the difference between 'int' and 'Int32'?
+**Answer:** No difference - int is an alias for System.Int32. They are the same type.
+
+### Q19: What is the purpose of the 'Main' method?
+**Answer:** The Main method is the entry point of a C# application where program execution begins.
+
+### Q20: What is a constructor in C#?
+**Answer:** A constructor is a special method that initializes objects when they are created.
+
+## Section 2: Object-Oriented Programming (Questions 21-40)
+
+### Q21: What are the four pillars of OOP?
+**Answer:** Encapsulation, Abstraction, Inheritance, Polymorphism
+
+### Q22: What is encapsulation?
+**Answer:** Encapsulation is the practice of bundling data and methods that operate on that data within a single unit (class).
+
+### Q23: What is inheritance in C#?
+**Answer:** Inheritance allows a class to inherit properties and methods from another class, promoting code reuse.
+
+### Q24: What is polymorphism?
+**Answer:** Polymorphism allows objects of different types to be treated as objects of a common base type.
+
+### Q25: What is method overloading?
+**Answer:** Method overloading allows multiple methods with the same name but different parameters in the same class.
+
+### Q26: What is method overriding?
+**Answer:** Method overriding allows a derived class to provide a specific implementation of a method that is already defined in its base class.
+
+### Q27: What is an abstract class?
+**Answer:** An abstract class cannot be instantiated and may contain abstract methods that must be implemented by derived classes.
+
+### Q28: What is an interface?
+**Answer:** An interface defines a contract that implementing classes must follow, containing only method signatures, properties, and events.
+
+### Q29: What is the difference between abstract class and interface?
+**Answer:**
+- Abstract class: Can have implementation, constructors, fields
+- Interface: Only defines contracts, no implementation (before C# 8)
+
+### Q30: What is a sealed class?
+**Answer:** A sealed class cannot be inherited, preventing other classes from deriving from it.
+
+### Q31: What is the 'base' keyword used for?
+**Answer:** The 'base' keyword is used to access members of the base class from within a derived class.
+
+### Q32: What is a static class?
+**Answer:** A static class cannot be instantiated and can only contain static members.
+
+### Q33: What is the difference between 'is' and 'as' operators?
+**Answer:**
+- is: Checks if an object is of a specific type (returns bool)
+- as: Attempts to cast an object to a specific type (returns null if fails)
+
+### Q34: What is a partial class?
+**Answer:** A partial class allows splitting a class definition across multiple files.
+
+### Q35: What is the purpose of the 'this' keyword?
+**Answer:** The 'this' keyword refers to the current instance of the class.
+
+### Q36: What are accessors and mutators?
+**Answer:** Accessors (getters) retrieve private field values, mutators (setters) modify private field values.
+
+### Q37: What is a property in C#?
+**Answer:** A property is a member that provides a flexible mechanism to read, write, or compute the value of a private field.
+
+### Q38: What is method hiding?
+**Answer:** Method hiding occurs when a derived class defines a method with the same name as a base class method without using override.
+
+### Q39: What is the 'new' keyword in method hiding?
+**Answer:** The 'new' keyword explicitly indicates that a method is intentionally hiding a base class method.
+
+### Q40: What is composition over inheritance?
+**Answer:** Composition over inheritance is a design principle favoring object composition over class inheritance for better flexibility.
+
+## Section 3: Advanced C# Concepts (Questions 41-60)
+
+### Q41: What are generics in C#?
+**Answer:** Generics allow you to define type-safe classes, interfaces, and methods without committing to specific data types.
+
+### Q42: What is LINQ?
+**Answer:** LINQ (Language Integrated Query) provides a uniform query syntax for querying different data sources.
+
+### Q43: What are lambda expressions?
+**Answer:** Lambda expressions are anonymous functions that can be used to create delegates or expression trees.
+
+### Q44: What is the difference between IEnumerable and IQueryable?
+**Answer:**
+- IEnumerable: In-memory querying, executed client-side
+- IQueryable: Database querying, executed server-side
+
+### Q45: What is async/await?
+**Answer:** async/await is a pattern for writing asynchronous code that looks synchronous, improving responsiveness.
+
+### Q46: What is a Task in C#?
+**Answer:** A Task represents an asynchronous operation that can return a value and be awaited.
+
+### Q47: What is the difference between Task and Task?
+**Answer:** Task represents an operation that doesn't return a value, while Task represents an operation that returns a value of type T.
+
+### Q48: What is a delegate?
+**Answer:** A delegate is a type that represents references to methods with a particular parameter list and return type.
+
+### Q49: What are events in C#?
+**Answer:** Events are a way for a class to notify other classes when something happens.
+
+### Q50: What is an Action delegate?
+**Answer:** Action is a predefined delegate type that represents a method that doesn't return a value.
+
+### Q51: What is a Func delegate?
+**Answer:** Func is a predefined delegate type that represents a method that returns a value.
+
+### Q52: What is a Predicate delegate?
+**Answer:** Predicate is a predefined delegate that represents a method that takes one parameter and returns a boolean.
+
+### Q53: What is reflection in C#?
+**Answer:** Reflection allows inspection of assemblies, modules, and types at runtime.
+
+### Q54: What is an attribute in C#?
+**Answer:** Attributes provide metadata about types, members, and assemblies that can be accessed at runtime.
+
+### Q55: What is the difference between dynamic and var?
+**Answer:**
+- var: Compile-time type inference
+- dynamic: Runtime type resolution
+
+### Q56: What is an extension method?
+**Answer:** Extension methods allow adding new methods to existing types without modifying the original type.
+
+### Q57: What is a tuple in C#?
+**Answer:** A tuple is a data structure that contains a sequence of elements of different types.
+
+### Q58: What is pattern matching?
+**Answer:** Pattern matching allows testing expressions against patterns and extracting information.
+
+### Q59: What is a record in C#?
+**Answer:** A record is a reference type designed for immutable data with built-in equality comparison.
+
+### Q60: What is the difference between struct and class?
+**Answer:**
+- struct: Value type, stored on stack, cannot inherit
+- class: Reference type, stored on heap, can inherit
+
+## Section 4: .NET Framework and Advanced Topics (Questions 61-80)
+
+### Q61: What is the .NET Framework?
+**Answer:** The .NET Framework is a software development platform developed by Microsoft for building and running applications.
+
+### Q62: What is the Common Language Runtime (CLR)?
+**Answer:** CLR is the virtual machine component of .NET that manages memory, thread execution, and other system services.
+
+### Q63: What is the Common Type System (CTS)?
+**Answer:** CTS defines how types are declared, used, and managed in the .NET runtime.
+
+### Q64: What is the Common Language Specification (CLS)?
+**Answer:** CLS defines a set of rules that all .NET languages must follow to ensure interoperability.
+
+### Q65: What is Garbage Collection?
+**Answer:** Garbage Collection is the automatic memory management process that allocates and releases memory for objects.
+
+### Q66: What is the difference between managed and unmanaged code?
+**Answer:**
+- Managed: Code executed by CLR with automatic memory management
+- Unmanaged: Code executed directly by the operating system
+
+### Q67: What is an assembly in .NET?
+**Answer:** An assembly is a compiled code library containing IL code, metadata, and resources.
+
+### Q68: What is the Global Assembly Cache (GAC)?
+**Answer:** GAC is a machine-wide code cache that stores assemblies to be shared by multiple applications.
+
+### Q69: What is AppDomain?
+**Answer:** AppDomain provides isolation boundaries for applications within a process.
+
+### Q70: What is serialization?
+**Answer:** Serialization is the process of converting an object into a stream of bytes for storage or transmission.
+
+### Q71: What are the different types of serialization?
+**Answer:** Binary serialization, XML serialization, JSON serialization
+
+### Q72: What is a thread in C#?
+**Answer:** A thread is the smallest unit of execution within a process.
+
+### Q73: What is the difference between Thread and Task?
+**Answer:**
+- Thread: Lower-level OS thread, more resource-intensive
+- Task: Higher-level abstraction, uses thread pool
+
+### Q74: What is thread safety?
+**Answer:** Thread safety ensures that code can be safely executed by multiple threads simultaneously.
+
+### Q75: What is a lock statement?
+**Answer:** The lock statement ensures that only one thread can enter a critical section at a time.
+
+### Q76: What is a mutex?
+**Answer:** A mutex is a synchronization primitive that can be shared across processes.
+
+### Q77: What is a semaphore?
+**Answer:** A semaphore limits the number of threads that can access a resource concurrently.
+
+### Q78: What is the difference between Process and Thread?
+**Answer:**
+- Process: Independent execution unit with own memory space
+- Thread: Execution unit within a process, shares memory
+
+### Q79: What is dependency injection?
+**Answer:** Dependency injection is a design pattern where dependencies are provided to objects rather than created within them.
+
+### Q80: What is an IoC container?
+**Answer:** IoC (Inversion of Control) container manages object creation and dependency injection.
+
+## Section 5: Advanced C# Features and Best Practices (Questions 81-100)
+
+### Q81: What is the difference between IEnumerable and IEnumerator?
+**Answer:**
+- IEnumerable: Provides GetEnumerator method
+- IEnumerator: Provides Current, MoveNext, Reset methods
+
+### Q82: What is yield return?
+**Answer:** yield return enables custom iteration without implementing IEnumerator manually.
+
+### Q83: What is a nullable type?
+**Answer:** Nullable types allow value types to have null values using the ? modifier.
+
+### Q84: What is the null coalescing operator (??)?
+**Answer:** The null coalescing operator returns the left operand if not null, otherwise the right operand.
+
+### Q85: What is the null conditional operator (?.)?
+**Answer:** The null conditional operator accesses members only if the object is not null.
+
+### Q86: What is expression-bodied members?
+**Answer:** Expression-bodied members provide concise syntax for methods and properties using lambda-like syntax.
+
+### Q87: What is a local function?
+**Answer:** A local function is a function defined inside another method.
+
+### Q88: What is pattern matching in switch statements?
+**Answer:** Pattern matching in switch allows matching on types, values, and conditions.
+
+### Q89: What is a disposable pattern?
+**Answer:** The disposable pattern ensures proper cleanup of unmanaged resources using IDisposable.
+
+### Q90: What is the using declaration?
+**Answer:** The using declaration automatically disposes resources at the end of the scope.
+
+### Q91: What is a span?
+**Answer:** Span provides a type-safe view of contiguous memory regions without allocation.
+
+### Q92: What is a memory?
+**Answer:** Memory provides methods for working with unmanaged memory safely.
+
+### Q93: What is the difference between ref and out?
+**Answer:**
+- ref: Parameter must be initialized before passing
+- out: Parameter must be assigned before method returns
+
+### Q94: What is an in modifier?
+**Answer:** The in modifier passes parameters by reference but prevents modification.
+
+### Q95: What is a readonly struct?
+**Answer:** A readonly struct ensures all instance fields are immutable.
+
+### Q96: What is a default interface method?
+**Answer:** Default interface methods allow providing implementation in interfaces (C# 8+).
+
+### Q97: What is a nullable reference type?
+**Answer:** Nullable reference types help prevent null reference exceptions through static analysis.
+
+### Q98: What is a range operator?
+**Answer:** The range operator (..) creates slices from sequences.
+
+### Q99: What is an index operator?
+**Answer:** The index operator (^) provides access from the end of sequences.
+
+### Q100: What is top-level statements?
+**Answer:** Top-level statements allow writing C# code without explicit Main method (C# 9+).
+
+## Additional Resources
+
+### Sample Code Examples:
+
+#### Basic Class Example:
+```csharp
+public class Person
+{
+    public string Name { get; set; }
+    public int Age { get; set; }
+    
+    public Person(string name, int age)
+    {
+        Name = name;
+        Age = age;
+    }
+    
+    public void DisplayInfo()
+    {
+        Console.WriteLine($"Name: {Name}, Age: {Age}");
+    }
+}
+```
+
+#### LINQ Example:
+```csharp
+var numbers = new List<int> { 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 };
+var evenNumbers = numbers.Where(n => n % 2 == 0)
+                     .OrderBy(n => n)
+                     .ToList();
+```
+
+#### Async/Await Example:
+```csharp
+public async Task<string> DownloadDataAsync(string url)
+{
+    using var httpClient = new HttpClient();
+    return await httpClient.GetStringAsync(url);
+}
+```
+
+#### Generic Class Example:
+```csharp
+public class Repository<T>
+{
+    private readonly List<T> _items = new List<T>();
+    
+    public void Add(T item)
+    {
+        _items.Add(item);
+    }
+    
+    public T GetById(int id)
+    {
+        return _items[id];
+    }
+}
+```
+
+---
+
+**This PDF contains 100 comprehensive C# questions covering basic to advanced topics, perfect for exam preparation and skill assessment.**

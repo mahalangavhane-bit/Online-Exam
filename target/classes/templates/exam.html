@@ -1,0 +1,1044 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Examination</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+    <style>
+        body {
+            background: #f5f6fa;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            height: 100vh;
+        }
+        
+        html {
+            overflow: hidden;
+            height: 100vh;
+        }
+        
+        .container-fluid {
+            height: calc(100vh - 70px);
+            overflow: hidden;
+        }
+        
+        .exam-header {
+            background: #1f5f8b;
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .exam-header-left {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .btn-back {
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            padding: 8px 15px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        
+        .btn-back:hover {
+            background: rgba(255, 255, 255, 0.3);
+            color: white;
+            transform: translateX(-3px);
+        }
+        
+        .exam-header h5 {
+            margin: 0;
+            font-weight: 600;
+        }
+        
+        .timer-container {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .timer-label {
+            font-size: 0.9rem;
+            opacity: 0.9;
+            font-weight: 500;
+        }
+        
+        .timer {
+            background: #e74c3c;
+            padding: 8px 18px;
+            border-radius: 8px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+        }
+        
+        .unanswered-counter {
+            background: #e74c3c;
+            color: white;
+            padding: 8px 18px;
+            border-radius: 8px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            box-shadow: 0 2px 8px rgba(231, 76, 60, 0.5);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            animation: pulse-red 2s infinite;
+        }
+        
+        @keyframes pulse-red {
+            0%, 100% { box-shadow: 0 2px 8px rgba(231, 76, 60, 0.5); }
+            50% { box-shadow: 0 2px 12px rgba(231, 76, 60, 0.8); }
+        }
+        
+        .unanswered-counter .badge {
+            background: white;
+            color: #e74c3c;
+            border-radius: 50%;
+            width: 28px;
+            height: 28px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.9rem;
+            font-weight: bold;
+        }
+        
+        .timer.warning {
+            background: #f39c12;
+            animation: pulse 1s infinite;
+        }
+        
+        .timer.danger {
+            background: #e74c3c;
+            animation: pulse 0.5s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.7; }
+        }
+        
+        .question-box {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            height: calc(100vh - 100px);
+            max-height: 580px;
+            min-height: calc(100vh - 100px);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .question-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e0e0e0;
+            flex-shrink: 0;
+        }
+        
+        .question-header b {
+            font-size: 1.2rem;
+            color: #1f5f8b;
+        }
+        
+        .review-checkbox {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .review-checkbox input[type="checkbox"] {
+            width: 18px;
+            height: 18px;
+            cursor: pointer;
+        }
+        
+        .question-text {
+            font-size: 1rem;
+            line-height: 1.6;
+            color: #333;
+            margin-bottom: 15px;
+            font-weight: 500;
+            flex-shrink: 0;
+        }
+        
+        .option {
+            background: #f1f1f1;
+            padding: 12px 15px;
+            border-radius: 8px;
+            margin-bottom: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+            display: flex;
+            align-items: center;
+            flex-shrink: 0;
+        }
+        
+        .option:hover {
+            background: #e8e8e8;
+            border-color: #1f5f8b;
+            transform: translateX(5px);
+        }
+        
+        .option input[type="radio"] {
+            margin-right: 12px;
+            width: 20px;
+            height: 20px;
+            cursor: pointer;
+        }
+        
+        .option.selected {
+            background: #d4edda;
+            border-color: #28a745;
+        }
+        
+        .option label {
+            cursor: pointer;
+            margin: 0;
+            flex: 1;
+            font-size: 1rem;
+        }
+        
+        .nav-panel {
+            background: white;
+            padding: 6px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 70px;
+            height: calc(100vh - 100px);
+            max-height: 580px;
+            min-height: calc(100vh - 100px);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .nav-panel h6 {
+            text-align: center;
+            margin-bottom: 5px;
+            color: #1f5f8b;
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+        
+        .unanswered-summary {
+            text-align: center;
+            margin-bottom: 6px;
+            padding: 6px;
+            background: #ffe6e6;
+            border-radius: 8px;
+            border: 2px solid #e74c3c;
+        }
+        
+        .unanswered-summary .count {
+            font-size: 1.1rem;
+            font-weight: bold;
+            color: #e74c3c;
+        }
+        
+        .unanswered-summary .label {
+            font-size: 0.75rem;
+            color: #c0392b;
+            margin-top: 2px;
+        }
+        
+        .q-btn {
+            width: 28px;
+            height: 28px;
+            margin: 2px;
+            border-radius: 50%;
+            border: 2px solid #ddd;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 0.7rem;
+        }
+        
+        .q-btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+        }
+        
+        .q-btn.current {
+            border: 3px solid #1f5f8b;
+            box-shadow: 0 0 0 3px rgba(31, 95, 139, 0.3);
+        }
+        
+        .answered {
+            background: #2ecc71;
+            color: white;
+            border-color: #27ae60;
+        }
+        
+        .not-answered {
+            background: #e74c3c !important;
+            color: white !important;
+            border-color: #c0392b !important;
+            font-weight: bold;
+            box-shadow: 0 0 8px rgba(231, 76, 60, 0.5);
+        }
+        
+        .not-answered:hover {
+            background: #c0392b !important;
+            box-shadow: 0 0 12px rgba(231, 76, 60, 0.7);
+        }
+        
+        .not-visited {
+            background: #bdc3c7;
+            color: #333;
+            border-color: #95a5a6;
+        }
+        
+        .q-btn.review {
+            background: #f1c40f !important;
+            color: #333 !important;
+            border-color: #f39c12 !important;
+            font-weight: bold !important;
+            box-shadow: 0 0 8px rgba(241, 196, 15, 0.6) !important;
+        }
+        
+        .q-btn.review:hover {
+            background: #f39c12 !important;
+            box-shadow: 0 0 12px rgba(241, 196, 15, 0.8) !important;
+        }
+        
+        .q-btn.review.current {
+            background: #f1c40f !important;
+            border: 3px solid #1f5f8b !important;
+            box-shadow: 0 0 0 3px rgba(31, 95, 139, 0.3), 0 0 8px rgba(241, 196, 15, 0.6) !important;
+        }
+        
+        .legend {
+            margin-top: 5px;
+            padding-top: 5px;
+            border-top: 1px solid #e0e0e0;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2px 6px;
+            margin-bottom: 0;
+            flex-shrink: 0;
+        }
+        
+        .submit-area {
+            margin-top: 5px;
+            padding-top: 0;
+            border-top: 1px solid #e0e0e0;
+            flex-shrink: 0;
+        }
+        
+        .submit-area button {
+            width: 100%;
+            padding: 10px;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+        
+        .legend-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 2px;
+            font-size: 0.7rem;
+        }
+        
+        .legend-item .q-btn {
+            width: 20px;
+            height: 20px;
+            margin-left: 6px;
+            margin-right: 10px;
+            margin-left: 0;
+        }
+        
+        .action-buttons {
+            display: flex;
+            gap: 10px;
+            margin-top: 6px;
+        }
+        .action-buttons button{
+            padding: 4px 10px;
+            font-size: 0.8rem;
+        }
+        
+        .btn-action {
+            flex: 1;
+            padding: 12px;
+            font-weight: 600;
+            border-radius: 8px;
+        }
+        
+        .btn-submit {
+            position: absolute;
+            bottom: 10px;
+            left: 10px;
+            right: 10px;
+            
+            background: #27ae60;
+            color: white;
+            border: none;
+            padding: 12px;
+            border-radius: 8px;
+            font-weight: 600;
+            width: 100%;
+            margin-top: 15px;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-submit:hover {
+            background: #229954;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+        }
+        
+        .questions-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 2px;
+            max-height: 180px;
+            overflow: hidden;
+            flex-shrink: 0;
+            margin-bottom: 5px;
+        }
+        
+        @media (max-width: 768px) {
+            .exam-header {
+                flex-direction: column;
+                gap: 10px;
+                text-align: center;
+            }
+            
+            .exam-header-left {
+                flex-direction: column;
+                gap: 10px;
+                width: 100%;
+            }
+            
+            .exam-header h5 {
+                font-size: 1rem;
+            }
+            
+            .btn-back {
+                align-self: flex-start;
+            }
+            
+            .timer-container {
+                flex-direction: column;
+                gap: 5px;
+                width: 100%;
+            }
+            
+            .timer-label {
+                font-size: 0.85rem;
+            }
+            
+            .unanswered-counter {
+                width: 100%;
+                justify-content: center;
+                font-size: 0.95rem;
+                padding: 6px 12px;
+            }
+            
+            .question-box {
+                padding: 20px;
+            }
+            
+            .nav-panel {
+                position: relative;
+                top: 0;
+                margin-top: 20px;
+                margin-bottom: 20px;
+                height: calc(100vh - 100px);
+                max-height: 580px;
+                min-height: calc(100vh - 100px);
+                overflow: hidden;
+                display: flex;
+                flex-direction: column;
+            }
+            .question-box h5{
+                font-size: 0.95rem;
+                margin-bottom: 6px;
+            }
+            .form-check{
+                margin-bottom: 4px;
+            }
+            .form-check-label{
+                font-size: 0.85rem;
+            }
+            .submit-area{
+                position: relative;
+                margin-top: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- DEBUG INFO - REMOVE LATER -->
+<div class="alert alert-info" style="margin: 10px;">
+    <h5>Debug Information:</h5>
+    <p><strong>Exam:</strong> <span th:text="${exam?.examName}">N/A</span></p>
+    <p><strong>Subject:</strong> <span th:text="${exam?.subject}">N/A</span></p>
+    <p><strong>Questions Count:</strong> <span th:text="${#lists.size(questions)}">0</span></p>
+    <p><strong>Error Message:</strong> <span th:text="${errorMessage}">None</span></p>
+    <p><strong>User:</strong> <span th:text="${session.user?.name}">N/A</span></p>
+</div>
+
+<!-- HEADER -->
+<div class="exam-header">
+    <div class="exam-header-left">
+        <a th:href="@{/student/dashboard}" class="btn-back" onclick="return confirmBack()">
+            ← Back
+        </a>
+        <div>
+            <h5 th:text="'Online Test : ' + ${exam.examName}">Online Test : Java Exam</h5>
+            <div th:if="${isRetake}" class="text-warning mt-1">
+                <small><i class="bi bi-arrow-repeat"></i> Retake Attempt #<span th:text="${retakeAttempt}">2</span> - Different Questions</small>
+            </div>
+        </div>
+    </div>
+    <div class="timer-container">
+        <span class="timer-label">Time Remaining:</span>
+        <div class="timer" id="timer">00:30:00</div>
+        <div class="unanswered-counter" id="unansweredCounter">
+            <span>Unanswered:</span>
+            <span class="badge" id="unansweredBadge">0</span>
+        </div>
+    </div>
+</div>
+
+<div class="container-fluid mt-3">
+    <div class="row">
+        
+        <!-- QUESTION AREA -->
+        <div class="col-md-6">
+<form th:action="@{/student/exam/submit}" method="post" id="examForm">
+    <input type="hidden" name="examId" th:value="${exam.id}">
+
+    <div th:each="q, iterStat : ${questions}" 
+         th:attr="data-question-index=${iterStat.index}"
+                     class="question-container question-box"
+                     th:classappend="${iterStat.index == 0 ? 'active' : ''}"
+                     style="display: none;">
+                    
+                    <div class="question-header">
+                        <b>Q <span th:text="${iterStat.count}">1</span>/<span th:text="${questions.size()}">30</span></b>
+                        <div class="review-checkbox">
+                            <input type="checkbox" 
+                                   th:id="${'review' + q.id}"
+                                   th:data-question-id="${q.id}"
+                                   class="review-check">
+                            <label th:for="${'review' + q.id}" style="cursor: pointer; margin: 0;">Mark for Review</label>
+                        </div>
+                    </div>
+                    
+                    <div class="question-text" th:text="${q.question_text}">
+                        What is JVM?
+                    </div>
+                    
+                    <div class="option" 
+                         th:id="${'opt' + iterStat.index + '_A'}"
+                         th:attr="data-q-index=${iterStat.index}, data-option='A'">
+                        <input type="radio" 
+                           th:name="${'answer' + q.id}" 
+                           th:id="${'q' + q.id + '_A'}"
+                               th:value="'A'"
+                               th:attr="data-q-index=${iterStat.index}">
+                        <label th:for="${'q' + q.id + '_A'}" th:text="'A. ' + ${q.option_a}">
+                            A. Java Virtual Machine
+                    </label>
+                </div>
+                
+                    <div class="option" 
+                         th:id="${'opt' + iterStat.index + '_B'}"
+                         th:attr="data-q-index=${iterStat.index}, data-option='B'">
+                        <input type="radio" 
+                           th:name="${'answer' + q.id}" 
+                           th:id="${'q' + q.id + '_B'}"
+                               th:value="'B'"
+                               th:attr="data-q-index=${iterStat.index}">
+                        <label th:for="${'q' + q.id + '_B'}" th:text="'B. ' + ${q.option_b}">
+                            B. Java Very Much
+                    </label>
+                </div>
+                
+                    <div class="option" 
+                         th:id="${'opt' + iterStat.index + '_C'}"
+                         th:attr="data-q-index=${iterStat.index}, data-option='C'">
+                        <input type="radio" 
+                           th:name="${'answer' + q.id}" 
+                           th:id="${'q' + q.id + '_C'}"
+                               th:value="'C'"
+                               th:attr="data-q-index=${iterStat.index}">
+                        <label th:for="${'q' + q.id + '_C'}" th:text="'C. ' + ${q.option_c}">
+                            C. Java Verified Mode
+                        </label>
+                    </div>
+                    
+                    <div class="option" 
+                         th:id="${'opt' + iterStat.index + '_D'}"
+                         th:attr="data-q-index=${iterStat.index}, data-option='D'">
+                        <input type="radio" 
+                               th:name="${'answer' + q.id}" 
+                               th:id="${'q' + q.id + '_D'}"
+                               th:value="'D'"
+                               th:attr="data-q-index=${iterStat.index}">
+                        <label th:for="${'q' + q.id + '_D'}" th:text="'D. ' + ${q.option_d}">
+                            D. None
+                    </label>
+                    </div>
+                    
+                    <div class="action-buttons mt-auto" style="margin-top: auto; padding-top: 15px;">
+                        <button type="button" 
+                                class="btn btn-secondary btn-action prev-btn" 
+                                onclick="showPreviousQuestion()" 
+                                style="display: none;">
+                            ← Previous
+                        </button>
+                        <button type="button" 
+                                class="btn btn-primary btn-action next-btn" 
+                                onclick="showNextQuestion()">
+                            Save & Next →
+                        </button>
+                    </div>
+                </div>
+            </form>
+        </div>
+        
+        <!-- NAVIGATION PANEL -->
+        <div class="col-md-3">
+            <div class="nav-panel">
+                <h6>Questions</h6>
+                
+                <div class="unanswered-summary">
+                    <div class="count" id="unansweredCountNav">0</div>
+                    <div class="label">Unanswered Questions</div>
+                </div>
+                
+                <div class="questions-grid" id="questionsGrid">
+                    <!-- Question buttons will be generated by JavaScript -->
+                </div>
+                
+                <div class="legend">
+                    <div class="legend-item">
+                        <span class="q-btn answered"></span>
+                        <span>Answered</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="q-btn not-answered"></span>
+                        <span>Not Answered</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="q-btn review"></span>
+                        <span>Review</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="q-btn not-visited"></span>
+                        <span>Not Visited</span>
+                    </div>
+                </div>
+                
+                <div class="submit-area">
+                    <button type="button" 
+                        class="btn btn-success btn-sm" 
+                        onclick="submitExam()">
+                    Submit Exam
+                </button>
+            </div>
+        </div>
+        
+    </div>
+    </div>
+
+<script th:inline="javascript">
+    let currentQuestionIndex = 0;
+    const totalQuestions = document.querySelectorAll('.question-container').length;
+    const questionStatus = Array(totalQuestions).fill('not-visited'); // 'answered', 'not-answered', 'review', 'not-visited'
+    const reviewStatus = Array(totalQuestions).fill(false);
+    
+    // Initialize timer
+    let durationMinutes = /*[[${exam.durationMinutes}]]*/ 30;
+    let timeLeft = durationMinutes * 60; // Convert minutes to seconds
+    if (!timeLeft || timeLeft <= 0) {
+        timeLeft = 30 * 60; // Default 30 minutes
+    }
+    
+    // Initialize question buttons
+    function initializeQuestionButtons() {
+        const grid = document.getElementById('questionsGrid');
+        grid.innerHTML = '';
+        for (let i = 0; i < totalQuestions; i++) {
+            const btn = document.createElement('button');
+            btn.className = 'q-btn not-visited';
+            btn.textContent = i + 1;
+            btn.onclick = () => goToQuestion(i);
+            btn.id = `qBtn${i}`;
+            grid.appendChild(btn);
+        }
+        updateQuestionButton(0);
+    }
+    
+    // Update question button status
+    function updateQuestionButton(index) {
+        const btn = document.getElementById(`qBtn${index}`);
+        if (!btn) return;
+        
+        // Remove all status classes
+        btn.classList.remove('answered', 'not-answered', 'review', 'not-visited', 'current');
+        
+        // Add current class
+        if (index === currentQuestionIndex) {
+            btn.classList.add('current');
+        }
+        
+        // Add status class - ensure review status is properly applied
+        const status = questionStatus[index];
+        btn.classList.add(status);
+        
+        // Debug: log if review status
+        if (status === 'review') {
+            console.log('Question ' + (index + 1) + ' marked as review (yellow)');
+        }
+    }
+    
+    // Update unanswered questions counter
+    function updateUnansweredCounter() {
+        const unansweredCount = questionStatus.filter(s => s === 'not-answered').length;
+        const badge = document.getElementById('unansweredBadge');
+        const navCount = document.getElementById('unansweredCountNav');
+        
+        if (badge) {
+            badge.textContent = unansweredCount;
+        }
+        if (navCount) {
+            navCount.textContent = unansweredCount;
+        }
+        
+        // Hide counter if all questions are answered
+        const counter = document.getElementById('unansweredCounter');
+        if (counter) {
+            if (unansweredCount === 0) {
+                counter.style.display = 'none';
+            } else {
+                counter.style.display = 'flex';
+            }
+        }
+    }
+    
+    // Show question
+    function showQuestion(index) {
+        // Hide all questions
+        document.querySelectorAll('.question-container').forEach(q => {
+            q.style.display = 'none';
+        });
+        
+        // Show current question
+        const currentQ = document.querySelectorAll('.question-container')[index];
+        if (currentQ) {
+            currentQ.style.display = 'block';
+        }
+        
+        // Update question buttons
+        for (let i = 0; i < totalQuestions; i++) {
+            updateQuestionButton(i);
+        }
+        
+        // Update navigation buttons (within the current question)
+        const prevBtn = currentQ.querySelector('.prev-btn');
+        const nextBtn = currentQ.querySelector('.next-btn');
+        if (prevBtn) {
+            prevBtn.style.display = index === 0 ? 'none' : 'block';
+        }
+        if (nextBtn) {
+            nextBtn.textContent = index === totalQuestions - 1
+                ? 'Save & Finish'
+                : 'Save & Next →';
+        }
+        
+        // Check if current question has answer or is marked for review
+        const questionContainer = document.querySelectorAll('.question-container')[index];
+        const selectedOption = questionContainer.querySelector('input[type="radio"]:checked');
+        const reviewCheckbox = questionContainer.querySelector('.review-check');
+        const isMarkedForReview = reviewCheckbox && reviewCheckbox.checked;
+        
+        if (selectedOption) {
+            markAnswered(index);
+        } else if (isMarkedForReview && questionStatus[index] !== 'review') {
+            // If marked for review but no answer yet, set to review status
+            questionStatus[index] = 'review';
+            updateQuestionButton(index);
+        }
+    }
+    
+    // Go to specific question
+    function goToQuestion(index) {
+        currentQuestionIndex = index;
+        showQuestion(index);
+    }
+    
+    // Show next question
+    function showNextQuestion() {
+        // Mark current question status before moving
+        const currentQuestionContainer = document.querySelectorAll('.question-container')[currentQuestionIndex];
+        if (currentQuestionContainer) {
+            const hasAnswer = currentQuestionContainer.querySelector('input[type="radio"]:checked') !== null;
+            const reviewCheckbox = currentQuestionContainer.querySelector('.review-check');
+            const isMarkedForReview = reviewCheckbox && reviewCheckbox.checked;
+            
+            if (questionStatus[currentQuestionIndex] === 'not-visited') {
+                if (isMarkedForReview) {
+                    questionStatus[currentQuestionIndex] = 'review';
+                } else if (!hasAnswer) {
+                    questionStatus[currentQuestionIndex] = 'not-answered';
+                } else {
+                    questionStatus[currentQuestionIndex] = 'answered';
+                }
+                updateQuestionButton(currentQuestionIndex);
+                updateUnansweredCounter();
+            } else if (isMarkedForReview && hasAnswer) {
+                // If marked for review and has answer, ensure it's review status
+                questionStatus[currentQuestionIndex] = 'review';
+                updateQuestionButton(currentQuestionIndex);
+            } else if (isMarkedForReview && !hasAnswer) {
+                // If marked for review but no answer, ensure it's review status
+                questionStatus[currentQuestionIndex] = 'review';
+                updateQuestionButton(currentQuestionIndex);
+            }
+        }
+        
+        if (currentQuestionIndex < totalQuestions - 1) {
+            currentQuestionIndex++;
+            showQuestion(currentQuestionIndex);
+        }
+    }
+    
+    // Show previous question
+    function showPreviousQuestion() {
+        // Mark current question status before moving
+        const currentQuestionContainer = document.querySelectorAll('.question-container')[currentQuestionIndex];
+        if (currentQuestionContainer) {
+            const hasAnswer = currentQuestionContainer.querySelector('input[type="radio"]:checked') !== null;
+            const reviewCheckbox = currentQuestionContainer.querySelector('.review-check');
+            const isMarkedForReview = reviewCheckbox && reviewCheckbox.checked;
+            
+            if (questionStatus[currentQuestionIndex] === 'not-visited') {
+                if (isMarkedForReview) {
+                    questionStatus[currentQuestionIndex] = 'review';
+                } else if (!hasAnswer) {
+                    questionStatus[currentQuestionIndex] = 'not-answered';
+                } else {
+                    questionStatus[currentQuestionIndex] = 'answered';
+                }
+                updateQuestionButton(currentQuestionIndex);
+                updateUnansweredCounter();
+            } else if (isMarkedForReview && hasAnswer) {
+                // If marked for review and has answer, ensure it's review status
+                questionStatus[currentQuestionIndex] = 'review';
+                updateQuestionButton(currentQuestionIndex);
+            } else if (isMarkedForReview && !hasAnswer) {
+                // If marked for review but no answer, ensure it's review status
+                questionStatus[currentQuestionIndex] = 'review';
+                updateQuestionButton(currentQuestionIndex);
+            }
+        }
+        
+        if (currentQuestionIndex > 0) {
+            currentQuestionIndex--;
+            showQuestion(currentQuestionIndex);
+        }
+    }
+    
+    // Select option
+    function selectOption(qIndex, option) {
+        const questionContainer = document.querySelectorAll('.question-container')[qIndex];
+        const radio = questionContainer.querySelector(`input[value="${option}"]`);
+        if (radio) {
+            radio.checked = true;
+            markAnswered(qIndex);
+        }
+    }
+    
+    // Mark question as answered
+    function markAnswered(index) {
+        const questionContainer = document.querySelectorAll('.question-container')[index];
+        const selectedOption = questionContainer.querySelector('input[type="radio"]:checked');
+        const reviewCheckbox = questionContainer.querySelector('.review-check');
+        const isMarkedForReview = reviewCheckbox && reviewCheckbox.checked;
+        
+        if (selectedOption) {
+            // If marked for review, set to review status (yellow)
+            questionStatus[index] = isMarkedForReview ? 'review' : 'answered';
+            
+            // Update option styling
+            questionContainer.querySelectorAll('.option').forEach(opt => {
+                opt.classList.remove('selected');
+            });
+            const optionDiv = questionContainer.querySelector(`#opt${index}_${selectedOption.value}`);
+            if (optionDiv) {
+                optionDiv.classList.add('selected');
+            }
+        } else {
+            // If no answer but marked for review, set to review (yellow)
+            questionStatus[index] = isMarkedForReview ? 'review' : 'not-answered';
+        }
+        
+        updateQuestionButton(index);
+        updateUnansweredCounter();
+    }
+    
+    // Event delegation for option clicks
+    document.addEventListener('click', function(e) {
+        const optionDiv = e.target.closest('.option');
+        if (optionDiv && optionDiv.dataset.qIndex !== undefined) {
+            const qIndex = parseInt(optionDiv.dataset.qIndex);
+            const option = optionDiv.dataset.option;
+            const radio = optionDiv.querySelector('input[type="radio"]');
+            if (radio) {
+                radio.checked = true;
+                markAnswered(qIndex);
+            }
+        }
+    });
+    
+    // Event delegation for radio changes
+    document.addEventListener('change', function(e) {
+        if (e.target.type === 'radio' && e.target.dataset.qIndex !== undefined) {
+            const qIndex = parseInt(e.target.dataset.qIndex);
+            markAnswered(qIndex);
+        }
+    });
+    
+    // Handle review checkbox
+    document.addEventListener('change', function(e) {
+        if (e.target.classList.contains('review-check')) {
+            const questionId = e.target.dataset.questionId;
+            const questionContainers = document.querySelectorAll('.question-container');
+            let index = -1;
+            
+            for (let i = 0; i < questionContainers.length; i++) {
+                const check = questionContainers[i].querySelector('.review-check');
+                if (check && check.dataset.questionId === questionId) {
+                    index = i;
+                    break;
+                }
+            }
+            
+            if (index !== -1) {
+                reviewStatus[index] = e.target.checked;
+                const hasAnswer = questionContainers[index]
+                    .querySelector('input[type="radio"]:checked') !== null;
+                
+                // Update status based on review checkbox and answer
+                if (e.target.checked) {
+                    // If checked, always set to review (yellow)
+                    questionStatus[index] = 'review';
+                    console.log('Review checkbox checked for question ' + (index + 1) + ', setting to review (yellow)');
+                } else {
+                    // If unchecked, set based on whether there's an answer
+                    questionStatus[index] = hasAnswer ? 'answered' : 'not-answered';
+                    console.log('Review checkbox unchecked for question ' + (index + 1) + ', setting to ' + questionStatus[index]);
+                }
+                
+                updateQuestionButton(index);
+                updateUnansweredCounter();
+            }
+        }
+    });
+    
+    // Timer
+    function updateTimer() {
+        const minutes = Math.floor(timeLeft / 60);
+        const seconds = timeLeft % 60;
+        const timerEl = document.getElementById('timer');
+        
+        timerEl.textContent = `${String(minutes).padStart(2, '0')}:${String(seconds).padStart(2, '0')}`;
+        
+        // Add warning classes
+        timerEl.classList.remove('warning', 'danger');
+        if (timeLeft <= 300) { // 5 minutes
+            timerEl.classList.add('danger');
+        } else if (timeLeft <= 600) { // 10 minutes
+            timerEl.classList.add('warning');
+        }
+        
+        if (timeLeft <= 0) {
+            clearInterval(timerInterval);
+            alert('Time is up! Submitting exam...');
+            submitExam();
+        }
+        
+        timeLeft--;
+    }
+    
+    const timerInterval = setInterval(updateTimer, 1000);
+    
+    // Confirm before going back
+    function confirmBack() {
+        const answeredCount = questionStatus.filter(s => s === 'answered' || s === 'review').length;
+        if (answeredCount > 0) {
+            return confirm('Are you sure you want to go back? Your progress will be saved, but you will need to restart the exam.');
+        }
+        return confirm('Are you sure you want to go back? You will need to restart the exam.');
+    }
+    
+    // Submit exam
+    function submitExam() {
+        const answeredCount = questionStatus.filter(s => s === 'answered' || s === 'review').length;
+        const notAnsweredCount = totalQuestions - answeredCount;
+        
+        if (notAnsweredCount > 0) {
+            if (!confirm(`You have ${notAnsweredCount} unanswered question(s). Are you sure you want to submit?`)) {
+                return;
+            }
+        } else {
+            if (!confirm('Are you sure you want to submit the exam?')) {
+                return;
+            }
+        }
+        
+        document.getElementById('examForm').submit();
+    }
+    
+    // Initialize on page load
+    window.onload = function() {
+        initializeQuestionButtons();
+        showQuestion(0);
+        updateTimer();
+        updateUnansweredCounter();
+    };
+    
+    // Prevent accidental page refresh
+    window.addEventListener('beforeunload', function(e) {
+        e.preventDefault();
+        e.returnValue = 'Are you sure you want to leave? Your progress may be lost.';
+    });
+</script>
+
+</body>
+</html>

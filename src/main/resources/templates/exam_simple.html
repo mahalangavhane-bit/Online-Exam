@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Examination</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+</head>
+<body>
+    <div class="container mt-4">
+        <div class="row">
+            <div class="col-md-12">
+                <div class="card">
+                    <div class="card-header bg-primary text-white">
+                        <h3>Online Examination System</h3>
+                        <p>Exam: <span th:text="${exam?.examName}">N/A</span></p>
+                        <p>Subject: <span th:text="${exam?.subject}">N/A</span></p>
+                    </div>
+                    <div class="card-body">
+                        <!-- Debug Information -->
+                        <div class="alert alert-info">
+                            <h5>Debug Information:</h5>
+                            <p><strong>Exam:</strong> <span th:text="${exam?.examName}">N/A</span></p>
+                            <p><strong>Subject:</strong> <span th:text="${exam?.subject}">N/A</span></p>
+                            <p><strong>Questions Count:</strong> <span th:text="${#lists.size(questions)}">0</span></p>
+                            <p><strong>Error Message:</strong> <span th:text="${errorMessage}">None</span></p>
+                            <p><strong>User:</strong> <span th:text="${session.user?.name}">N/A</span></p>
+                        </div>
+                        
+                        <!-- Questions Display -->
+                        <div th:if="${questions}">
+                            <div class="alert alert-success">
+                                <h4>Questions Available: <span th:text="${#lists.size(questions)}"></span></h4>
+                            </div>
+                            
+                            <div th:each="q, iterStat : ${questions}" class="card mb-3">
+                                <div class="card-header">
+                                    <h5>Question <span th:text="${iterStat.count}">1</span></h5>
+                                </div>
+                                <div class="card-body">
+                                    <p th:text="${q.question_text}">Question text here</p>
+                                    
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" th:name="${'answer' + q.id}" th:value="'A'" th:id="${'q' + q.id + '_A'}">
+                                        <label class="form-check-label" th:for="${'q' + q.id + '_A'}" th:text="${q.option_a}">Option A</label>
+                                    </div>
+                                    
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" th:name="${'answer' + q.id}" th:value="'B'" th:id="${'q' + q.id + '_B'}">
+                                        <label class="form-check-label" th:for="${'q' + q.id + '_B'}" th:text="${q.option_b}">Option B</label>
+                                    </div>
+                                    
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" th:name="${'answer' + q.id}" th:value="'C'" th:id="${'q' + q.id + '_C'}">
+                                        <label class="form-check-label" th:for="${'q' + q.id + '_C'}" th:text="${q.option_c}">Option C</label>
+                                    </div>
+                                    
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" th:name="${'answer' + q.id}" th:value="'D'" th:id="${'q' + q.id + '_D'}">
+                                        <label class="form-check-label" th:for="${'q' + q.id + '_D'}" th:text="${q.option_d}">Option D</label>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <form th:action="@{/student/exam/submit}" method="post">
+                                <input type="hidden" name="examId" th:value="${exam.id}">
+                                <button type="submit" class="btn btn-success">Submit Exam</button>
+                                <a th:href="@{/student/dashboard}" class="btn btn-secondary">Back to Dashboard</a>
+                            </form>
+                        </div>
+                        
+                        <div th:unless="${questions}" class="alert alert-warning">
+                            <h4>No Questions Available</h4>
+                            <p>Please contact administrator.</p>
+                            <a th:href="@{/student/dashboard}" class="btn btn-primary">Back to Dashboard</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

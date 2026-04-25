@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Examination System</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+            background-attachment: fixed;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* Navbar */
+        .navbar {
+            background: rgba(33, 37, 41, 0.95) !important;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            padding: 1rem 0;
+        }
+
+        .navbar-brand {
+            font-size: 1.5rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            background: linear-gradient(135deg, rgba(102, 126, 234, 0.9), rgba(118, 75, 162, 0.9));
+            padding: 120px 0 80px;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="50" r="2" fill="rgba(255,255,255,0.1)"/></svg>');
+            opacity: 0.3;
+        }
+
+        .hero-section .container {
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-section h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 1.5rem;
+            text-shadow: 2px 4px 8px rgba(0,0,0,0.2);
+            animation: fadeInUp 1s ease;
+        }
+
+        .hero-section p {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+            animation: fadeInUp 1.2s ease;
+        }
+
+        .btn-hero {
+            background: white;
+            color: #667eea;
+            padding: 15px 40px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            border-radius: 50px;
+            border: none;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+            transition: all 0.3s ease;
+            animation: fadeInUp 1.4s ease;
+        }
+
+        .btn-hero:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 35px rgba(0,0,0,0.3);
+            background: #f8f9fa;
+        }
+
+        /* Content Section */
+        .content-section {
+            background: white;
+            margin-top: -50px;
+            border-radius: 30px 30px 0 0;
+            padding: 60px 0;
+            position: relative;
+            z-index: 2;
+            box-shadow: 0 -10px 40px rgba(0,0,0,0.1);
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #333;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+
+        .section-subtitle {
+            font-size: 1.1rem;
+            color: #666;
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        /* Cards */
+        .rules-card, .feature-card {
+            border-radius: 20px;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            border: none;
+            color: white;
+            min-height: 220px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 2rem;
+            position: relative;
+            overflow: hidden;
+            margin-bottom: 2rem;
+        }
+
+        .rules-card::before, .feature-card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+            transition: all 0.5s ease;
+        }
+
+        .rules-card:hover::before, .feature-card:hover::before {
+            top: -30%;
+            right: -30%;
+        }
+
+        .rules-card:hover, .feature-card:hover {
+            transform: translateY(-15px) scale(1.03);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+        }
+
+        .rules-card h5, .feature-card h5 {
+            color: white;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            font-size: 1.4rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .rules-card p, .feature-card p {
+            color: rgba(255, 255, 255, 0.95);
+            margin: 0;
+            font-size: 1rem;
+            line-height: 1.6;
+            position: relative;
+            z-index: 1;
+        }
+
+        .card-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Rules Cards Colors */
+        .rules-card:nth-of-type(1),
+        .row .col-md-4:first-child .rules-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .rules-card:nth-of-type(2),
+        .row .col-md-4:nth-child(2) .rules-card {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+        }
+        .rules-card:nth-of-type(3),
+        .row .col-md-4:last-child .rules-card {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+        }
+
+        /* Feature Cards Colors */
+        .feature-card:nth-of-type(1),
+        .row .col-md-4:first-child .feature-card {
+            background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+        }
+        .feature-card:nth-of-type(2),
+        .row .col-md-4:nth-child(2) .feature-card {
+            background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+        }
+        .feature-card:nth-of-type(3),
+        .row .col-md-4:last-child .feature-card {
+            background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);
+        }
+
+        /* Footer */
+        footer {
+            background: linear-gradient(135deg, #2c3e50, #34495e);
+            color: white;
+            padding: 30px 0;
+            text-align: center;
+            margin-top: 0;
+        }
+
+        footer p {
+            margin: 0;
+            font-size: 1rem;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .rules-card, .feature-card {
+            animation: slideUp 0.6s ease forwards;
+        }
+
+        .rules-card:nth-child(1), .feature-card:nth-child(1) {
+            animation-delay: 0.1s;
+        }
+        .rules-card:nth-child(2), .feature-card:nth-child(2) {
+            animation-delay: 0.2s;
+        }
+        .rules-card:nth-child(3), .feature-card:nth-child(3) {
+            animation-delay: 0.3s;
+        }
+
+        /* Alert */
+        .alert {
+            border-radius: 15px;
+            font-weight: 500;
+            border: none;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero-section h1 {
+                font-size: 2.5rem;
+            }
+            .hero-section p {
+                font-size: 1.1rem;
+            }
+            .section-title {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Global success message -->
+<div th:if="${successMessage}" class="alert alert-success text-center mb-0 position-fixed top-0 start-0 end-0" style="z-index: 9999; border-radius: 0;">
+    <span th:text="${successMessage}">Your exam has been submitted successfully!</span>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">
+            <i class="bi bi-mortarboard-fill me-2"></i>Online Exam System
+        </a>
+        <div class="d-flex gap-2">
+            <a th:href="@{/admin/login}" class="btn btn-outline-light">
+                <i class="bi bi-shield-lock me-1"></i>Admin Login
+            </a>
+            <a th:href="@{/login}" class="btn btn-outline-light">
+                <i class="bi bi-person-circle me-1"></i>Student Login
+            </a>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero-section text-center">
+    <div class="container">
+        <h1 class="fw-bold">Welcome to Online Examination System</h1>
+        <p>Conduct secure, fast and reliable online examinations with instant results</p>
+        <a th:href="@{/register}" class="btn btn-hero">
+            <i class="bi bi-rocket-takeoff me-2"></i>Get Started
+        </a>
+    </div>
+</section>
+
+<!-- CONTENT SECTION -->
+<div class="content-section">
+    <div class="container">
+        <!-- About Section -->
+        <div class="mb-5">
+            <h2 class="section-title">About the Examination</h2>
+            <p class="section-subtitle">
+                MCQ-based exams with automatic evaluation, real-time results and secure login system
+            </p>
+        </div>
+
+        <!-- RULES -->
+        <div class="mb-5">
+            <h3 class="section-title" style="font-size: 2rem;">📘 Examination Rules</h3>
+            <div class="row g-4 mt-3">
+                <div class="col-md-4">
+                    <div class="rules-card shadow-lg">
+                        <div class="card-icon">
+                            <i class="bi bi-clock-history"></i>
+                        </div>
+                        <h5>Time Limited</h5>
+                        <p>Exams automatically submit when time expires. Manage your time wisely!</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="rules-card shadow-lg">
+                        <div class="card-icon">
+                            <i class="bi bi-shield-exclamation"></i>
+                        </div>
+                        <h5>No Switching</h5>
+                        <p>Do not minimize or switch tabs during the exam to maintain integrity.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="rules-card shadow-lg">
+                        <div class="card-icon">
+                            <i class="bi bi-check-circle"></i>
+                        </div>
+                        <h5>Auto Evaluation</h5>
+                        <p>Get instant results and scores immediately after exam submission with accuracy.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- FEATURES -->
+        <div class="mb-5">
+            <h3 class="section-title" style="font-size: 2rem;">✨ System Features</h3>
+            <div class="row g-4 mt-3">
+                <div class="col-md-4">
+                    <div class="feature-card shadow-lg">
+                        <div class="card-icon">
+                            <i class="bi bi-journal-text"></i>
+                        </div>
+                        <h5>Multiple Exams</h5>
+                        <p>Admin can create and manage multiple exams with ease and efficiency.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="feature-card shadow-lg">
+                        <div class="card-icon">
+                            <i class="bi bi-person-badge"></i>
+                        </div>
+                        <h5>Student Dashboard</h5>
+                        <p>Students can attempt exams, view results and track their progress easily.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="feature-card shadow-lg">
+                        <div class="card-icon">
+                            <i class="bi bi-lock-fill"></i>
+                        </div>
+                        <h5>Secure Login</h5>
+                        <p>Role-based authentication system for Admin & Students with secure access.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <div class="container">
+        <p class="mb-0">
+            <i class="bi bi-c-circle me-1"></i>2025 Online Examination System
+        </p>
+    </div>
+</footer>
+
+</body>
+</html>

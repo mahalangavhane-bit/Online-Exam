@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>Add Exam</title>
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.1.3/dist/css/bootstrap.min.css" integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous">
+</head>
+<body class="bg-light">
+	<div class="container mt-5">
+		<div class="d-flex justify-content-between align-items-center mb-4">
+                    <h2 class="mb-0">Add New Exam</h2>
+                    <a href="/admin/dashboard" class="btn btn-secondary btn-sm">
+                        ← Back to Dashboard
+                    </a>
+                </div>
+		<form action="/admin/exam/save" method="post" class="card p-4 shadow">
+                    <div class="mb-3">
+                        <label class="form-label">Exam Name</label>
+                        <input type="text" name="examName" class="form-control" required>
+                    </div>
+			<div class="mb-3">
+                            <label>Course</label>
+                            <select id="courseSelect" class="form-control" required>
+                                <option value="" disabled selected>-- Select Course</option>
+                                <option value=".NET TECHNOLOGY (CORE .NET MVC C# SQL SERVER)">.NET TECHNOLOGY (CORE .NET MVC C# SQL SERVER)</option>
+                                <option value="3Ds Max">3Ds Max</option>
+                                <option value="4 MODULE">4 MODULE</option>
+                                <option value="Adobe Premiere">Adobe Premiere</option>
+                                <option value="ADVANCE EXCEL">ADVANCE EXCEL</option>
+                                <option value="ADVANCE TALLY PRIME">ADVANCE TALLY PRIME</option>
+                                <option value="Advanced Diploma Software Engineering">Advanced Diploma Software Engineering</option>
+                                <option value="After Effects">After Effects</option>
+                                <option value="AI">AI</option>
+                                <option value="ANIMATION &amp; VFX Combined Program">ANIMATION &amp; VFX Combined Program</option>
+                                <option value="AUTOCAD &amp; Solidworks">AUTOCAD &amp; Solidworks</option>
+                                <option value="AUTOCAD 2D">AUTOCAD 2D</option>
+                                <option value="AUTOCAD 2D &amp; 3D">AUTOCAD 2D &amp; 3D</option>
+                                <option value="AUTOCAD 2D 3D &amp; 3DS MAX">AUTOCAD 2D 3D &amp; 3DS MAX</option>
+                                <option value="AUTOCAD 3D">AUTOCAD 3D</option>
+                                <option value="BAAF">BAAF</option>
+                                <option value="BackEnd (Full Stack)">BackEnd (Full Stack)</option>
+                                <option value="BAMMC">BAMMC</option>
+                                <option value="BASIC + ADVANCE EXCEL">BASIC + ADVANCE EXCEL</option>
+                                <option value="BASIC MS OFFICE">BASIC MS OFFICE</option>
+                                <option value="Basic Tally Prime">Basic Tally Prime</option>
+                                <option value="BCA">BCA</option>
+                                <option value="Blender">Blender</option>
+                                <option value="BSC CS">BSC CS</option>
+                                <option value="BSC DATA SCIENCE">BSC DATA SCIENCE</option>
+                                <option value="BSC IT">BSC IT</option>
+                                <option value="C &amp; C++">C &amp; C++</option>
+                                <option value="CATS">CATS</option>
+                                <option value="CCC">CCC</option>
+                                <option value="CHATBOT AI">CHATBOT AI</option>
+                                <option value="Cloud Computing">Cloud Computing</option>
+                                <option value="CORELDRAW">CORELDRAW</option>
+                                <option value="Creo">Creo</option>
+                                <option value="Cyber Security">Cyber Security</option>
+                                <option value="Data Anaytics (DA)">Data Anaytics (DA)</option>
+                                <option value="Data Science (DS)">Data Science (DS)</option>
+                                <option value="DIGITAL MARKETING">DIGITAL MARKETING</option>
+                                <option value="DIGITAL MARKETING PRO">DIGITAL MARKETING PRO</option>
+                                <option value="DIPLOMA IN 2D &amp; 3D ANIMATION">DIPLOMA IN 2D &amp; 3D ANIMATION</option>
+                                <option value="DIPLOMA IN ARCHITECTURAL DESIGNING">DIPLOMA IN ARCHITECTURAL DESIGNING</option>
+                                <option value="DIPLOMA IN CIVIL DESIGNING">DIPLOMA IN CIVIL DESIGNING</option>
+                                <option value="DIPLOMA IN COMPUTER APPLICATION">DIPLOMA IN COMPUTER APPLICATION</option>
+                                <option value="DIPLOMA IN CONSTRUCTION &amp; INTERIOR DESIGNING">DIPLOMA IN CONSTRUCTION &amp; INTERIOR DESIGNING</option>
+                                <option value="DIPLOMA IN GRAPHICS &amp; MOTION GRAPHICS">DIPLOMA IN GRAPHICS &amp; MOTION GRAPHICS</option>
+                                <option value="DIPLOMA IN INTERIOR DESIGNING">DIPLOMA IN INTERIOR DESIGNING</option>
+                                <option value="DIPLOMA IN JEWELLERY DESIGNING">DIPLOMA IN JEWELLERY DESIGNING</option>
+                                <option value="DIPLOMA IN MECHANICAL DESIGNING">DIPLOMA IN MECHANICAL DESIGNING</option>
+                                <option value="DIPLOMA IN VFX &amp; COMPOSITING">DIPLOMA IN VFX &amp; COMPOSITING</option>
+                                <option value="DPLOMA IN MECHANICAL DESIGN">DPLOMA IN MECHANICAL DESIGN</option>
+                                <option value="ENGLISH SPEAKING">ENGLISH SPEAKING</option>
+                                <option value="ENGLISH TYPING">ENGLISH TYPING</option>
+                                <option value="Ethical hacking">Ethical hacking</option>
+                                <option value="Frontend (Web Programming)">Frontend (Web Programming)</option>
+                                <option value="Full Stack Web Development">Full Stack Web Development</option>
+                                <option value="GRAPHIC DESIGNING">GRAPHIC DESIGNING</option>
+                                <option value="Hardware A+ and networking  N+">Hardware A+ and networking  N+</option>
+                                <option value="ICAP ANIMATION">ICAP ANIMATION</option>
+                                <option value="ICCA">ICCA</option>
+                                <option value="ICSE">ICSE</option>
+                                <option value="ICTDS">ICTDS</option>
+                                <option value="ILLUSTATOR">ILLUSTATOR</option>
+                                <option value="Indesgin">Indesgin</option>
+                                <option value="JAVA ANDROID">JAVA ANDROID</option>
+                                <option value="JAVA PYTHON">JAVA PYTHON</option>
+                                <option value="JAVA TECH (Core &amp; Advance)">JAVA TECH (Core &amp; Advance)</option>
+                                <option value="MARATHI TYPING">MARATHI TYPING</option>
+                                <option value="MAYA">MAYA</option>
+                                <option value="MEAN(Stack)">MEAN(Stack)</option>
+                                <option value="MERN">MERN</option>
+                                <option value="MERN(Stack)">MERN(Stack)</option>
+                                <option value="MOTION GRAPHICS">MOTION GRAPHICS</option>
+                                <option value="MSC IT">MSC IT</option>
+                                <option value="N+ CCNA MCSE">N+ CCNA MCSE</option>
+                                <option value="NUKE">NUKE</option>
+                                <option value="ORACLE RDBMS(SQL &amp; PL/SQL)">ORACLE RDBMS(SQL &amp; PL/SQL)</option>
+                                <option value="Photoshop">Photoshop</option>
+                                <option value="Power bi">Power bi</option>
+                                <option value="premier pro">premier pro</option>
+                                <option value="Premiere pro">Premiere pro</option>
+                                <option value="PYTHON">PYTHON</option>
+                                <option value="REVIT ARCHITECTURE">REVIT ARCHITECTURE</option>
+                                <option value="SAP">SAP</option>
+                                <option value="SAP + ICCA">SAP + ICCA</option>
+                                <option value="SAP FICO">SAP FICO</option>
+                                <option value="SAP MM">SAP MM</option>
+                                <option value="Solid Works">Solid Works</option>
+                                <option value="SQL">SQL</option>
+                                <option value="UG NX">UG NX</option>
+                                <option value="UI &amp; UX">UI &amp; UX</option>
+                                <option value="UNREAL ENGINE">UNREAL ENGINE</option>
+                                <option value="video editing">video editing</option>
+                                <option value="WEB DESIGNING">WEB DESIGNING</option>
+                                <option value="ZOHO BOOKS ACCOUNTING">ZOHO BOOKS ACCOUNTING</option>
+                            </select>
+                        </div>
+                    <div class="mb-3">
+                <label class="form-label">Subject</label>
+                <select name="subjectId" id="subjectSelect" class="form-control" required>
+                    <option value="" disabled selected>-- Select Subject --</option>
+                    
+                </select>
+            </div>
+			<div class="mb-3">
+				<label class="form-label">Duration(in minutes)</label>
+				<input type="number" name="duration" class="form-control" required>
+			</div>
+			<div class="text-center">
+				<button type="submit" class="btn btn-primary">Save Exam</button>
+			</div>
+		</form>
+                
+            <script>
+                document.getElementById('courseSelect').addEventListener('change',function(){
+                    var course = this.value;
+                    if(!course || course === ''){
+                        var subjectSelect = document.getElementById('subjectSelect');
+                        subjectSelect.innerHTML = '<option value="" disabled selected>-- Select Subject --</option>';
+                        return;
+                    }
+                    fetch('/api/subjects-full?courseName=' + encodeURIComponent(course))
+                        .then(response => response.json())
+                        .then(data =>{
+                            var subjectSelect = document.getElementById('subjectSelect');
+                            subjectSelect.innerHTML = '<option value="" disabled selected>-- Select Subject --</option>';
+                            data.forEach(function(sub){
+                                var opt = document.createElement('option');
+                                opt.value = sub.id;
+                                opt.text = sub.subjectName;
+                                subjectSelect.add(opt);
+                            });
+                        })
+                        .catch(err => console.error('Error loading subjects', err));
+                });
+            </script>
+
+</body>
+</html>

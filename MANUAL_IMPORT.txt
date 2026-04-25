@@ -1,0 +1,41 @@
+MANUAL IMPORT INSTRUCTIONS
+==========================
+
+If batch files are not working, follow these steps manually:
+
+1. Open Command Prompt (cmd)
+2. Navigate to your project folder:
+   cd "C:\Users\91965\OneDrive\Documents\NetBeansProjects\Online-Exam"
+
+3. Connect to MySQL:
+   mysql -u root -p online_exam
+
+4. Once in MySQL, run these commands one by one:
+
+   -- Clear existing data
+   DELETE FROM subject;
+   DELETE FROM exam;
+
+   -- Import from original file (exit MySQL first)
+   exit;
+
+   -- Then run:
+   mysql -u root -p online_exam < coursesubjectmaster.sql
+
+   -- Create exams
+   mysql -u root -p -e "INSERT INTO exam (exam_name, subject, duration, created_at) SELECT DISTINCT CONCAT(coursename, ' - ', subjectname), subjectname, 60, NOW() FROM subject;" online_exam
+
+5. Verify data:
+   mysql -u root -p -e "SELECT COUNT(*) FROM subject;" online_exam
+   mysql -u root -p -e "SELECT DISTINCT coursename FROM subject LIMIT 10;" online_exam
+
+6. Restart application:
+   mvn spring-boot:run
+
+7. Test register form:
+   http://localhost:8083/register
+
+EXPECTED RESULT:
+- Subject count should be 550+
+- Should see courses like BSC CS, BSC IT, BCA, etc.
+- BSC CS should have subjects like HTML, JavaScript, etc.

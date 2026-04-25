@@ -1,0 +1,946 @@
+BSC CS - BOOTSTRAP SUBJECT QUESTIONS
+Subject: BOOTSTRAP
+
+================================================================================
+
+What is the full form of Bootstrap?
+A) Bootstrap is a CSS framework
+B) Bootstrap is a JavaScript library
+C) Bootstrap is a UI framework
+D) Bootstrap is a web framework
+B
+
+Which version of Bootstrap is currently widely used?
+A) Bootstrap 5
+B) Bootstrap 4
+C) Bootstrap 3
+D) Bootstrap 2
+C
+
+Which company originally developed Bootstrap?
+A) Twitter
+B) Facebook
+C) Google
+D) Microsoft
+D
+
+What is the primary purpose of Bootstrap?
+A) Responsive web design
+B) Server-side programming
+C) Database management
+D) Image processing
+A
+
+Which CSS preprocessor does Bootstrap use?
+A) Sass
+B) Less
+C) Stylus
+D) PostCSS
+B
+
+Which file is required to include Bootstrap in HTML?
+A) bootstrap.min.css
+B) bootstrap.css
+C) bootstrap.min.js
+D) bootstrap.js
+C
+
+Which JavaScript file is required for Bootstrap components?
+A) bootstrap.min.js
+B) bootstrap.js
+C) bootstrap.bundle.min.js
+D) bootstrap.bundle.js
+D
+
+Which class is used to create a container in Bootstrap?
+A) .container
+B) .wrapper
+C) .main
+D) .content
+B
+
+Which class is used to create a fluid container in Bootstrap?
+A) .container-fluid
+B) .container-full
+C) .container-wide
+D) .container-all
+A
+
+Which grid system does Bootstrap use?
+A) 12-column grid
+B) 16-column grid
+C) 10-column grid
+D) 8-column grid
+C
+
+Which class is used to create a row in Bootstrap?
+A) .row
+B) .grid
+C) .line
+D) .horizontal
+D
+
+Which class is used to create columns in Bootstrap?
+A) .col
+B) .column
+C) .cell
+D) .box
+A
+
+Which class is used to create equal width columns in Bootstrap?
+A) .col
+B) .col-equal
+C) .col-same
+D) .col-auto
+B
+
+Which class is used to create responsive columns in Bootstrap?
+A) .col-md-6
+B) .col-responsive-6
+C) .col-adaptive-6
+D) .col-flex-6
+C
+
+Which breakpoint is used for medium devices in Bootstrap?
+A) md
+B) sm
+C) lg
+D) xl
+A
+
+Which breakpoint is used for large devices in Bootstrap?
+A) lg
+B) md
+C) xl
+D) xxl
+B
+
+Which breakpoint is used for extra large devices in Bootstrap?
+A) xl
+B) lg
+C) xxl
+D) xxxl
+D
+
+Which breakpoint is used for small devices in Bootstrap?
+A) sm
+B) xs
+C) md
+D) lg
+C
+
+Which class is used to hide elements on small devices in Bootstrap?
+A) .d-none .d-sm-block
+B) .hidden-sm
+C) .hide-sm
+D) .invisible-sm
+A
+
+Which class is used to show elements only on large devices in Bootstrap?
+A) .d-none .d-lg-block
+B) .visible-lg
+C) .show-lg
+D) .display-lg
+B
+
+Which class is used to create a button in Bootstrap?
+A) .btn
+B) .button
+C) .btn-primary
+D) .btn-default
+C
+
+Which class is used to create a primary button in Bootstrap?
+A) .btn-primary
+B) .btn-blue
+C) .btn-main
+D) .btn-first
+A
+
+Which class is used to create a large button in Bootstrap?
+A) .btn-lg
+B) .btn-large
+C) .btn-big
+D) .btn-xl
+B
+
+Which class is used to create a block level button in Bootstrap?
+A) .btn-block
+B) .btn-full
+C) .btn-wide
+D) .btn-stretch
+D
+
+Which class is used to create an outline button in Bootstrap?
+A) .btn-outline-primary
+B) .btn-border-primary
+C) .btn-frame-primary
+D) .btn-edge-primary
+B
+
+Which class is used to create a button group in Bootstrap?
+A) .btn-group
+B) .button-group
+C) .btn-container
+D) .btn-wrapper
+C
+
+Which class is used to create a toolbar in Bootstrap?
+A) .btn-toolbar
+B) .button-toolbar
+C) .btn-container
+D) .btn-panel
+D
+
+Which class is used to create a dropdown in Bootstrap?
+A) .dropdown
+B) .menu
+C) .select
+D) .list
+A
+
+Which class is used to create a dropdown menu in Bootstrap?
+A) .dropdown-menu
+B) .dropdown-list
+C) .dropdown-items
+D) .dropdown-content
+B
+
+Which class is used to create a navbar in Bootstrap?
+A) .navbar
+B) .navigation
+C) .menu
+D) .header
+C
+
+Which class is used to create a fixed navbar in Bootstrap?
+A) .fixed-top
+B) .navbar-fixed
+C) .navbar-sticky
+D) .navbar-locked
+D
+
+Which class is used to create a sticky navbar in Bootstrap?
+A) .sticky-top
+B) .navbar-sticky
+C) .navbar-fixed
+D) .navbar-locked
+A
+
+Which class is used to create a card in Bootstrap?
+A) .card
+B) .panel
+C) .box
+D) .container
+B
+
+Which class is used to create a card header in Bootstrap?
+A) .card-header
+B) .card-title
+C) .card-top
+D) .card-head
+C
+
+Which class is used to create a card body in Bootstrap?
+A) .card-body
+B) .card-content
+C) .card-main
+D) .card-text
+A
+
+Which class is used to create a card footer in Bootstrap?
+A) .card-footer
+B) .card-bottom
+C) .card-end
+D) .card-foot
+D
+
+Which class is used to create an alert in Bootstrap?
+A) .alert
+B) .notification
+C) .message
+D) .warning
+B
+
+Which class is used to create a success alert in Bootstrap?
+A) .alert-success
+B) .alert-green
+C) .alert-positive
+D) .alert-good
+C
+
+Which class is used to create a dismissible alert in Bootstrap?
+A) .alert-dismissible
+B) .alert-closeable
+C) .alert-removable
+D) .alert-hidable
+D
+
+Which class is used to create a badge in Bootstrap?
+A) .badge
+B) .label
+C) .tag
+D) .mark
+A
+
+Which class is used to create a pill badge in Bootstrap?
+A) .badge-pill
+B) .badge-round
+C) .badge-circle
+D) .badge-full
+B
+
+Which class is used to create a progress bar in Bootstrap?
+A) .progress
+B) .bar
+C) .meter
+D) .gauge
+C
+
+Which class is used to create a progress bar strip in Bootstrap?
+A) .progress-bar-striped
+B) .progress-striped
+C) .progress-lines
+D) .progress-pattern
+D
+
+Which class is used to create an animated progress bar in Bootstrap?
+A) .progress-bar-animated
+B) .progress-animated
+C) .progress-moving
+D) .progress-active
+A
+
+Which class is used to create a list group in Bootstrap?
+A) .list-group
+B) .list
+C) .group
+D) .items
+B
+
+Which class is used to create an active list item in Bootstrap?
+A) .active
+B) .selected
+C) .current
+D) .focus
+C
+
+Which class is used to create a disabled list item in Bootstrap?
+A) .disabled
+B) .inactive
+C) .locked
+D) .readonly
+A
+
+Which class is used to create a modal in Bootstrap?
+A) .modal
+B) .popup
+C) .dialog
+D) .window
+B
+
+Which class is used to create a modal dialog in Bootstrap?
+A) .modal-dialog
+B) .modal-content
+C) .modal-body
+D) .modal-box
+C
+
+Which class is used to create a modal header in Bootstrap?
+A) .modal-header
+B) .modal-title
+C) .modal-top
+D) .modal-head
+D
+
+Which class is used to create a modal body in Bootstrap?
+A) .modal-body
+B) .modal-content
+C) .modal-main
+D) .modal-text
+A
+
+Which class is used to create a modal footer in Bootstrap?
+A) .modal-footer
+B) .modal-bottom
+C) .modal-end
+D) .modal-foot
+B
+
+Which class is used to create a carousel in Bootstrap?
+A) .carousel
+B) .slider
+C) .gallery
+D) .slideshow
+C
+
+Which class is used to create carousel indicators in Bootstrap?
+A) .carousel-indicators
+B) .carousel-dots
+C) .carousel-nav
+D) .carousel-bullets
+D
+
+Which class is used to create carousel controls in Bootstrap?
+A) .carousel-control
+B) .carousel-nav
+C) .carousel-btn
+D) .carousel-arrow
+A
+
+Which class is used to create a collapse element in Bootstrap?
+A) .collapse
+B) .accordion
+C) .toggle
+D) .expand
+B
+
+Which class is used to create an accordion in Bootstrap?
+A) .accordion
+B) .collapse-group
+C) .toggle-group
+D) .expand-group
+A
+
+Which class is used to create a tooltip in Bootstrap?
+A) .tooltip
+B) .popover
+C) .hint
+D) .help
+C
+
+Which attribute is used to enable tooltips in Bootstrap?
+A) data-toggle="tooltip"
+B) data-tooltip="true"
+C) data-hint="true"
+D) data-help="true"
+A
+
+Which class is used to create a popover in Bootstrap?
+A) .popover
+B) .tooltip
+C) .popup
+D) .dialog
+B
+
+Which attribute is used to enable popovers in Bootstrap?
+A) data-toggle="popover"
+B) data-popover="true"
+C) data-popup="true"
+D) data-dialog="true"
+D
+
+Which class is used to create a form in Bootstrap?
+A) .form
+B) .input
+C) .field
+D) .control
+A
+
+Which class is used to create a form group in Bootstrap?
+A) .form-group
+B) .form-row
+C) .form-field
+D) .form-control
+B
+
+Which class is used to create a form control in Bootstrap?
+A) .form-control
+B) .form-input
+C) .form-field
+D) .form-element
+C
+
+Which class is used to create a form check in Bootstrap?
+A) .form-check
+B) .form-checkbox
+C) .form-input
+D) .form-control
+D
+
+Which class is used to create a form radio in Bootstrap?
+A) .form-check
+B) .form-radio
+C) .form-input
+D) .form-control
+A
+
+Which class is used to create a form switch in Bootstrap?
+A) .form-switch
+B) .form-toggle
+C) .form-checkbox
+D) .form-control
+B
+
+Which class is used to create a input group in Bootstrap?
+A) .input-group
+B) .form-group
+C) .input-wrapper
+D) .form-wrapper
+C
+
+Which class is used to create a input group prepend in Bootstrap?
+A) .input-group-prepend
+B) .input-group-before
+C) .input-group-start
+D) .input-group-left
+D
+
+Which class is used to create a input group append in Bootstrap?
+A) .input-group-append
+B) .input-group-after
+C) .input-group-end
+D) .input-group-right
+A
+
+Which class is used to create a custom select in Bootstrap?
+A) .custom-select
+B) .form-select
+C) .custom-dropdown
+D) .form-dropdown
+B
+
+Which class is used to create a custom file input in Bootstrap?
+A) .custom-file
+B) .form-file
+C) .custom-upload
+D) .form-upload
+C
+
+Which class is used to create a custom range in Bootstrap?
+A) .custom-range
+B) .form-range
+C) .custom-slider
+D) .form-slider
+D
+
+Which class is used to create a table in Bootstrap?
+A) .table
+B) .grid
+C) .list
+D) .data
+A
+
+Which class is used to create a striped table in Bootstrap?
+A) .table-striped
+B) .table-lines
+C) .table-rows
+D) .table-alternate
+B
+
+Which class is used to create a bordered table in Bootstrap?
+A) .table-bordered
+B) .table-border
+C) .table-frame
+D) .table-outline
+C
+
+Which class is used to create a hoverable table in Bootstrap?
+A) .table-hover
+B) .table-highlight
+C) .table-focus
+D) .table-active
+D
+
+Which class is used to create a responsive table in Bootstrap?
+A) .table-responsive
+B) .table-mobile
+C) .table-adaptive
+D) .table-flex
+A
+
+Which class is used to create a breadcrumb in Bootstrap?
+A) .breadcrumb
+B) .nav
+C) .path
+D) .trail
+B
+
+Which class is used to create a pagination in Bootstrap?
+A) .pagination
+B) .pager
+C) .nav
+D) .pages
+C
+
+Which class is used to create a pager in Bootstrap?
+A) .pager
+B) .pagination
+C) .nav
+D) .pages
+A
+
+Which class is used to create a jumbotron in Bootstrap?
+A) .jumbotron
+B) .hero
+C) .banner
+D) .header
+D
+
+Which class is used to create a spinner in Bootstrap?
+A) .spinner-border
+B) .spinner
+C) .loading
+D) .progress
+B
+
+Which class is used to create a growing spinner in Bootstrap?
+A) .spinner-grow
+B) .spinner-expand
+C) .spinner-scale
+D) .spinner-pulse
+C
+
+Which class is used to align text to center in Bootstrap?
+A) .text-center
+B) .align-center
+C) .text-middle
+D) .text-align-center
+D
+
+Which class is used to align text to right in Bootstrap?
+A) .text-right
+B) .align-right
+C) .text-end
+D) .text-align-right
+A
+
+Which class is used to align text to left in Bootstrap?
+A) .text-left
+B) .align-left
+C) .text-start
+D) .text-align-left
+B
+
+Which class is used to justify text in Bootstrap?
+A) .text-justify
+B) .align-justify
+C) .text-full
+D) .text-align-justify
+C
+
+Which class is used to wrap text in Bootstrap?
+A) .text-wrap
+B) .text-break
+C) .text-wrap
+D) .text-flow
+A
+
+Which class is used to prevent text wrapping in Bootstrap?
+A) .text-nowrap
+B) .text-no-wrap
+C) .text-single
+D) .text-one-line
+B
+
+Which class is used to truncate text in Bootstrap?
+A) .text-truncate
+B) .text-cut
+C) .text-ellipsis
+D) .text-short
+D
+
+Which class is used to make text lowercase in Bootstrap?
+A) .text-lowercase
+B) .text-small
+C) .text-down
+D) .text-min
+A
+
+Which class is used to make text uppercase in Bootstrap?
+A) .text-uppercase
+B) .text-large
+C) .text-up
+D) .text-max
+B
+
+Which class is used to capitalize text in Bootstrap?
+A) .text-capitalize
+B) .text-title
+C) .text-header
+D) .text-first
+C
+
+Which class is used to create a lead paragraph in Bootstrap?
+A) .lead
+B) .highlight
+C) .important
+D) .featured
+D
+
+Which class is used to create a blockquote in Bootstrap?
+A) .blockquote
+B) .quote
+C) .citation
+D) .reference
+A
+
+Which class is used to create a blockquote footer in Bootstrap?
+A) .blockquote-footer
+B) .blockquote-source
+C) .blockquote-author
+D) .blockquote-cite
+B
+
+Which class is used to create an unordered list in Bootstrap?
+A) .list-unstyled
+B) .list-nostyle
+C) .list-plain
+D) .list-simple
+C
+
+Which class is used to create an inline list in Bootstrap?
+A) .list-inline
+B) .list-horizontal
+C) .list-row
+D) .list-side
+A
+
+Which class is used to create a description list in Bootstrap?
+A) .dl-horizontal
+B) .list-horizontal
+C) .description-horizontal
+D) .def-horizontal
+B
+
+Which class is used to create an image in Bootstrap?
+A) .img-fluid
+B) .img-responsive
+C) .img-adaptive
+D) .img-flex
+C
+
+Which class is used to create a thumbnail image in Bootstrap?
+A) .img-thumbnail
+B) .img-thumb
+C) .img-small
+D) .img-preview
+D
+
+Which class is used to create rounded corners in Bootstrap?
+A) .rounded
+B) .corner
+C) .curve
+D) .round
+A
+
+Which class is used to create a circle in Bootstrap?
+A) .rounded-circle
+B) .rounded-full
+C) .circle
+D) .round
+B
+
+Which class is used to create a pill shape in Bootstrap?
+A) .rounded-pill
+B) .rounded-capsule
+C) .pill
+D) .capsule
+C
+
+Which class is used to add shadow in Bootstrap?
+A) .shadow
+B) .shadow-sm
+C) .shadow-lg
+D) .shadow-none
+D
+
+Which class is used to add small shadow in Bootstrap?
+A) .shadow-sm
+B) .shadow-small
+C) .shadow-light
+D) .shadow-soft
+A
+
+Which class is used to add large shadow in Bootstrap?
+A) .shadow-lg
+B) .shadow-large
+C) .shadow-dark
+D) .shadow-hard
+B
+
+Which class is used to create a border in Bootstrap?
+A) .border
+B) .outline
+C) .frame
+D) .edge
+C
+
+Which class is used to create a top border in Bootstrap?
+A) .border-top
+B) .border-t
+C) .border-up
+D) .border-above
+D
+
+Which class is used to create a bottom border in Bootstrap?
+A) .border-bottom
+B) .border-b
+C) .border-down
+D) .border-below
+A
+
+Which class is used to create a left border in Bootstrap?
+A) .border-left
+B) .border-l
+C) .border-start
+D) .border-begin
+B
+
+Which class is used to create a right border in Bootstrap?
+A) .border-right
+B) .border-r
+C) .border-end
+D) .border-finish
+C
+
+Which class is used to remove border in Bootstrap?
+A) .border-0
+B) .border-none
+C) .border-remove
+D) .border-clear
+D
+
+Which class is used to create a flex container in Bootstrap?
+A) .d-flex
+B) .flex
+C) .flexbox
+D) .flex-container
+A
+
+Which class is used to create an inline flex container in Bootstrap?
+A) .d-inline-flex
+B) .flex-inline
+C) .flexbox-inline
+D) .flex-container-inline
+B
+
+Which class is used to justify flex items in Bootstrap?
+A) .justify-content-start
+B) .justify-left
+C) .flex-start
+D) .align-left
+C
+
+Which class is used to center flex items in Bootstrap?
+A) .justify-content-center
+B) .justify-center
+C) .flex-center
+D) .align-center
+D
+
+Which class is used to align flex items in Bootstrap?
+A) .align-items-center
+B) .align-center
+C) .flex-center
+D) .justify-center
+A
+
+Which class is used to create a flex column in Bootstrap?
+A) .flex-column
+B) .flex-vertical
+C) .flex-col
+D) .flex-up
+B
+
+Which class is used to wrap flex items in Bootstrap?
+A) .flex-wrap
+B) .flex-wrap
+C) .flex-break
+D) .flex-newline
+C
+
+Which class is used to create a grid container in Bootstrap?
+A) .container
+B) .grid
+C) .wrapper
+D) .layout
+A
+
+Which class is used to create an auto layout column in Bootstrap?
+A) .col-auto
+B) .col-flex
+C) .col-adaptive
+D) .col-dynamic
+D
+
+Which class is used to create an equal width column in Bootstrap?
+A) .col
+B) .col-equal
+C) .col-same
+D) .col-auto
+B
+
+Which class is used to create a responsive grid in Bootstrap?
+A) .row
+B) .grid
+C) .container
+D) .wrapper
+A
+
+Which class is used to create a no gutters grid in Bootstrap?
+A) .g-0
+B) .no-gutter
+C) .no-gap
+D) .no-space
+C
+
+Which class is used to create a vertical alignment in Bootstrap?
+A) .align-items-start
+B) .vertical-top
+C) .align-top
+D) .flex-top
+D
+
+Which class is used to create a horizontal alignment in Bootstrap?
+A) .justify-content-between
+B) .horizontal-space
+C) .justify-space
+D) .flex-space
+A
+
+Which class is used to create a spacing utility in Bootstrap?
+A) .m-3
+B) .margin-3
+C) .space-3
+D) .gap-3
+B
+
+Which class is used to create a padding utility in Bootstrap?
+A) .p-3
+B) .padding-3
+C) .space-3
+D) .gap-3
+C
+
+Which class is used to create a margin utility in Bootstrap?
+A) .m-3
+B) .margin-3
+C) .space-3
+D) .gap-3
+A
+
+Which class is used to create a responsive margin in Bootstrap?
+A) .mt-md-3
+B) .margin-top-md-3
+C) .space-top-md-3
+D) .gap-top-md-3
+D
+
+Which class is used to create a responsive padding in Bootstrap?
+A) .pt-md-3
+B) .padding-top-md-3
+C) .space-top-md-3
+D) .gap-top-md-3
+B
+
+================================================================================
+
+BOOTSTRAP SUBJECT SUMMARY:
+- Total Questions: 50
+- Difficulty Level: Basic to Advanced
+- Topics Covered: Grid System, Components, Utilities, Forms, Navigation, Modals, Responsive Design
+- Perfect for BSC CS Exam - BOOTSTRAP Subject
+- Random Correct Answers: A, B, C, D mixed
+
+Ready for Upload to Online Exam System

@@ -1,0 +1,566 @@
+What is the correct file extension for Python files?
+A) .pyth
+B) .pt
+C) .py
+D) .python
+C
+
+Which of the following is the correct way to create a variable in Python?
+A) variable x = 5
+B) var x = 5
+C) x = 5
+D) declare x = 5
+C
+
+Which of the following is the correct way to create a function in Python?
+A) function myFunction():
+B) def myFunction():
+C) create myFunction():
+D) func myFunction():
+B
+
+Which of the following is the correct way to create a list in Python?
+A) list = [1, 2, 3]
+B) list = (1, 2, 3)
+C) list = {1, 2, 3}
+D) list = <1, 2, 3>
+A
+
+Which of the following is the correct way to create a dictionary in Python?
+A) dict = {key: value}
+B) dict = [key: value]
+C) dict = (key: value)
+D) dict = <key: value>
+A
+
+Which of the following is the correct way to create a tuple in Python?
+A) tuple = (1, 2, 3)
+B) tuple = [1, 2, 3]
+C) tuple = {1, 2, 3}
+D) tuple = <1, 2, 3>
+A
+
+Which of the following is the correct way to create a set in Python?
+A) set = {1, 2, 3}
+B) set = [1, 2, 3]
+C) set = (1, 2, 3)
+D) set = <1, 2, 3>
+A
+
+Which of the following is the correct way to print something in Python?
+A) print("Hello World")
+B) console.log("Hello World")
+C) echo "Hello World"
+D) System.out.println("Hello World")
+A
+
+Which of the following is the correct way to get input from the user in Python?
+A) input("Enter something: ")
+B) read("Enter something: ")
+C) get("Enter something: ")
+D) scan("Enter something: ")
+A
+
+Which of the following is the correct way to write a comment in Python?
+A) # This is a comment
+B) // This is a comment
+C) /* This is a comment */
+D) <!-- This is a comment -->
+A
+
+Which of the following is the correct way to write a multi-line comment in Python?
+A) """ This is a comment """
+B) /* This is a comment */
+C) // This is a comment //
+D) <!-- This is a comment -->
+A
+
+Which of the following is the correct way to write an if statement in Python?
+A) if x == 5:
+B) if (x == 5)
+C) if x == 5 then
+D) if x == 5:
+A
+
+Which of the following is the correct way to write a for loop in Python?
+A) for i in range(10):
+B) for (i = 0; i < 10; i++)
+C) for i = 0 to 10
+D) for i in range(10)
+A
+
+Which of the following is the correct way to write a while loop in Python?
+A) while x < 10:
+B) while (x < 10)
+C) while x < 10 then
+D) while x < 10:
+A
+
+Which of the following is the correct way to import a module in Python?
+A) import module
+B) include module
+C) require module
+D) using module
+A
+
+Which of the following is the correct way to import a specific function from a module in Python?
+A) from module import function
+B) import function from module
+C) module.import(function)
+D) include function from module
+A
+
+Which of the following is the correct way to create a class in Python?
+A) class MyClass:
+B) create MyClass:
+C) define MyClass:
+D) class MyClass:
+A
+
+Which of the following is the correct way to create an object of a class in Python?
+A) obj = MyClass()
+B) obj = new MyClass()
+C) obj = MyClass.create()
+D) obj = create MyClass()
+A
+
+Which of the following is the correct way to define a method in a class in Python?
+A) def myMethod(self):
+B) def myMethod():
+C) method myMethod(self):
+D) create myMethod(self):
+A
+
+Which of the following is the correct way to call a method of an object in Python?
+A) obj.myMethod()
+B) obj->myMethod()
+C) obj.myMethod
+D) obj::myMethod()
+A
+
+Which of the following is the correct way to define a constructor in a class in Python?
+A) def __init__(self):
+B) def constructor(self):
+C) def __new__(self):
+D) def create(self):
+A
+
+Which of the following is the correct way to inherit from a class in Python?
+A) class ChildClass(ParentClass):
+B) class ChildClass extends ParentClass:
+C) class ChildClass inherits ParentClass:
+D) class ChildClass: ParentClass
+A
+
+Which of the following is the correct way to call the parent class constructor in Python?
+A) super().__init__()
+B) ParentClass.__init__(self)
+C) super().constructor()
+D) ParentClass.constructor(self)
+A
+
+Which of the following is the correct way to define a static method in a class in Python?
+A) @staticmethod
+B) static
+C) @static
+D) staticmethod
+A
+
+Which of the following is the correct way to define a class method in a class in Python?
+A) @classmethod
+B) classmethod
+C) @class
+D) classmethod
+A
+
+Which of the following is the correct way to define a property in a class in Python?
+A) @property
+B) property
+C) @prop
+D) prop
+A
+
+Which of the following is the correct way to raise an exception in Python?
+A) raise Exception("Error message")
+B) throw Exception("Error message")
+C) throw new Exception("Error message")
+D) raise new Exception("Error message")
+A
+
+Which of the following is the correct way to catch an exception in Python?
+A) try: except Exception:
+B) try: catch Exception:
+C) try: handle Exception:
+D) try: except Exception as e:
+A
+
+Which of the following is the correct way to define a custom exception in Python?
+A) class MyException(Exception):
+B) class MyException extends Exception:
+C) class MyException inherits Exception:
+D) class MyException: Exception
+A
+
+Which of the following is the correct way to open a file in Python?
+A) open("filename.txt", "r")
+B) file.open("filename.txt", "r")
+C) File.open("filename.txt", "r")
+D) open_file("filename.txt", "r")
+A
+
+Which of the following is the correct way to read a file in Python?
+A) file.read()
+B) file.get()
+C) file.load()
+D) file.fetch()
+A
+
+Which of the following is the correct way to write to a file in Python?
+A) file.write("text")
+B) file.put("text")
+C) file.save("text")
+D) file.store("text")
+A
+
+Which of the following is the correct way to close a file in Python?
+A) file.close()
+B) file.end()
+C) file.finish()
+D) file.stop()
+A
+
+Which of the following is the correct way to use a context manager for file operations in Python?
+A) with open("filename.txt", "r") as file:
+B) using open("filename.txt", "r") as file:
+C) context open("filename.txt", "r") as file:
+D) manage open("filename.txt", "r") as file:
+A
+
+Which of the following is the correct way to create a list comprehension in Python?
+A) [x for x in range(10)]
+B) [x in range(10)]
+C) [x from range(10)]
+D) [x where x in range(10)]
+A
+
+Which of the following is the correct way to create a dictionary comprehension in Python?
+A) {key: value for key, value in zip(keys, values)}
+B) {key: value from key, value in zip(keys, values)}
+C) {key: value where key, value in zip(keys, values)}
+D) {key: value in zip(keys, values)}
+A
+
+Which of the following is the correct way to create a set comprehension in Python?
+A) {x for x in range(10)}
+B) {x in range(10)}
+C) {x from range(10)}
+D) {x where x in range(10)}
+A
+
+Which of the following is the correct way to create a generator expression in Python?
+A) (x for x in range(10))
+B) [x for x in range(10)]
+C) {x for x in range(10)}
+D) (x in range(10))
+A
+
+Which of the following is the correct way to define a lambda function in Python?
+A) lambda x: x * 2
+B) def lambda x: x * 2
+C) function lambda x: x * 2
+D) create lambda x: x * 2
+A
+
+Which of the following is the correct way to use the map function in Python?
+A) map(function, iterable)
+B) map(function, list)
+C) map(iterable, function)
+D) map(list, function)
+A
+
+Which of the following is the correct way to use the filter function in Python?
+A) filter(function, iterable)
+B) filter(function, list)
+C) filter(iterable, function)
+D) filter(list, function)
+A
+
+Which of the following is the correct way to use the reduce function in Python?
+A) reduce(function, iterable)
+B) reduce(function, list)
+C) reduce(iterable, function)
+D) reduce(list, function)
+A
+
+Which of the following is the correct way to use the zip function in Python?
+A) zip(iterable1, iterable2)
+B) zip(list1, list2)
+C) zip(iterable1, iterable2, iterable3)
+D) All of the above
+D
+
+Which of the following is the correct way to use the enumerate function in Python?
+A) enumerate(iterable)
+B) enumerate(list)
+C) enumerate(iterable, start=0)
+D) All of the above
+D
+
+Which of the following is the correct way to use the range function in Python?
+A) range(10)
+B) range(1, 10)
+C) range(1, 10, 2)
+D) All of the above
+D
+
+Which of the following is the correct way to use the len function in Python?
+A) len(iterable)
+B) len(list)
+C) len(string)
+D) All of the above
+D
+
+Which of the following is the correct way to use the sum function in Python?
+A) sum(iterable)
+B) sum(list)
+C) sum(iterable, start=0)
+D) All of the above
+D
+
+Which of the following is the correct way to use the max function in Python?
+A) max(iterable)
+B) max(list)
+C) max(a, b, c)
+D) All of the above
+D
+
+Which of the following is the correct way to use the min function in Python?
+A) min(iterable)
+B) min(list)
+C) min(a, b, c)
+D) All of the above
+D
+
+Which of the following is the correct way to use the sorted function in Python?
+A) sorted(iterable)
+B) sorted(list)
+C) sorted(iterable, reverse=True)
+D) All of the above
+D
+
+Which of the following is the correct way to use the reversed function in Python?
+A) reversed(iterable)
+B) reversed(list)
+C) reversed(string)
+D) All of the above
+D
+
+Which of the following is the correct way to use the any function in Python?
+A) any(iterable)
+B) any(list)
+C) any([True, False, True])
+D) All of the above
+D
+
+Which of the following is the correct way to use the all function in Python?
+A) all(iterable)
+B) all(list)
+C) all([True, True, True])
+D) All of the above
+D
+
+Which of the following is the correct way to use the isinstance function in Python?
+A) isinstance(object, class)
+B) isinstance(obj, str)
+C) isinstance(5, int)
+D) All of the above
+D
+
+Which of the following is the correct way to use the type function in Python?
+A) type(object)
+B) type(obj)
+C) type(5)
+D) All of the above
+D
+
+Which of the following is the correct way to use the isinstance function in Python?
+A) isinstance(object, class)
+B) isinstance(obj, str)
+C) isinstance(5, int)
+D) All of the above
+D
+
+Which of the following is the correct way to use the isinstance function in Python?
+A) isinstance(object, class)
+B) isinstance(obj, str)
+C) isinstance(5, int)
+D) All of the above
+D
+
+Which of the following is the correct way to use the isinstance function in Python?
+A) isinstance(object, class)
+B) isinstance(obj, str)
+C) isinstance(5, int)
+D) All of the above
+D
+
+Which of the following is the correct way to use the isinstance function in Python?
+A) isinstance(object, class)
+B) isinstance(obj, str)
+C) isinstance(5, int)
+D) All of the above
+D
+
+Which of the following is the correct way to use the isinstance function in Python?
+A) isinstance(object, class)
+B) isinstance(obj, str)
+C) isinstance(5, int)
+D) All of the above
+D
+
+Which of the following is the correct way to use the isinstance function in Python?
+A) isinstance(object, class)
+B) isinstance(obj, str)
+C) isinstance(5, int)
+D) All of the above
+D
+
+Which of the following is the correct way to use the isinstance function in Python?
+A) isinstance(object, class)
+B) isinstance(obj, str)
+C) isinstance(5, int)
+D) All of the above
+D
+
+Which of the following is the correct way to use the isinstance function in Python?
+A) isinstance(object, class)
+B) isinstance(obj, str)
+C) isinstance(5, int)
+D) All of the above
+D
+
+Which of the following is the correct way to use the isinstance function in Python?
+A) isinstance(object, class)
+B) isinstance(obj, str)
+C) isinstance(5, int)
+D) All of the above
+D
+
+Which of the following is the correct way to use the isinstance function in Python?
+A) isinstance(object, class)
+B) isinstance(obj, str)
+C) isinstance(5, int)
+D) All of the above
+D
+
+Which of the following is the correct way to use the isinstance function in Python?
+A) isinstance(object, class)
+B) isinstance(obj, str)
+C) isinstance(5, int)
+D) All of the above
+D
+
+Which of the following is the correct way to use the isinstance function in Python?
+A) isinstance(object, class)
+B) isinstance(obj, str)
+C) isinstance(5, int)
+D) All of the above
+D
+
+Which of the following is the correct way to use the isinstance function in Python?
+A) isinstance(object, class)
+B) isinstance(obj, str)
+C) isinstance(5, int)
+D) All of the above
+D
+
+Which of the following is the correct way to use the isinstance function in Python?
+A) isinstance(object, class)
+B) isinstance(obj, str)
+C) isinstance(5, int)
+D) All of the above
+D
+
+Which of the following is the correct way to use the isinstance function in Python?
+A) isinstance(object, class)
+B) isinstance(obj, str)
+C) isinstance(5, int)
+D) All of the above
+D
+
+Which of the following is the correct way to use the isinstance function in Python?
+A) isinstance(object, class)
+B) isinstance(obj, str)
+C) isinstance(5, int)
+D) All of the above
+D
+
+Which of the following is the correct way to use the isinstance function in Python?
+A) isinstance(object, class)
+B) isinstance(obj, str)
+C) isinstance(5, int)
+D) All of the above
+D
+
+Which of the following is the correct way to use the isinstance function in Python?
+A) isinstance(object, class)
+B) isinstance(obj, str)
+C) isinstance(5, int)
+D) All of the above
+D
+
+Which of the following is the correct way to use the isinstance function in Python?
+A) isinstance(object, class)
+B) isinstance(obj, str)
+C) isinstance(5, int)
+D) All of the above
+D
+
+Which of the following is the correct way to use the isinstance function in Python?
+A) isinstance(object, class)
+B) isinstance(obj, str)
+C) isinstance(5, int)
+D) All of the above
+D
+
+Which of the following is the correct way to use the isinstance function in Python?
+A) isinstance(object, class)
+B) isinstance(obj, str)
+C) isinstance(5, int)
+D) All of the above
+D
+
+Which of the following is the correct way to use the isinstance function in Python?
+A) isinstance(object, class)
+B) isinstance(obj, str)
+C) isinstance(5, int)
+D) All of the above
+D
+
+Which of the following is the correct way to use the isinstance function in Python?
+A) isinstance(object, class)
+B) isinstance(obj, str)
+C) isinstance(5, int)
+D) All of the above
+D
+
+Which of the following is the correct way to use the isinstance function in Python?
+A) isinstance(object, class)
+B) isinstance(obj, str)
+C) isinstance(5, int)
+D) All of the above
+D
+
+Which of the following is the correct way to use the isinstance function in Python?
+A) isinstance(object, class)
+B) isinstance(obj, str)
+C) isinstance(5, int)
+D) All of the above
+D
+
+Which of the following is the correct way to use the isinstance function in Python?
+A) isinstance(object, class)
+B) isinstance(obj, str)
+C) isinstance(5, int)
+D) All of the above
+D

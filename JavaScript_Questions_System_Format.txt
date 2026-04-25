@@ -1,0 +1,503 @@
+What is the correct way to declare a variable in JavaScript?
+A) variable x;
+B) var x;
+C) v x;
+D) declare x;
+B
+
+Which method is used to write something on the browser console?
+A) console.write()
+B) console.log()
+C) print.console()
+D) write.console()
+B
+
+What is the correct JavaScript syntax to change the content of the HTML element below?
+<p id="demo">This is a demonstration.</p>
+A) #demo.innerHTML = "Hello World!";
+B) document.getElement("p").innerHTML = "Hello World!";
+C) document.getElementById("demo").innerHTML = "Hello World!";
+D) document.getElementByName("p").innerHTML = "Hello World!";
+C
+
+How do you create a function in JavaScript?
+A) function = myFunction() {}
+B) function myFunction() {}
+C) function:myFunction() {}
+D) create myFunction() {}
+B
+
+How do you call a function named "myFunction"?
+A) call myFunction()
+B) call function myFunction()
+C) myFunction()
+D) execute myFunction()
+C
+
+How to write an IF statement in JavaScript?
+A) if i == 5 then
+B) if i == 5
+C) if i = 5 then
+D) if i = 5
+B
+
+How to write an IF statement for executing some code if "i" is NOT equal to 5?
+A) if (i <> 5)
+B) if (i != 5)
+C) if i =! 5 then
+D) if i not = 5
+B
+
+How does a WHILE loop start?
+A) while (i <= 10; i++)
+B) while (i <= 10)
+C) while i = 1 to 10
+D) while (i <= 10; i++)
+B
+
+How does a FOR loop start?
+A) for (i = 0; i <= 5)
+B) for i = 1 to 5
+C) for (i = 0; i <= 5; i++)
+D) for (i <= 5; i++)
+C
+
+How can you add a comment in JavaScript?
+A) <!--This is a comment-->
+B) //This is a comment
+C) 'This is a comment
+D) /*This is a comment*/
+B
+
+What is the correct way to write a JavaScript array?
+A) var colors = ["red", "green", "blue"]
+B) var colors = "red", "green", "blue"
+C) var colors = (1:"red", 2:"green", 3:"blue")
+D) var colors = 1 = ("red"), 2 = ("green"), 3 = ("blue")
+A
+
+How do you round the number 7.25, to the nearest integer?
+A) Math.round(7.25)
+B) round(7.25)
+C) Math.rnd(7.25)
+D) Math.random(7.25)
+A
+
+How do you find the number with the highest value of x and y?
+A) Math.max(x, y)
+B) Math.ceil(x, y)
+C) Math.highest(x, y)
+D) Math.large(x, y)
+A
+
+What is the correct JavaScript syntax for opening a new window called "w2"?
+A) w2 = window.new("http://www.w3schools.com");
+B) w2 = window.open("http://www.w3schools.com");
+C) w2 = window.open("http://www.w3schools.com", "w2");
+D) w2 = window.new("http://www.w3schools.com", "w2");
+C
+
+JavaScript is the same as Java.
+A) True
+B) False
+B
+
+How can you detect the client's browser name?
+A) navigator.appName
+B) browser.name
+C) client.navName
+D) client.browser
+A
+
+Which event occurs when the user clicks on an HTML element?
+A) onclick
+B) onchange
+C) onmouseclick
+D) onclick
+A
+
+How do you declare a JavaScript constant?
+A) const x = 5;
+B) constant x = 5;
+C) var x = 5;
+D) let x = 5;
+A
+
+What is the correct JavaScript syntax to change the content of the HTML element below?
+<span id="demo">Hello World!</span>
+A) document.getElementByName("demo").innerHTML = "Hello!";
+B) document.getElementById("demo").innerHTML = "Hello!";
+C) #demo.innerHTML = "Hello!";
+D) document.getElement("span").innerHTML = "Hello!";
+B
+
+What is the correct syntax for referring to an external script called "xxx.js"?
+A) <script src="xxx.js">
+B) <script href="xxx.js">
+C) <script name="xxx.js">
+D) <script file="xxx.js">
+A
+
+The external JavaScript file must contain the <script> tag.
+A) True
+B) False
+B
+
+How do you write "Hello World" in an alert box?
+A) alertBox("Hello World");
+B) msgBox("Hello World");
+C) alert("Hello World");
+D) msg("Hello World");
+C
+
+How do you create a function in JavaScript?
+A) function = myFunction() {}
+B) function myFunction() {}
+C) function:myFunction() {}
+D) create myFunction() {}
+B
+
+What is the correct JavaScript syntax to change the content of the HTML element below?
+<p id="demo">This is a demonstration.</p>
+A) document.getElement("p").innerHTML = "Hello World!";
+B) #demo.innerHTML = "Hello World!";
+C) document.getElementById("demo").innerHTML = "Hello World!";
+D) document.getElementByName("p").innerHTML = "Hello World!";
+C
+
+How do you declare a JavaScript array?
+A) var colors = ["red", "green", "blue"]
+B) var colors = ("red", "green", "blue")
+C) var colors = "red", "green", "blue"
+D) var colors = 1 = ("red"), 2 = ("green"), 3 = ("blue")
+A
+
+Which operator is used to assign a value to a variable?
+A) =
+B) -
+C) *
+D) x
+A
+
+What is the correct way to write a JavaScript array?
+A) var colors = ["red", "green", "blue"]
+B) var colors = (1:"red", 2:"green", 3:"blue")
+C) var colors = "red", "green", "blue"
+D) var colors = 1 = ("red"), 2 = ("green"), 3 = ("blue")
+A
+
+How do you find the number with the lowest value of x and y?
+A) Math.min(x, y)
+B) Math.low(x, y)
+C) Math.min(x, y)
+D) Math.small(x, y)
+A
+
+What is the correct JavaScript syntax to change the content of the HTML element below?
+<h1 id="demo">This is a demonstration.</h1>
+A) document.getElement("h1").innerHTML = "Hello World!";
+B) document.getElementById("demo").innerHTML = "Hello World!";
+C) #demo.innerHTML = "Hello World!";
+D) document.getElementByName("h1").innerHTML = "Hello World!";
+B
+
+How do you declare a JavaScript object?
+A) var person = {firstName:"John", lastName:"Doe"};
+B) var person = {firstName = "John", lastName = "Doe"};
+C) var person = (firstName:"John", lastName:"Doe");
+D) var person = [firstName:"John", lastName:"Doe"];
+A
+
+Which method removes the last element from an array?
+A) pop()
+B) push()
+C) shift()
+D) unshift()
+A
+
+Which method adds an element to the end of an array?
+A) push()
+B) pop()
+C) shift()
+D) unshift()
+A
+
+Which method removes the first element from an array?
+A) shift()
+B) pop()
+C) push()
+D) unshift()
+A
+
+Which method adds an element to the beginning of an array?
+A) unshift()
+B) push()
+C) pop()
+D) shift()
+A
+
+What is the correct way to check if a variable is an array in JavaScript?
+A) Array.isArray(x)
+B) x.isArray()
+C) typeof x === "array"
+D) x instanceof Array
+A
+
+What is the correct way to check if a variable is an object in JavaScript?
+A) typeof x === "object"
+B) x.isObject()
+C) x instanceof Object
+D) Object.isObject(x)
+A
+
+What is the correct way to check if a variable is a function in JavaScript?
+A) typeof x === "function"
+B) x.isFunction()
+C) x instanceof Function
+D) Function.isFunction(x)
+A
+
+What is the correct way to check if a variable is a string in JavaScript?
+A) typeof x === "string"
+B) x.isString()
+C) x instanceof String
+D) String.isString(x)
+A
+
+What is the correct way to check if a variable is a number in JavaScript?
+A) typeof x === "number"
+B) x.isNumber()
+C) x instanceof Number
+D) Number.isNumber(x)
+A
+
+What is the correct way to check if a variable is undefined in JavaScript?
+A) typeof x === "undefined"
+B) x.isUndefined()
+C) x === undefined
+D) undefined.isUndefined(x)
+A
+
+What is the correct way to check if a variable is null in JavaScript?
+A) x === null
+B) x.isNull()
+C) typeof x === "null"
+D) null.isNull(x)
+A
+
+What is the correct way to check if a variable is a boolean in JavaScript?
+A) typeof x === "boolean"
+B) x.isBoolean()
+C) x instanceof Boolean
+D) Boolean.isBoolean(x)
+A
+
+What is the correct way to convert a string to a number in JavaScript?
+A) parseInt(x)
+B) x.toNumber()
+C) Number(x)
+D) x.convertToNumber()
+A
+
+What is the correct way to convert a number to a string in JavaScript?
+A) x.toString()
+B) String(x)
+C) x.convertToString()
+D) x.toStr()
+A
+
+What is the correct way to convert a string to lowercase in JavaScript?
+A) x.toLowerCase()
+B) x.toLower()
+C) x.lower()
+D) x.lowercase()
+A
+
+What is the correct way to convert a string to uppercase in JavaScript?
+A) x.toUpperCase()
+B) x.toUpper()
+C) x.upper()
+D) x.uppercase()
+A
+
+What is the correct way to remove whitespace from both ends of a string in JavaScript?
+A) x.trim()
+B) x.strip()
+C) x.removeWhitespace()
+D) x.clean()
+A
+
+What is the correct way to get the length of a string in JavaScript?
+A) x.length
+B) x.size()
+C) x.len()
+D) x.count()
+A
+
+What is the correct way to get the length of an array in JavaScript?
+A) x.length
+B) x.size()
+C) x.len()
+D) x.count()
+A
+
+What is the correct way to get the keys of an object in JavaScript?
+A) Object.keys(x)
+B) x.keys()
+C) x.getKeys()
+D) x.properties()
+A
+
+What is the correct way to get the values of an object in JavaScript?
+A) Object.values(x)
+B) x.values()
+C) x.getValues()
+D) x.data()
+A
+
+What is the correct way to merge two objects in JavaScript?
+A) Object.assign({}, x, y)
+B) x.merge(y)
+C) x.combine(y)
+D) x.join(y)
+A
+
+What is the correct way to create a copy of an object in JavaScript?
+A) Object.assign({}, x)
+B) x.copy()
+C) x.clone()
+D) x.duplicate()
+A
+
+What is the correct way to create a copy of an array in JavaScript?
+A) x.slice()
+B) x.copy()
+C) x.clone()
+D) x.duplicate()
+A
+
+What is the correct way to check if an array contains a specific element in JavaScript?
+A) x.includes(y)
+B) x.contains(y)
+C) x.has(y)
+D) x.exists(y)
+A
+
+What is the correct way to find the index of an element in an array in JavaScript?
+A) x.indexOf(y)
+B) x.findIndex(y)
+C) x.search(y)
+D) x.locate(y)
+A
+
+What is the correct way to join all elements of an array into a string in JavaScript?
+A) x.join()
+B) x.toString()
+C) x.combine()
+D) x.merge()
+A
+
+What is the correct way to sort an array in JavaScript?
+A) x.sort()
+B) x.order()
+C) x.arrange()
+D) x.organize()
+A
+
+What is the correct way to reverse an array in JavaScript?
+A) x.reverse()
+B) x.flip()
+C) x.invert()
+D) x.backwards()
+A
+
+What is the correct way to filter an array in JavaScript?
+A) x.filter(y)
+B) x.select(y)
+C) x.where(y)
+D) x.find(y)
+A
+
+What is the correct way to map over an array in JavaScript?
+A) x.map(y)
+B) x.transform(y)
+C) x.convert(y)
+D) x.change(y)
+A
+
+What is the correct way to reduce an array in JavaScript?
+A) x.reduce(y)
+B) x.accumulate(y)
+C) x.combine(y)
+D) x.sum(y)
+A
+
+What is the correct way to check if a string contains a specific substring in JavaScript?
+A) x.includes(y)
+B) x.contains(y)
+C) x.has(y)
+D) x.exists(y)
+A
+
+What is the correct way to replace a substring in a string in JavaScript?
+A) x.replace(y, z)
+B) x.substitute(y, z)
+C) x.swap(y, z)
+D) x.change(y, z)
+A
+
+What is the correct way to split a string into an array in JavaScript?
+A) x.split(y)
+B) x.divide(y)
+C) x.break(y)
+D) x.separate(y)
+A
+
+What is the correct way to get a substring from a string in JavaScript?
+A) x.substring(y, z)
+B) x.sub(y, z)
+C) x.part(y, z)
+D) x.extract(y, z)
+A
+
+What is the correct way to get a character at a specific position in a string in JavaScript?
+A) x.charAt(y)
+B) x.char(y)
+C) x.character(y)
+D) x.letter(y)
+A
+
+What is the correct way to get the character code at a specific position in a string in JavaScript?
+A) x.charCodeAt(y)
+B) x.charCode(y)
+C) x.code(y)
+D) x.ascii(y)
+A
+
+What is the correct way to find the index of a substring in a string in JavaScript?
+A) x.indexOf(y)
+B) x.findIndex(y)
+C) x.search(y)
+D) x.locate(y)
+A
+
+What is the correct way to check if a string starts with a specific substring in JavaScript?
+A) x.startsWith(y)
+B) x.beginsWith(y)
+C) x.start(y)
+D) x.first(y)
+A
+
+What is the correct way to check if a string ends with a specific substring in JavaScript?
+A) x.endsWith(y)
+B) x.finishWith(y)
+C) x.end(y)
+D) x.last(y)
+A
+
+What is the correct way to repeat a string multiple times in JavaScript?
+A) x.repeat(y)
+B) x.multiply(y)
+C) x.times(y)
+D) x.loop(y)
+A

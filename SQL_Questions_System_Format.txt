@@ -1,0 +1,538 @@
+What does SQL stand for?
+A) Structured Query Language
+B) Simple Query Language
+C) Standard Query Language
+D) System Query Language
+A
+
+Which SQL statement is used to retrieve data from a database?
+A) GET
+B) SELECT
+C) FETCH
+D) EXTRACT
+B
+
+Which SQL statement is used to update data in a database?
+A) UPDATE
+B) MODIFY
+C) CHANGE
+D) ALTER
+A
+
+Which SQL statement is used to delete data from a database?
+A) DELETE
+B) REMOVE
+C) DROP
+D) ERASE
+A
+
+Which SQL statement is used to insert new data in a database?
+A) INSERT
+B) ADD
+C) CREATE
+D) NEW
+A
+
+Which SQL statement is used to create a new table in a database?
+A) CREATE TABLE
+B) NEW TABLE
+C) MAKE TABLE
+D) BUILD TABLE
+A
+
+Which SQL statement is used to delete a table in a database?
+A) DROP TABLE
+B) DELETE TABLE
+C) REMOVE TABLE
+D) ERASE TABLE
+A
+
+Which SQL statement is used to modify an existing table in a database?
+A) ALTER TABLE
+B) MODIFY TABLE
+C) CHANGE TABLE
+D) UPDATE TABLE
+A
+
+Which SQL clause is used to filter records?
+A) WHERE
+B) FILTER
+C) HAVING
+D) SELECT
+A
+
+Which SQL clause is used to sort the result-set?
+A) ORDER BY
+B) SORT BY
+C) GROUP BY
+D) ARRANGE BY
+A
+
+Which SQL clause is used to group rows that have the same values into summary rows?
+A) GROUP BY
+B) GROUP
+C) SUMMARIZE BY
+D) COLLECT BY
+A
+
+Which SQL operator is used to search for a specified pattern in a column?
+A) LIKE
+B) MATCH
+C) PATTERN
+D) SEARCH
+A
+
+Which SQL operator is used to specify multiple values in a WHERE clause?
+A) IN
+B) VALUES
+C) LIST
+D) SET
+A
+
+Which SQL operator is used to specify a range of values in a WHERE clause?
+A) BETWEEN
+B) RANGE
+C) WITHIN
+D) FROM TO
+A
+
+Which SQL operator is used to combine the result-set of two or more SELECT statements?
+A) UNION
+B) COMBINE
+C) MERGE
+D) JOIN
+A
+
+Which SQL operator is used to combine rows from two or more tables?
+A) JOIN
+B) COMBINE
+C) MERGE
+D) CONNECT
+A
+
+Which SQL keyword is used to return only distinct (different) values?
+A) DISTINCT
+B) UNIQUE
+C) DIFFERENT
+D) SEPARATE
+A
+
+Which SQL keyword is used to count the number of rows?
+A) COUNT
+B) TOTAL
+C) NUMBER
+D) SUM
+A
+
+Which SQL keyword is used to calculate the sum of a numeric column?
+A) SUM
+B) TOTAL
+C) ADD
+D) CALCULATE
+A
+
+Which SQL keyword is used to calculate the average value of a numeric column?
+A) AVG
+B) AVERAGE
+C) MEAN
+D) MID
+A
+
+Which SQL keyword is used to find the highest value in a column?
+A) MAX
+B) HIGHEST
+C) TOP
+D) MAXIMUM
+A
+
+Which SQL keyword is used to find the lowest value in a column?
+A) MIN
+B) LOWEST
+C) BOTTOM
+D) MINIMUM
+A
+
+Which SQL keyword is used to return the number of unique values?
+A) COUNT(DISTINCT)
+B) UNIQUE
+C) DIFFERENT
+D) SEPARATE
+A
+
+Which SQL keyword is used to concatenate strings?
+A) CONCAT
+B) COMBINE
+C) JOIN
+D) MERGE
+A
+
+Which SQL keyword is used to extract a substring from a string?
+A) SUBSTRING
+B) SUBSTR
+C) PART
+D) EXTRACT
+A
+
+Which SQL keyword is used to convert a value to a specified data type?
+A) CAST
+B) CONVERT
+C) CHANGE
+D) TRANSFORM
+A
+
+Which SQL keyword is used to replace NULL values with a specified value?
+A) COALESCE
+B) REPLACE
+C) ISNULL
+D) NULLREPLACE
+A
+
+Which SQL keyword is used to return the current date and time?
+A) GETDATE
+B) NOW
+C) CURRENT
+D) TODAY
+A
+
+Which SQL keyword is used to return the current date?
+A) CURRENT_DATE
+B) DATE
+C) TODAY
+D) GETDATE
+A
+
+Which SQL keyword is used to return the current time?
+A) CURRENT_TIME
+B) TIME
+C) NOW
+C) GETTIME
+A
+
+Which SQL keyword is used to add a new column to an existing table?
+A) ADD COLUMN
+B) NEW COLUMN
+C) CREATE COLUMN
+D) INSERT COLUMN
+A
+
+Which SQL keyword is used to delete a column from an existing table?
+A) DROP COLUMN
+B) DELETE COLUMN
+C) REMOVE COLUMN
+D) ERASE COLUMN
+A
+
+Which SQL keyword is used to modify the data type of a column in an existing table?
+A) ALTER COLUMN
+B) MODIFY COLUMN
+C) CHANGE COLUMN
+D) UPDATE COLUMN
+A
+
+Which SQL keyword is used to rename a column in an existing table?
+A) RENAME COLUMN
+B) CHANGE COLUMN
+C) ALTER COLUMN
+D) UPDATE COLUMN
+A
+
+Which SQL keyword is used to rename an existing table?
+A) RENAME TABLE
+B) CHANGE TABLE
+C) ALTER TABLE
+D) UPDATE TABLE
+A
+
+Which SQL keyword is used to create a new database?
+A) CREATE DATABASE
+B) NEW DATABASE
+C) MAKE DATABASE
+D) BUILD DATABASE
+A
+
+Which SQL keyword is used to delete an existing database?
+A) DROP DATABASE
+B) DELETE DATABASE
+C) REMOVE DATABASE
+D) ERASE DATABASE
+A
+
+Which SQL keyword is used to create an index on a table?
+A) CREATE INDEX
+B) NEW INDEX
+C) MAKE INDEX
+D) BUILD INDEX
+A
+
+Which SQL keyword is used to delete an index on a table?
+A) DROP INDEX
+B) DELETE INDEX
+C) REMOVE INDEX
+D) ERASE INDEX
+A
+
+Which SQL keyword is used to create a view?
+A) CREATE VIEW
+B) NEW VIEW
+C) MAKE VIEW
+D) BUILD VIEW
+A
+
+Which SQL keyword is used to delete a view?
+A) DROP VIEW
+B) DELETE VIEW
+C) REMOVE VIEW
+D) ERASE VIEW
+A
+
+Which SQL keyword is used to create a stored procedure?
+A) CREATE PROCEDURE
+B) NEW PROCEDURE
+C) MAKE PROCEDURE
+D) BUILD PROCEDURE
+A
+
+Which SQL keyword is used to delete a stored procedure?
+A) DROP PROCEDURE
+B) DELETE PROCEDURE
+C) REMOVE PROCEDURE
+D) ERASE PROCEDURE
+A
+
+Which SQL keyword is used to create a trigger?
+A) CREATE TRIGGER
+B) NEW TRIGGER
+C) MAKE TRIGGER
+D) BUILD TRIGGER
+A
+
+Which SQL keyword is used to delete a trigger?
+A) DROP TRIGGER
+B) DELETE TRIGGER
+C) REMOVE TRIGGER
+D) ERASE TRIGGER
+A
+
+Which SQL keyword is used to grant permissions to a user?
+A) GRANT
+B) PERMISSION
+C) ALLOW
+D) AUTHORIZE
+A
+
+Which SQL keyword is used to revoke permissions from a user?
+A) REVOKE
+B) DENY
+C) REMOVE
+D) UNAUTHORIZE
+A
+
+Which SQL keyword is used to commit a transaction?
+A) COMMIT
+B) SAVE
+C) COMPLETE
+D) FINISH
+A
+
+Which SQL keyword is used to rollback a transaction?
+A) ROLLBACK
+B) UNDO
+C) CANCEL
+D) REVERT
+A
+
+Which SQL keyword is used to start a transaction?
+A) BEGIN TRANSACTION
+B) START TRANSACTION
+C) OPEN TRANSACTION
+D) INITIATE TRANSACTION
+A
+
+Which SQL keyword is used to set a savepoint in a transaction?
+A) SAVEPOINT
+B) CHECKPOINT
+C) MARK
+D) POINT
+A
+
+Which SQL keyword is used to rollback to a savepoint?
+A) ROLLBACK TO SAVEPOINT
+B) UNDO TO SAVEPOINT
+C) REVERT TO SAVEPOINT
+D) CANCEL TO SAVEPOINT
+A
+
+Which SQL operator is used to compare NULL values?
+A) IS NULL
+B) = NULL
+C) == NULL
+D) NULL
+A
+
+Which SQL operator is used to compare non-NULL values?
+A) IS NOT NULL
+B) != NULL
+C) <> NULL
+D) NOT NULL
+A
+
+Which SQL operator is used to perform pattern matching with regular expressions?
+A) REGEXP
+B) REGEX
+C) PATTERN
+D) MATCH
+A
+
+Which SQL function is used to convert a string to uppercase?
+A) UPPER
+B) UPPERCASE
+C) UCASE
+D) TOUPPER
+A
+
+Which SQL function is used to convert a string to lowercase?
+A) LOWER
+B) LOWERCASE
+C) LCASE
+D) TOLOWER
+A
+
+Which SQL function is used to remove leading and trailing spaces from a string?
+A) TRIM
+B) STRIP
+C) CLEAN
+D) REMOVE
+A
+
+Which SQL function is used to find the length of a string?
+A) LENGTH
+B) LEN
+C) SIZE
+D) COUNT
+A
+
+Which SQL function is used to extract a part of a string?
+A) SUBSTRING
+B) SUBSTR
+C) PART
+D) EXTRACT
+A
+
+Which SQL function is used to replace all occurrences of a substring in a string?
+A) REPLACE
+B) SUBSTITUTE
+C) CHANGE
+D) SWAP
+A
+
+Which SQL function is used to find the position of a substring in a string?
+A) POSITION
+B) LOCATE
+C) FIND
+D) SEARCH
+A
+
+Which SQL function is used to round a numeric value?
+A) ROUND
+B) ROUNDED
+C) ROUNDUP
+D) ROUNDING
+A
+
+Which SQL function is used to truncate a numeric value?
+A) TRUNCATE
+B) TRUNC
+C) CUT
+D) SHORTEN
+A
+
+Which SQL function is used to get the absolute value of a number?
+A) ABS
+B) ABSOLUTE
+C) POSITIVE
+D) MAGNITUDE
+A
+
+Which SQL function is used to get the square root of a number?
+A) SQRT
+B) SQUARE_ROOT
+C) ROOT
+D) SQUAREROOT
+A
+
+Which SQL function is used to get the power of a number?
+A) POWER
+B) POW
+C) EXPONENT
+D) RAISE
+A
+
+Which SQL function is used to get the remainder of a division?
+A) MOD
+B) MODULO
+C) REMAINDER
+D) DIVISION
+A
+
+Which SQL function is used to get the current user?
+A) USER
+B) CURRENT_USER
+C) USERNAME
+D) LOGIN
+A
+
+Which SQL function is used to get the current database?
+A) DATABASE
+B) CURRENT_DATABASE
+C) DB_NAME
+D) SCHEMA
+A
+
+Which SQL function is used to get the version of the database?
+A) VERSION
+B) DB_VERSION
+C) SYSTEM_VERSION
+D) SERVER_VERSION
+A
+
+Which SQL constraint is used to uniquely identify each record in a table?
+A) PRIMARY KEY
+B) UNIQUE KEY
+C) IDENTITY
+D) ROWID
+A
+
+Which SQL constraint is used to ensure that all values in a column are unique?
+A) UNIQUE
+B) DISTINCT
+C) DIFFERENT
+D) SEPARATE
+A
+
+Which SQL constraint is used to ensure that a column cannot have NULL values?
+A) NOT NULL
+B) REQUIRED
+C) MANDATORY
+D) MUST_HAVE
+A
+
+Which SQL constraint is used to provide a default value for a column?
+A) DEFAULT
+B) DEFAULT_VALUE
+C) INITIAL
+D) START_VALUE
+A
+
+Which SQL constraint is used to enforce referential integrity between tables?
+A) FOREIGN KEY
+B) REFERENCE
+C) LINK
+D) CONNECTION
+A
+
+Which SQL constraint is used to check that values in a column satisfy a specific condition?
+A) CHECK
+B) VALIDATE
+C) VERIFY
+D) ENSURE
+A

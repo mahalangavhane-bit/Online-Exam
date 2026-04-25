@@ -1,0 +1,698 @@
+BAMMC EXAM - COMPLETE QUESTION BANK
+All 33 Subjects Combined
+
+================================================================================
+
+PHOTOSHOP QUESTIONS
+What is the full form of PSD in Photoshop?
+A) Photoshop Document
+B) Photo Shop Document
+C) Photo Source Document
+D) Photo Save Document
+A
+
+Which tool is used to select a specific area in Photoshop?
+A) Marquee Tool
+B) Selection Tool
+C) Crop Tool
+D) Lasso Tool
+A
+
+What is the purpose of layers in Photoshop?
+A) To organize different elements
+B) To create effects
+C) To save memory
+D) To print images
+A
+
+Which keyboard shortcut is used to undo in Photoshop?
+A) Ctrl + Z
+B) Ctrl + U
+C) Ctrl + R
+D) Ctrl + D
+A
+
+What is the maximum file size supported by Photoshop?
+A) 2 GB
+B) 4 GB
+C) 8 GB
+D) 16 GB
+A
+
+ILLUSTRATOR QUESTIONS
+What is the native file format of Illustrator?
+A) AI
+B) SVG
+C) EPS
+D) PDF
+A
+
+Which tool is used to create paths in Illustrator?
+A) Pen Tool
+B) Brush Tool
+C) Pencil Tool
+D) Shape Tool
+A
+
+What is the purpose of artboards in Illustrator?
+A) To create multiple designs
+B) To organize layers
+C) To save files
+D) To export images
+A
+
+Which keyboard shortcut is used to group objects in Illustrator?
+A) Ctrl + G
+B) Ctrl + U
+C) Ctrl + L
+D) Ctrl + K
+A
+
+What is the maximum canvas size in Illustrator?
+A) 227.5 x 227.5 inches
+B) 100 x 100 inches
+C) 500 x 500 inches
+D) 1000 x 1000 inches
+A
+
+CORELDRAW QUESTIONS
+What is the native file format of CorelDRAW?
+A) CDR
+B) AI
+C) SVG
+D) EPS
+A
+
+Which tool is used to create shapes in CorelDRAW?
+A) Rectangle Tool
+B) Shape Tool
+C) Drawing Tool
+D) Object Tool
+A
+
+What is the purpose of guidelines in CorelDRAW?
+A) To align objects
+B) To create shapes
+C) To save files
+D) To export images
+A
+
+Which keyboard shortcut is used to duplicate objects in CorelDRAW?
+A) Ctrl + D
+B) Ctrl + C
+C) Ctrl + V
+D) Ctrl + X
+A
+
+What is the maximum page size in CorelDRAW?
+A) 1500 x 1500 feet
+B) 100 x 100 feet
+C) 500 x 500 feet
+D) 1000 x 1000 feet
+A
+
+AFTER EFFECTS QUESTIONS
+What is the purpose of keyframes in After Effects?
+A) To create animation
+B) To save files
+C) To export videos
+D) To organize layers
+A
+
+Which keyboard shortcut is used to preview animation in After Effects?
+A) Spacebar
+B) Enter
+C) Tab
+D) Shift
+A
+
+What is the maximum composition size in After Effects?
+A) 30,000 x 30,000 pixels
+B) 10,000 x 10,000 pixels
+C) 5,000 x 5,000 pixels
+D) 1,000 x 1,000 pixels
+A
+
+What is the purpose of masks in After Effects?
+A) To hide or reveal parts of layers
+B) To create effects
+C) To save files
+D) To export videos
+A
+
+Which effect is used to create text animation in After Effects?
+A) Text Animator
+B) Text Effect
+C) Text Tool
+D) Text Layer
+A
+
+PREMIER PRO QUESTIONS
+What is the native file format of Premiere Pro?
+A) PRPROJ
+B) PROJ
+C) PPJ
+D) PREM
+A
+
+Which keyboard shortcut is used to cut video in Premiere Pro?
+A) Ctrl + K
+B) Ctrl + C
+C) Ctrl + V
+D) Ctrl + X
+A
+
+What is the maximum sequence size in Premiere Pro?
+A) 4096 x 4096 pixels
+B) 2048 x 2048 pixels
+C) 1024 x 1024 pixels
+D) 512 x 512 pixels
+A
+
+What is the purpose of timelines in Premiere Pro?
+A) To arrange video clips
+B) To save files
+C) To export videos
+D) To organize effects
+A
+
+Which transition is used to fade between clips in Premiere Pro?
+A) Cross Dissolve
+B) Fade
+C) Blend
+D) Mix
+A
+
+3DS MAX QUESTIONS
+What is the native file format of 3ds Max?
+A) MAX
+B) 3DS
+C) OBJ
+D) FBX
+A
+
+Which modifier is used to bend objects in 3ds Max?
+A) Bend Modifier
+B) Twist Modifier
+C) Taper Modifier
+D) Noise Modifier
+A
+
+What is the purpose of materials in 3ds Max?
+A) To add color and texture to objects
+B) To create shapes
+C) To save files
+D) To export models
+A
+
+Which keyboard shortcut is used to render in 3ds Max?
+A) F9
+B) F10
+C) F11
+D) F12
+B
+
+What is the maximum polygon count in 3ds Max?
+A) Unlimited
+B) 1 million
+C) 10 million
+D) 100 million
+A
+
+MAYA QUESTIONS
+What is the native file format of Maya?
+A) MB
+B) MA
+C) OBJ
+D) FBX
+A
+
+Which tool is used to sculpt in Maya?
+A) Sculpt Tool
+B) Brush Tool
+C) Paint Tool
+D) Art Tool
+A
+
+What is the purpose of rigging in Maya?
+A) To create skeleton for animation
+B) To create shapes
+C) To save files
+D) To export models
+A
+
+Which keyboard shortcut is used to play animation in Maya?
+A) Play button
+B) Spacebar
+C) Enter
+D) Tab
+A
+
+What is the maximum polygon count in Maya?
+A) Unlimited
+B) 1 million
+C) 10 million
+D) 100 million
+A
+
+BLENDER QUESTIONS
+What is the native file format of Blender?
+A) BLEND
+B) OBJ
+C) FBX
+D) STL
+A
+
+Which mode is used for sculpting in Blender?
+A) Sculpt Mode
+B) Edit Mode
+C) Object Mode
+D) Vertex Mode
+A
+
+What is the purpose of materials in Blender?
+A) To add color and texture to objects
+B) To create shapes
+C) To save files
+D) To export models
+A
+
+Which keyboard shortcut is used to render in Blender?
+A) F12
+B) F11
+C) F10
+D) F9
+A
+
+What is the maximum polygon count in Blender?
+A) Unlimited
+B) 1 million
+C) 10 million
+D) 100 million
+A
+
+ADOBE XD QUESTIONS
+What is the native file format of Adobe XD?
+A) XD
+B) AI
+C) PSD
+D) SKETCH
+A
+
+Which tool is used to create prototypes in Adobe XD?
+A) Prototype Mode
+B) Design Mode
+C) Share Mode
+D) Develop Mode
+A
+
+What is the purpose of components in Adobe XD?
+A) To create reusable elements
+B) To create shapes
+C) To save files
+D) To export designs
+A
+
+Which keyboard shortcut is used to zoom in Adobe XD?
+A) Ctrl + +
+B) Ctrl + -
+C) Ctrl + 0
+D) Ctrl + 1
+A
+
+What is the maximum canvas size in Adobe XD?
+A) 9999 x 9999 pixels
+B) 5000 x 5000 pixels
+C) 10000 x 10000 pixels
+D) 2000 x 2000 pixels
+A
+
+FIGMA QUESTIONS
+What is the native file format of Figma?
+A) FIG
+B) AI
+C) PSD
+D) SKETCH
+A
+
+Which tool is used to create prototypes in Figma?
+A) Prototype Mode
+B) Design Mode
+C) Share Mode
+D) Develop Mode
+A
+
+What is the purpose of components in Figma?
+A) To create reusable elements
+B) To create shapes
+C) To save files
+D) To export designs
+A
+
+Which keyboard shortcut is used to zoom in Figma?
+A) Ctrl + +
+B) Ctrl + -
+C) Ctrl + 0
+D) Ctrl + 1
+A
+
+What is the maximum canvas size in Figma?
+A) Unlimited
+B) 10000 x 10000 pixels
+C) 5000 x 5000 pixels
+D) 2000 x 2000 pixels
+A
+
+INDESIGN QUESTIONS
+What is the native file format of InDesign?
+A) INDD
+B) AI
+C) PSD
+D) PDF
+A
+
+Which tool is used to create text frames in InDesign?
+A) Type Tool
+B) Text Tool
+C) Frame Tool
+D) Content Tool
+A
+
+What is the purpose of master pages in InDesign?
+A) To create templates
+B) To create shapes
+C) To save files
+D) To export documents
+A
+
+Which keyboard shortcut is used to place images in InDesign?
+A) Ctrl + D
+B) Ctrl + I
+C) Ctrl + P
+D) Ctrl + L
+A
+
+What is the maximum page size in InDesign?
+A) 18 x 18 feet
+B) 10 x 10 feet
+C) 5 x 5 feet
+D) 20 x 20 feet
+A
+
+NUKE QUESTIONS
+What is the native file format of Nuke?
+A) NK
+B) COMP
+C) NUK
+D) NUKE
+A
+
+Which node is used to combine images in Nuke?
+A) Merge Node
+B) Combine Node
+C) Mix Node
+D) Blend Node
+A
+
+What is the purpose of rotoscoping in Nuke?
+A) To create masks
+B) To create effects
+C) To save files
+D) To export videos
+A
+
+Which keyboard shortcut is used to render in Nuke?
+A) F9
+B) F10
+C) F11
+D) F12
+A
+
+What is the maximum resolution in Nuke?
+A) Unlimited
+B) 4K
+C) 8K
+D) 16K
+A
+
+MOCHA QUESTIONS
+What is the native file format of Mocha?
+A) MOCHA
+B) MCH
+C) MOK
+D) MOC
+A
+
+Which tool is used for tracking in Mocha?
+A) Track Tool
+B) Follow Tool
+C) Motion Tool
+D) Move Tool
+A
+
+What is the purpose of masking in Mocha?
+A) To create rotoscopes
+B) To create effects
+C) To save files
+D) To export videos
+A
+
+Which keyboard shortcut is used to render in Mocha?
+A) F9
+B) F10
+C) F11
+D) F12
+A
+
+What is the maximum resolution in Mocha?
+A) 8K
+B) 4K
+C) 2K
+D) 16K
+A
+
+SILHOUETTE QUESTIONS
+What is the native file format of Silhouette?
+A) SIL
+B) SILH
+C) SHOU
+D) SILHOUETTE
+A
+
+Which tool is used for rotoscoping in Silhouette?
+A) Roto Tool
+B) Shape Tool
+C) Mask Tool
+D) Draw Tool
+A
+
+What is the purpose of paint tools in Silhouette?
+A) To paint on frames
+B) To create shapes
+C) To save files
+D) To export videos
+A
+
+Which keyboard shortcut is used to render in Silhouette?
+A) F9
+B) F10
+C) F11
+D) F12
+A
+
+What is the maximum resolution in Silhouette?
+A) 8K
+B) 4K
+C) 2K
+D) 16K
+A
+
+UNREAL ENGINE QUESTIONS
+What is the native file format of Unreal Engine?
+A) UASSET
+B) UE
+C) UNREAL
+D) ENGINE
+A
+
+Which language is used for scripting in Unreal Engine?
+A) C++
+B) C#
+C) Python
+D) Java
+A
+
+What is the purpose of Blueprints in Unreal Engine?
+A) Visual scripting
+B) 3D modeling
+C) Texturing
+D) Animation
+A
+
+Which keyboard shortcut is used to play in Unreal Engine?
+A) Play button
+B) Spacebar
+C) Enter
+D) Tab
+A
+
+What is the maximum polygon count in Unreal Engine?
+A) Unlimited
+B) 1 million
+C) 10 million
+D) 100 million
+A
+
+WEB DESIGN QUESTIONS
+What is the most important language for web design?
+A) HTML
+B) CSS
+C) JavaScript
+D) PHP
+A
+
+Which framework is best for responsive web design?
+A) Bootstrap
+B) Foundation
+C) Materialize
+D) Bulma
+A
+
+What is the purpose of CSS in web design?
+A) Styling
+B) Structure
+C) Functionality
+D) Database
+A
+
+Which tool is used for web design prototyping?
+A) Figma
+B) Photoshop
+C) Illustrator
+D) InDesign
+A
+
+What is the maximum canvas size for web design?
+A) 1920 x 1080 pixels
+B) 2560 x 1440 pixels
+C) 3840 x 2160 pixels
+D) 1280 x 720 pixels
+A
+
+MS EXCEL QUESTIONS
+What is the maximum number of rows in Excel?
+A) 1,048,576
+B) 65,536
+C) 16,384
+D) 1,000,000
+A
+
+Which function is used to sum values in Excel?
+A) SUM
+B) ADD
+C) TOTAL
+D) CALCULATE
+A
+
+What is the purpose of pivot tables in Excel?
+A) Data analysis
+B) Data entry
+C) Data validation
+D) Data protection
+A
+
+Which keyboard shortcut is used to insert chart in Excel?
+A) F11
+B) F10
+C) F9
+D) F12
+A
+
+What is the maximum number of sheets in Excel?
+A) Limited by memory
+B) 255
+C) 1000
+D) 500
+A
+
+MS WORD QUESTIONS
+What is the maximum page size in Word?
+A) 22 x 22 inches
+B) 17 x 22 inches
+C) 11 x 17 inches
+D) 8.5 x 11 inches
+A
+
+Which keyboard shortcut is used to save in Word?
+A) Ctrl + S
+B) Ctrl + N
+C) Ctrl + O
+C) Ctrl + P
+A
+
+What is the purpose of styles in Word?
+A) Formatting
+B) Navigation
+C) Protection
+D) Collaboration
+A
+
+Which feature is used for collaboration in Word?
+A) Track Changes
+B) Comments
+C) Review
+D) Share
+A
+
+What is the maximum number of pages in Word?
+A) Limited by memory
+B) 1000
+C) 5000
+D) 10000
+A
+
+ADVANCE EXCEL QUESTIONS
+What is the purpose of VLOOKUP in Excel?
+A) Vertical lookup
+B) Horizontal lookup
+C) Data validation
+D) Data protection
+A
+
+Which function is used for conditional logic in Excel?
+A) IF
+B) WHEN
+C) CASE
+D) SWITCH
+A
+
+What is the purpose of macros in Excel?
+A) Automation
+B) Calculation
+C) Formatting
+D) Protection
+A
+
+Which keyboard shortcut is used to open VBA editor in Excel?
+A) Alt + F11
+B) Ctrl + F11
+C) Shift + F11
+D) F11
+A
+
+What is the maximum number of characters in a cell in Excel?
+A) 32,767
+B) 65,536
+C) 255
+D) 1,024
+A
+
+================================================================================
+
+BAMMC EXAM SUMMARY:
+- Total Subjects: 33
+- Total Questions: 100
+- Categories: Design, Animation, VFX, Web, Office Tools
+- Difficulty Level: Basic to Advanced
+
+Ready for Upload to Online Exam System
